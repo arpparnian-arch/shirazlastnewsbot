@@ -1,0 +1,39 @@
+name: Clean Git History (Manual Only)
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: shiraz-news-live-runner
+  cancel-in-progress: false
+
+jobs:
+  clean_history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout current files only
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Reset Git history (keep all current files)
+        env:
+          CLEAN_TOKEN: ${{ secrets.CLEAN_TOKEN }}
+        run: |
+          set -e
+          TOKEN_CLEAN=$(printf '%s' "$CLEAN_TOKEN" | tr -d '[:space:]')
+          if [ -z "$TOKEN_CLEAN" ]; then
+            echo "ERROR: CLEAN_TOKEN secret is missing!"
+            exit 1
+          fi
+          echo "::add-mask::$TOKEN_CLEAN"
+          rm -rf .git
+          git init -b main
+          git config user.name "Bot"
+          git config user.email "bot@noreply.github.com"
+          git config http.postBuffer 524288000
+          git add -A -f
+          git commit -m "Clean git history"
+          git push --force "https://x-access-token:${TOKEN_CLEAN}@github.com/${GITHUB_REPOSITORY}.git" main
+          echo "Done! All current files preserved in 1 clean commit."
