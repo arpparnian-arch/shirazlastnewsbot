@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_f567ea6fbd.jpg"
+    ],
+    "caption": "",
+    "time": 1796413127.1269112,
+    "vip": false,
+    "sig": "story_photo:f567ea6fbd713066cf0093cf92a40ed3"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_3172df9e4f.jpg"
     ],
     "caption": "",
@@ -1279,36 +1289,6 @@
     "sig": "story_video:4ed2cf9ded9e103c377504e75389efee"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_594776b411.jpg"
-    ],
-    "caption": "",
-    "time": 1796282120.6636095,
-    "vip": false,
-    "sig": "story_photo:594776b411893aecd50fc8ba01734274"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_92cd18a545.jpg"
-    ],
-    "caption": "",
-    "time": 1796281746.4239655,
-    "vip": false,
-    "sig": "story_photo:92cd18a545ef7a653cefe6c7f70712b1"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f95d755d8b.jpg"
-    ],
-    "caption": "",
-    "time": 1796281377.2023714,
-    "vip": false,
-    "sig": "story_photo:f95d755d8b7c487e16ebe5ff0c07e02e"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_7ef87443d1_0.jpg",
@@ -1740,16 +1720,5 @@
     "time": 1796285770.866627,
     "vip": false,
     "sig": "photo:37974b5e0cd129ed3a2c3e5bc5f516b3"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_d87ef67899_0.jpg",
-      "drafts/ready_album_d87ef67899_1.jpg"
-    ],
-    "caption": "⭕️ نقاشی سپید پاییز بر بوم سپیدان فارس؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nبارش برف پاییزی، ارتفاعات شهرستان سپیدان در شمال غرب استان فارس را سفیدپوش کرد و چهره‌ای زمستانی به این منطقه بخشید.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #سپیدان #استان_فارس #اخبار_شیراز #هواشناسی",
-    "time": 1796282122.560202,
-    "vip": false,
-    "sig": "album:d87ef67899aba04d6a01c6da718c2d4e"
   }
 ]
