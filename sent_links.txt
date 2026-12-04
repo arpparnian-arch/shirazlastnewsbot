@@ -1,11 +1,3 @@
-id:1856810
-mashreghnews.ir/photo/1856810/%d8%b9%da%a9%d8%b3-%d8%a8%d8%a7%d8%b1%d8%b4-%d8%b1%d8%ad%d9%85%d8%aa-%d8%a7%d9%84%d9%87%db%8c-%d8%af%d8%b1-%d8%a8%db%8c%d9%86-%d8%a7%d9%84%d8%ad%d8%b1%d9%85%db%8c%d9%86
-mashreghnews.ir/photo/1856811/%d8%b9%da%a9%d8%b3-%d8%ae%d8%b1%d9%85%d8%b4%d9%87%d8%b1-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b2%d9%87%d8%a7%db%8c-%d8%ae%d8%a7%da%a9%d8%b3%d8%aa%d8%b1%db%8c
-mashreghnews.ir/news/1856840/%d8%ab%d8%a8%d8%aa-%d8%aa%d8%b5%d8%a7%d9%88%db%8c%d8%b1-%d8%ac%d8%af%db%8c%d8%af-%db%8c%d9%88%d8%b2%d9%be%d9%84%d9%86%da%af-%d8%a2%d8%b3%db%8c%d8%a7%db%8c%db%8c-%d8%af%d8%b1-%d9%85%db%8c%d8%a7%d9%86%d8%af%d8%b4%d8%aa-%d8%ac%d8%a7%d8%ac%d8%b1%d9%85
-yjc.ir/fa/news/9154809/آماده‌باش-بیش-از-۸۰۰-راهدار-در-محور‌های-مواصلاتی-فارس-تمامی-راه‌های-استان-باز-است
-irib-news.ir/fa/news/5982552/آغاز-سرشماری-حیات-وحش-در-مناطق-حفاظت-شده-گچساران
-mashreghnews.ir/news/1856839/%d8%aa%d8%b5%d8%a7%d9%88%db%8c%d8%b1%db%8c-%d8%a7%d8%b2-%da%a9%d8%b4%d9%81-%d9%85%d8%a7%db%8c%d9%86%d8%b1%d9%87%d8%a7%db%8c-%d8%ba%db%8c%d8%b1%d9%85%d8%ac%d8%a7%d8%b2-%d8%af%d8%b1-%da%a9%d8%b4%d9%88%d8%b1
-irib-news.ir/fa/news/5983188/ایران-سرزمین-قهرمانان
 id:5983188
 mehrnews.com/news/7029941/%d8%a8%d8%a7%d8%b2%d8%af%d8%a7%d8%b4%d8%aa-%d9%88%d8%ad%d8%b4%db%8c%d8%a7%d9%86%d9%87-%db%8c%da%a9-%d9%85%d8%a7%d8%af%d8%b1-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7%db%8c%db%8c-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%da%86%d8%b4%d9%85%d8%a7%d9%86-%d8%af%d8%ae%d8%aa%d8%b1-%da%a9%d9%88%da%86%da%a9%d8%b4
 id:7029941
@@ -1198,3 +1190,11 @@ tasnimnews.ir/fa/news/1405/09/11/3763092/%d8%b4%db%8c%d8%b1%d8%a7%d8%b2-%d9%be%d
 id:3763092
 irib-news.ir/fa/news/5984968/حماسه-دیدنی-ایرانیان-در-میادین-شهر-ها
 id:5984968
+id:9155380
+yjc.ir/fa/news/9155382/رسالت-جامعه-دانشگاهی-در-ترویج-و-اجرایی‌سازی-آموزه‌های-دینی
+id:9155381
+id:9155382
+yjc.ir/fa/news/9155380/وحدت-و-عدالت‌خواهی-محور-اصلی-سیره-فاطمی-است
+yjc.ir/fa/news/9155385/ثبت-جهانی-لالایی‌ها-و-تجلی-آموزه‌های-تربیتی-در-سیره-حضرت-فاطمه-س
+id:9155385
+yjc.ir/fa/news/9155381/استعاره‌های-ذهنی-نقش-کلیدی-در-تعامل-نسل‌ها-و-جنگ-نرم-دارند

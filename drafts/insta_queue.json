@@ -219,6 +219,16 @@
     "sig": "reel:4ed2cf9ded9e103c377504e75389efee"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_ada9872e32.jpg"
+    ],
+    "caption": "",
+    "time": 1796409871.5714827,
+    "vip": false,
+    "sig": "story_photo:ada9872e324841e2d6e2419ed52ac049"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_ee82651b0a.mp4"
@@ -1289,26 +1299,6 @@
     "sig": "story_photo:7e13acd26c4298cf7f6da6a66939dbf8"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_89233e0802.jpg"
-    ],
-    "caption": "",
-    "time": 1796280266.8267937,
-    "vip": false,
-    "sig": "story_photo:89233e08025c013015169192d5740fed"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_c3c2ac81bf.mp4"
-    ],
-    "caption": "",
-    "time": 1796280104.9603024,
-    "vip": false,
-    "sig": "story_video:c3c2ac81bfb7517fa643f627b30b54a2"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_6b5a98b50d.jpg"
@@ -1740,16 +1730,5 @@
     "time": 1796282122.560202,
     "vip": false,
     "sig": "album:d87ef67899aba04d6a01c6da718c2d4e"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_4b2e688187_0.jpg",
-      "drafts/ready_album_4b2e688187_1.jpg"
-    ],
-    "caption": "⭕️ آغاز افزایش ظرفیت خط ۶۶ کیلوولت برق؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون طرح و توسعه شرکت برق منطقه‌ای فارس از آغاز عملیات اجرایی افزایش ظرفیت خط ۶۶ کیلوولت سیدان ـ پاسارگاد به طول ۲۵ کیلومتر خبر داد و گفت: این طرح با هدف تقویت توان انتقال برق، جلوگیری از افت ولتاژ و افزایش پایداری شبکه در ساعات اوج مصرف، طی سه ماه اجرا می‌شود.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #پاسارگاد #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796280268.9237854,
-    "vip": false,
-    "sig": "album:4b2e6881874034f10a3707a42228772e"
   }
 ]
