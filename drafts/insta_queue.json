@@ -159,14 +159,14 @@
     "sig": "reel:fdc64c042d58d92460ce96f9cb207037"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_31ecd870a3.mp4"
+      "drafts/ready_story_photo_3b6dcd6de3.jpg"
     ],
-    "caption": "⭕️ بازداشت وحشیانه یک مادر آمریکایی مقابل چشمان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n‌بازداشت وحشیانه یک مادر آمریکایی مقابل چشمان دختر کوچکش توسط پلیس اداره مهاجرت را در این فیلم مشاهده نمایید.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#پلیس #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796231211.903228,
+    "caption": "",
+    "time": 1796361351.5413914,
     "vip": false,
-    "sig": "reel:31ecd870a3eab6c640f537f7e95ef74b"
+    "sig": "story_photo:3b6dcd6de34e2987e6b0ce544f549d0c"
   },
   {
     "type": "story_video",
@@ -927,16 +927,6 @@
     "time": 1796236767.4421265,
     "vip": false,
     "sig": "story_video:fdc64c042d58d92460ce96f9cb207037"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_31ecd870a3.mp4"
-    ],
-    "caption": "",
-    "time": 1796231217.4975255,
-    "vip": false,
-    "sig": "story_video:31ecd870a3eab6c640f537f7e95ef74b"
   },
   {
     "type": "album",
