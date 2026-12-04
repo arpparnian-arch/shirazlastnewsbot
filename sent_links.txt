@@ -1,5 +1,3 @@
-id:86338082
-mashreghnews.ir/news/1856643/%d8%a7%da%a9%d9%88-%d8%b9%d8%a8%d9%88%d8%b1-%d8%a7%d8%b2-%d8%aa%d8%b9%d8%a7%d8%b1%d9%81%d8%a7%d8%aa-%d8%af%db%8c%d9%be%d9%84%d9%85%d8%a7%d8%aa%db%8c%da%a9-%d9%88-%d8%aa%d9%88%d8%ac%d9%87-%d8%a8%d9%87-%d8%a7%d9%88%d9%84%d9%88%db%8c%d8%aa-%d9%87%d8%a7
 irna.ir/news/86338082/%d9%81%db%8c%d9%84%d9%85-%d8%a7-%d8%b2%d9%86%d8%af%d9%87-%d8%a8%d8%a7%d8%af-%d8%a7%db%8c%d8%b1%d8%a7%d9%86
 id:1856643
 id:86337918
@@ -1198,3 +1196,5 @@ mehrnews.com/news/7031950/%d8%b4%db%8c%d8%b1%d8%a7%d8%b2-%d9%85%db%8c%d8%b2%d8%a
 id:7031950
 id:5984790
 irib-news.ir/fa/news/5984790/استاندارد-دوگانه-شبکه-های-معاند
+irib-news.ir/fa/news/5984781/پیامک-باران-آزار-دیجیتال-به-سبک-پیامک-های-تبلیغاتی
+id:5984781
