@@ -209,14 +209,14 @@
     "sig": "reel:c3c2ac81bfb7517fa643f627b30b54a2"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_e457e3fd0b.mp4"
+      "drafts/ready_story_photo_02a698fd82.jpg"
     ],
-    "caption": "⭕️ وضعیت وخیم چادر‌ها و شرایط انسانی در غزه؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\n🔸با توجه به کاهش شدید دمای هوا و بارش باران‌های سیل آسا، نوار غزه با فاجعه انسانی رو به رو شده و جان ۱.۷۶ میلیون نفر در خطر است.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#هواشناسی #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796274189.1010137,
+    "caption": "",
+    "time": 1796403863.595125,
     "vip": false,
-    "sig": "reel:e457e3fd0bc131bf1b5b552e9f6a526c"
+    "sig": "story_photo:02a698fd822433e5417b8512f39d6b67"
   },
   {
     "type": "story_photo",
@@ -1307,16 +1307,6 @@
     "time": 1796274535.4328678,
     "vip": false,
     "sig": "story_photo:17d59edf4ef6966d2aee1afcd0d1a625"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_e457e3fd0b.mp4"
-    ],
-    "caption": "",
-    "time": 1796274191.6112576,
-    "vip": false,
-    "sig": "story_video:e457e3fd0bc131bf1b5b552e9f6a526c"
   },
   {
     "type": "photo",
