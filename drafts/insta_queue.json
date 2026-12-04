@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_445e845133.jpg"
+    ],
+    "caption": "",
+    "time": 1796408896.8277278,
+    "vip": false,
+    "sig": "story_photo:445e84513395c977598499b219bf2eed"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_b12da01e28.jpg"
     ],
     "caption": "",
@@ -1289,36 +1299,6 @@
     "sig": "story_video:c3c2ac81bfb7517fa643f627b30b54a2"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a2ab8966ce.jpg"
-    ],
-    "caption": "",
-    "time": 1796279250.1370876,
-    "vip": false,
-    "sig": "story_photo:a2ab8966cea844aa1c17ea35b939f120"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c481a453ee.jpg"
-    ],
-    "caption": "",
-    "time": 1796278885.704786,
-    "vip": false,
-    "sig": "story_photo:c481a453ee9d9d852c3065197dc6899a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_fa6f6d6c46.jpg"
-    ],
-    "caption": "",
-    "time": 1796278147.9137836,
-    "vip": false,
-    "sig": "story_photo:fa6f6d6c46f91a41673d2e56934f4c55"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_9c20c01d38.jpg"
@@ -1751,15 +1731,5 @@
     "time": 1796280268.9237854,
     "vip": false,
     "sig": "album:4b2e6881874034f10a3707a42228772e"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_d1763487c4.jpg"
-    ],
-    "caption": "⭕️ فارس باید به قطب حفظ قرآن کشور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز-مدیر مؤسسه قرآنی بیت‌الاحزان حضرت زهرا(س) فارس با اشاره به حضور حافظان قرآن از ۳۰ استان کشور در همایش جبرئیل امین، بر ضرورت تبدیل فارس به قطب حفظ قرآن کشور تأکید کرد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796278150.4988859,
-    "vip": false,
-    "sig": "photo:d1763487c4b1f76f4ed672f5d83791aa"
   }
 ]
