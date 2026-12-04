@@ -159,6 +159,16 @@
     "sig": "reel:e457e3fd0bc131bf1b5b552e9f6a526c"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_ffeaea9ae5.jpg"
+    ],
+    "caption": "",
+    "time": 1796369302.2670414,
+    "vip": false,
+    "sig": "story_photo:ffeaea9ae5f1f159612b617dba6078c5"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_b14372192f.mp4"
@@ -929,26 +939,6 @@
     "sig": "story_photo:e0599176afc17080093f0c805366ef87"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_db9b1e3cfb.jpg"
-    ],
-    "caption": "",
-    "time": 1796237438.3707945,
-    "vip": false,
-    "sig": "story_photo:db9b1e3cfbb4b416de16ed52af953072"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_bd733155ad.jpg"
-    ],
-    "caption": "",
-    "time": 1796237064.0436246,
-    "vip": false,
-    "sig": "story_photo:bd733155ad55f3954c9987181bf93402"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_eaf994c4a4.jpg"
@@ -1255,16 +1245,5 @@
     "time": 1796270685.9737127,
     "vip": false,
     "sig": "photo:ce169ee29a8b1c3d40180319de3d0609"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_bc6d9eb80c_0.jpg",
-      "drafts/ready_album_bc6d9eb80c_1.jpg"
-    ],
-    "caption": "⭕️ شگرد خرید لپ‌تاپ و وسایل دیجیتال؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nکلاهبردار سایبری که با سوءاستفاده از اپلیکیشن‌های جعلی و با هویت‌های ساختگی اقدام به سرقت کالا از شهروندان کرده بود، در دام پلیس افتاد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1796237065.8173323,
-    "vip": false,
-    "sig": "album:bc6d9eb80c75cc064e870202d2605266"
   }
 ]
