@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_3e5daf3b46.jpg"
+    ],
+    "caption": "",
+    "time": 1796401667.631697,
+    "vip": false,
+    "sig": "story_photo:3e5daf3b46e033ca3fea2a29b97bbb41"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_a87c0008c3.jpg"
     ],
     "caption": "",
@@ -1309,16 +1319,6 @@
     "sig": "story_video:e457e3fd0bc131bf1b5b552e9f6a526c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e0599176af.jpg"
-    ],
-    "caption": "",
-    "time": 1796270682.290972,
-    "vip": false,
-    "sig": "story_photo:e0599176afc17080093f0c805366ef87"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_7d68c508e3.jpg"
@@ -1741,15 +1741,5 @@
     "time": 1796274595.5194025,
     "vip": false,
     "sig": "album:3adfa2b23f492c783fa0b7beceb015d3"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_ce169ee29a.jpg"
-    ],
-    "caption": "⭕️ هشدار درباره خطر مسمومیت با گیاهان سمی؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nعضو هیئت علمی دانشگاه علوم پزشکی شیراز درباره خطر مسمومیت با گیاهان سمی و قارچ‌های خودرو هشدار داد.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: مشرق نیوز\n#شیراز #استان_فارس #اخبار_شیراز #خودرو #تعطیلی_مدارس #سلامت",
-    "time": 1796270685.9737127,
-    "vip": false,
-    "sig": "photo:ce169ee29a8b1c3d40180319de3d0609"
   }
 ]
