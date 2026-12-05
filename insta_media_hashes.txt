@@ -1,6 +1,6 @@
-reel:2bf4f83ff97bc5e66727be5249615b1c
 story_photo:e4e4927abf24d733e07fa5ef014de0ed
 story_photo:e92b6eff629d835c849134fe2522dcf1
+photo:06e72c7097a593996d2cb58d750168b7
 story_photo:e7cdd257d7a305aa12c9456bcea39232
 story_photo:fd1c6aac8778cf11849c03b95c494e69
 album:e87408e608cb94f4d73eb55abb8818ce
