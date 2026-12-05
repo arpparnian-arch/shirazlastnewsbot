@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_29767f9aca.jpg"
+    ],
+    "caption": "",
+    "time": 1796450202.0337336,
+    "vip": false,
+    "sig": "story_photo:29767f9aca8700555365697ea405a3c7"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_25cca9fc1e.jpg"
     ],
     "caption": "",
@@ -769,16 +779,6 @@
     "sig": "story_photo:99763e22780096319bb43c7d02d0a255"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_145c3d656a.jpg"
-    ],
-    "caption": "",
-    "time": 1796319861.0147932,
-    "vip": false,
-    "sig": "story_photo:145c3d656ac24e47d99a17c141f749f2"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_5264e373eb_0.jpg",
@@ -1038,15 +1038,5 @@
     "time": 1796322541.2115479,
     "vip": false,
     "sig": "photo:e79d7b6157d2d795f1de6ef031bb11de"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_2175edc731.jpg"
-    ],
-    "caption": "⭕️ بعثت نوجوانان با مسئولیت‌پذیری و خودباوری آغاز می‌شود؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- رئیس سازمان تبلیغات اسلامی گفت: بعثت نسل نوجوان از احساس مسئولیت، جدی گرفتن خود و تلاش برای اثرگذاری و اصلاح جامعه آغاز می‌شود.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796319863.3516622,
-    "vip": false,
-    "sig": "photo:2175edc7313a9af9817b86c0675164dd"
   }
 ]
