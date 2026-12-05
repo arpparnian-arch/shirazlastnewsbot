@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_2571f26857.jpg"
+    ],
+    "caption": "",
+    "time": 1796499902.7475736,
+    "vip": false,
+    "sig": "story_photo:2571f26857595a3b2dcdec82f2c80640"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_7c28f932f8.jpg"
     ],
     "caption": "",
@@ -1509,16 +1519,6 @@
     "sig": "story_video:983c840421557e11b3ba550bbbbe368b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ffeaea9ae5.jpg"
-    ],
-    "caption": "",
-    "time": 1796369302.2670414,
-    "vip": false,
-    "sig": "story_photo:ffeaea9ae5f1f159612b617dba6078c5"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_079735947f_0.jpg",
@@ -1946,16 +1946,5 @@
     "time": 1796371757.503151,
     "vip": false,
     "sig": "photo:bf8e4030a1c5310590a39d56be8df8d0"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5797b606af_0.jpg",
-      "drafts/ready_album_5797b606af_1.jpg"
-    ],
-    "caption": "⭕️ شستا از بنگاه‌داری فاصله بگیرد؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنماینده شیراز و زرقان در مجلس با تأکید بر ضرورت اصلاح رویکرد سرمایه‌گذاری شرکت سرمایه‌گذاری تأمین اجتماعی (شستا)، خواستار فاصله گرفتن این مجموعه از بنگاه‌داری، توسعه صنایع معدنی، استفاده از ظرفیت سرمایه‌های مردمی و جذب سرمایه‌گذاران خارجی شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #زرقان #استان_فارس #اخبار_شیراز #سیاست",
-    "time": 1796369304.6749227,
-    "vip": false,
-    "sig": "album:5797b606afead6dac7d052bffad460e8"
   }
 ]
