@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_411ad3a38d.jpg"
+    ],
+    "caption": "",
+    "time": 1796489061.4928079,
+    "vip": false,
+    "sig": "story_photo:411ad3a38db905b1b9f11fe7db1240ba"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_42849d86dd.jpg"
     ],
     "caption": "",
@@ -1479,16 +1489,6 @@
     "sig": "story_video:e7fb0974f863f619ef9a5b69c9b5e3b5"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7036f5f1bd.jpg"
-    ],
-    "caption": "",
-    "time": 1796359110.5845985,
-    "vip": false,
-    "sig": "story_photo:7036f5f1bd02b04d300c53e0879c7921"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_78db3dfe6b.jpg"
@@ -1895,16 +1895,5 @@
     "time": 1796361353.9818482,
     "vip": false,
     "sig": "album:c341e4d98ec523a881ec129beda5e2d1"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_d8263600f4_0.jpg",
-      "drafts/ready_album_d8263600f4_1.jpg"
-    ],
-    "caption": "⭕️ درنگی در باغ ملی شیراز؛ بوستانی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nهنوز هم طراوت باغ ملی، فضای چهارراه و گذر حافظ را پر کرده و سرسبزی دل‌انگیز آن، تفرجگاهی محبوب را به گردشگران و شهروندان شیرازی‌ ارائه کرده، اما بسیاری از مردم نمی‌دانند که نزدیک به یک قرن تاریخ، در سایه‌سار درختان این بوستان خفته است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796359112.6914444,
-    "vip": false,
-    "sig": "album:d8263600f4cadd495399ca66babdf47d"
   }
 ]
