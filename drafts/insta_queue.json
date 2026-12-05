@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_5f03eb3867.jpg"
+    ],
+    "caption": "",
+    "time": 1796492657.8136265,
+    "vip": false,
+    "sig": "story_photo:5f03eb386706957f95d36fb5b602a27b"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_01ba2793ae.jpg"
     ],
     "caption": "",
@@ -1499,16 +1509,6 @@
     "sig": "story_photo:1e0e64f5183b55039b322ae85c29fe40"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3b6dcd6de3.jpg"
-    ],
-    "caption": "",
-    "time": 1796361351.5413914,
-    "vip": false,
-    "sig": "story_photo:3b6dcd6de34e2987e6b0ce544f549d0c"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_5a0468418f_0.jpg",
@@ -1926,16 +1926,5 @@
     "time": 1796364167.07229,
     "vip": false,
     "sig": "photo:eaf994c4a4bc95fda9aeff9d07d69492"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_c341e4d98e_0.jpg",
-      "drafts/ready_album_c341e4d98e_1.jpg"
-    ],
-    "caption": "⭕️ دستگیری متهم به قتل در فراشبند کمتر؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفراشبند- فرمانده انتظامی فارس از شناسایی و دستگیری متهم به قتل جوانی ۲۵ ساله در شهرستان فراشبند، کمتر از دو ساعت پس از وقوع درگیری خبر داد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #فراشبند #استان_فارس #اخبار_شیراز #پلیس",
-    "time": 1796361353.9818482,
-    "vip": false,
-    "sig": "album:c341e4d98ec523a881ec129beda5e2d1"
   }
 ]
