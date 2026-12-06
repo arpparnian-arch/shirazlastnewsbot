@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_f3b6776453.jpg"
+    ],
+    "caption": "",
+    "time": 1796578707.4266486,
+    "vip": false,
+    "sig": "story_photo:f3b67764532dea6f69a09337bd19993e"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_f4df9d24ad.jpg"
     ],
     "caption": "",
@@ -1729,26 +1739,6 @@
     "sig": "story_photo:29767f9aca8700555365697ea405a3c7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_25cca9fc1e.jpg"
-    ],
-    "caption": "",
-    "time": 1796449098.3436558,
-    "vip": false,
-    "sig": "story_photo:25cca9fc1ea0839b1fb304791e968cdd"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3b3acf3a52.jpg"
-    ],
-    "caption": "",
-    "time": 1796448509.7154436,
-    "vip": false,
-    "sig": "story_photo:3b3acf3a526118d847f912c83f7ba7a9"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_52b26ffcf1_0.jpg",
@@ -2219,16 +2209,5 @@
     "time": 1796450964.2762778,
     "vip": false,
     "sig": "photo:06e72c7097a593996d2cb58d750168b7"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5264e373eb_0.jpg",
-      "drafts/ready_album_5264e373eb_1.jpg"
-    ],
-    "caption": "⭕️ دورکاری مادران شاغل دارای فرزند ابتدایی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاداره کل روابط عمومی و امور بین‌الملل استانداری فارس اعلام کرد: امروز و همزمان با غیرحضوری شدن همه پایه‌های تحصیلی در فارس، مادران شاغل دارای فرزند ابتدایی ، دورکار هستند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796448511.985406,
-    "vip": false,
-    "sig": "album:5264e373ebae3738e1f81f8f03744ec3"
   }
 ]
