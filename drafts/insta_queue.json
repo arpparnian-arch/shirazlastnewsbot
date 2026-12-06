@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_60436acfb8.jpg"
+    ],
+    "caption": "",
+    "time": 1796537007.0270457,
+    "vip": false,
+    "sig": "story_photo:60436acfb8bd6d54cead0a272239aebf"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_80576b3b8b.jpg"
     ],
     "caption": "",
@@ -1159,16 +1169,6 @@
     "sig": "story_photo:445e84513395c977598499b219bf2eed"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b12da01e28.jpg"
-    ],
-    "caption": "",
-    "time": 1796407395.6382577,
-    "vip": false,
-    "sig": "story_photo:b12da01e28236d2517849c969e6023b7"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_6ca6e1df59.jpg"
@@ -1491,15 +1491,5 @@
     "time": 1796408898.5299277,
     "vip": false,
     "sig": "photo:6b5a98b50d2e358d2268db198af823c9"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_9c20c01d38.jpg"
-    ],
-    "caption": "⭕️ شیراز؛ کانون بزرگ‌ترین رویداد فرهنگی وزارت نیرو؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشانزدهمین دوره مسابقات سراسری قرآن و نماز صنعت آب و برق کشور در بخش‌های مختلف برگزار می‌شود.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796407397.2908914,
-    "vip": false,
-    "sig": "photo:9c20c01d38c14d95577a9647c19ef596"
   }
 ]
