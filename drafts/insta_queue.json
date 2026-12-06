@@ -169,6 +169,16 @@
     "sig": "reel:702a1cc27ec26f12176a0c45e5050530"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_acd1404153.jpg"
+    ],
+    "caption": "",
+    "time": 1796546299.6315274,
+    "vip": false,
+    "sig": "story_photo:acd14041534f31f4fc11fa9cd1f28bb9"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_3ff5745ea1.mp4"
@@ -1199,16 +1209,6 @@
     "sig": "story_video:702a1cc27ec26f12176a0c45e5050530"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1580ce3a83.jpg"
-    ],
-    "caption": "",
-    "time": 1796414642.8327487,
-    "vip": false,
-    "sig": "story_photo:1580ce3a8323c4cd4ba90a8404bd3840"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_e4b2a1c18f_0.jpg",
@@ -1522,15 +1522,5 @@
     "time": 1796448511.985406,
     "vip": false,
     "sig": "album:5264e373ebae3738e1f81f8f03744ec3"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_dd54197f68.jpg"
-    ],
-    "caption": "⭕️ مدارس استان فارس فردا ، چهاردهم آذرماه؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nاستانداری فارس از مجازی شدن آموزش در کلاس های درس تمامی دوره های تحصیلی مدارس استان در روز شنبه چهاردهم آذرماه ۱۴۰۵ خبرداد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #تعطیلی_مدارس #خبر_شیراز",
-    "time": 1796414645.0610056,
-    "vip": false,
-    "sig": "photo:dd54197f68115ed12c8047858a741da7"
   }
 ]
