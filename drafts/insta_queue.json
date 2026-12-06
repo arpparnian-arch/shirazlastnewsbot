@@ -219,14 +219,14 @@
     "sig": "reel:0b190773fa20de5cc00439c8a10fbf70"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_888ffbb65b.mp4"
+      "drafts/ready_story_photo_b1de488b0a.jpg"
     ],
-    "caption": "⭕️ «مه‌بانک» ارائه بسته‌های مالی ویژه زنان کشور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون رئیس‌جمهور در امور زنان و خانواده گفت: مه‌بانک با هدف ارائه خدمات و بسته‌های مالی ویژه زنان در مناطق مختلف کشور راه‌اندازی شده است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#هواشناسی #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796452995.1573968,
+    "caption": "",
+    "time": 1796584547.2262077,
     "vip": false,
-    "sig": "reel:888ffbb65b8d3d3121a3debe8eaa0b61"
+    "sig": "story_photo:b1de488b0a8a736953cac9416691d5ed"
   },
   {
     "type": "story_video",
@@ -1659,66 +1659,6 @@
     "sig": "story_photo:697bb09c993002e5f575732031d6a732"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_fb3dce8390.jpg"
-    ],
-    "caption": "",
-    "time": 1796454921.3003643,
-    "vip": false,
-    "sig": "story_photo:fb3dce839061931ba8ffc7ecdebeff5d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_849fd6fbe9.jpg"
-    ],
-    "caption": "",
-    "time": 1796454164.7389538,
-    "vip": false,
-    "sig": "story_photo:849fd6fbe986fea49ec3654d29855ca1"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b421a06a77.jpg"
-    ],
-    "caption": "",
-    "time": 1796453798.7106032,
-    "vip": false,
-    "sig": "story_photo:b421a06a7764512f5526fe51071730a5"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b13d4e8e1d.jpg"
-    ],
-    "caption": "",
-    "time": 1796453430.8896923,
-    "vip": false,
-    "sig": "story_photo:b13d4e8e1d89301ce9b5de320e517ccb"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4041822629.jpg"
-    ],
-    "caption": "",
-    "time": 1796453057.7305717,
-    "vip": false,
-    "sig": "story_photo:404182262982b05e2f8d94eb0fca313d"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_888ffbb65b.mp4"
-    ],
-    "caption": "",
-    "time": 1796452998.1471434,
-    "vip": false,
-    "sig": "story_video:888ffbb65b8d3d3121a3debe8eaa0b61"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_8409402d42.jpg"
@@ -2167,27 +2107,5 @@
     "time": 1796457058.3744113,
     "vip": false,
     "sig": "photo:058a3c8f7075d9d102696e35081ce985"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_6a5af69e56_0.jpg",
-      "drafts/ready_album_6a5af69e56_1.jpg"
-    ],
-    "caption": "⭕️ زنان فارس خواستار نقش‌آفرینی واقعی در سیاست‌گذاری؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنشست هم‌اندیشی زنان موفق و اثرگذار استان فارس به مناسبت میلاد حضرت فاطمه زهرا (س) و گرامیداشت روز زن، به میزبانی جمعیت زنان مسلمان نواندیش استان فارس برگزار شد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796454922.9225159,
-    "vip": false,
-    "sig": "album:6a5af69e562e853f6067b020db29feb9"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_7e367013e5_0.jpg",
-      "drafts/ready_album_7e367013e5_1.jpg"
-    ],
-    "caption": "⭕️ کشف ۷۴۳ کیلوگرم مواد مخدر و ۳۶۴؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفرمانده انتظامی استان فارس از کشف ۷۴۳ کیلوگرم انواع مواد مخدر و ۳۶۴ هزار لیتر سوخت قاچاق در هشت ماه امسال خبر داد و گفت: برخورد با جرایم خشن و نزاع‌های مسلحانه از اولویت‌های پلیس در این استان است.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1796453059.1430779,
-    "vip": false,
-    "sig": "album:7e367013e5f1357dd505c393a5a96521"
   }
 ]
