@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_f2ba6293cb.jpg"
+    ],
+    "caption": "",
+    "time": 1796587365.4292665,
+    "vip": false,
+    "sig": "story_photo:f2ba6293cb36713e3eb08c47d0f7f4f1"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_b1de488b0a.jpg"
     ],
     "caption": "",
@@ -1609,56 +1619,6 @@
     "sig": "story_video:0b190773fa20de5cc00439c8a10fbf70"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_52dfe53387.jpg"
-    ],
-    "caption": "",
-    "time": 1796457443.589184,
-    "vip": false,
-    "sig": "story_photo:52dfe53387914c1bceb94d8730c1aa2d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f840d44a97.jpg"
-    ],
-    "caption": "",
-    "time": 1796457056.20554,
-    "vip": false,
-    "sig": "story_photo:f840d44a9708adfdc83ecd94b3c21c2a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_11e8570729.jpg"
-    ],
-    "caption": "",
-    "time": 1796456300.6872587,
-    "vip": false,
-    "sig": "story_photo:11e8570729b9672ffd36658154da0e66"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d6e48c83ce.jpg"
-    ],
-    "caption": "",
-    "time": 1796455665.8692951,
-    "vip": false,
-    "sig": "story_photo:d6e48c83ce2dac4cca56549aef0418e3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_697bb09c99.jpg"
-    ],
-    "caption": "",
-    "time": 1796455292.5477424,
-    "vip": false,
-    "sig": "story_photo:697bb09c993002e5f575732031d6a732"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_2069d5c2e2_0.jpg",
@@ -2108,15 +2068,5 @@
     "time": 1796459254.6710477,
     "vip": false,
     "sig": "photo:76af2a2a6a3512cab31781061ce262f3"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_058a3c8f70.jpg"
-    ],
-    "caption": "⭕️ پلاک شناسایی، هویت شهید بهادر درویشی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nپیکر شهید بهادر درویشی که در عملیات بیت‌المقدس ۷ به شهادت رسید، با پلاک شناسایی شد و در روستای کلیسیان فیروزآباد به خاک سپرده می‌شود.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #فیروزآباد #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796457058.3744113,
-    "vip": false,
-    "sig": "photo:058a3c8f7075d9d102696e35081ce985"
   }
 ]
