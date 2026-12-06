@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_4f54945a02.jpg"
+    ],
+    "caption": "",
+    "time": 1796540931.4635108,
+    "vip": false,
+    "sig": "story_photo:4f54945a02be6bb1d118c98d27e534ba"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_b04feb32d3.jpg"
     ],
     "caption": "",
@@ -1159,46 +1169,6 @@
     "sig": "story_photo:f567ea6fbd713066cf0093cf92a40ed3"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3172df9e4f.jpg"
-    ],
-    "caption": "",
-    "time": 1796410975.1552792,
-    "vip": false,
-    "sig": "story_photo:3172df9e4fa019b8b93b54f04a4e4015"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b63a983010.jpg"
-    ],
-    "caption": "",
-    "time": 1796410610.2350569,
-    "vip": false,
-    "sig": "story_photo:b63a983010bd61c4d4eb887fd35b4a23"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7a6e4ec1c2.jpg"
-    ],
-    "caption": "",
-    "time": 1796410238.2239804,
-    "vip": false,
-    "sig": "story_photo:7a6e4ec1c2e8bbf199e7dca84ce8cb98"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ada9872e32.jpg"
-    ],
-    "caption": "",
-    "time": 1796409871.5714827,
-    "vip": false,
-    "sig": "story_photo:ada9872e324841e2d6e2419ed52ac049"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_9524024772_0.jpg",
@@ -1521,16 +1491,5 @@
     "time": 1796413130.3803816,
     "vip": false,
     "sig": "photo:585b2a1465be3b916d48b84364248034"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_7ef87443d1_0.jpg",
-      "drafts/ready_album_7ef87443d1_1.jpg"
-    ],
-    "caption": "⭕️ تخصیص ۱۰۰ میلیارد تومان اعتبار برای تکمیل؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nعضو هیئت‌مدیره شرکت فرودگاه‌ها و ناوبری هوایی ایران از بهره‌برداری پروژه‌های کلیدی فرودگاه شیراز در ماه‌های آینده خبر داد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #جهرم #استان_فارس #اخبار_شیراز #مدیریت_شهری",
-    "time": 1796410240.1243758,
-    "vip": false,
-    "sig": "album:7ef87443d1f23549a572fe8eab0c0d58"
   }
 ]
