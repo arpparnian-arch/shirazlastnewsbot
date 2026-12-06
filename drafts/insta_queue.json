@@ -219,14 +219,14 @@
     "sig": "reel:888ffbb65b8d3d3121a3debe8eaa0b61"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_702a1cc27e.mp4"
+      "drafts/ready_story_photo_bedb7a8ab8.jpg"
     ],
-    "caption": "⭕️ ۳ ویدئو از لحظه سقوط جنگنده اف۱۶؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nدر برخی از رسانه‌ها تصاویری که گفته می‌شود توسط مردم محلی از جنگنده در حال سقوط فیلمبرداری شده منتشر شده است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796447079.0495403,
+    "caption": "",
+    "time": 1796576951.0441375,
     "vip": false,
-    "sig": "reel:702a1cc27ec26f12176a0c45e5050530"
+    "sig": "story_photo:bedb7a8ab89aaaff2fb24955863b39cd"
   },
   {
     "type": "story_video",
@@ -1717,16 +1717,6 @@
     "time": 1796448509.7154436,
     "vip": false,
     "sig": "story_photo:3b3acf3a526118d847f912c83f7ba7a9"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_702a1cc27e.mp4"
-    ],
-    "caption": "",
-    "time": 1796447082.4557474,
-    "vip": false,
-    "sig": "story_video:702a1cc27ec26f12176a0c45e5050530"
   },
   {
     "type": "album",
