@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_ecf79c3ba6.jpg"
+    ],
+    "caption": "",
+    "time": 1796628088.3918731,
+    "vip": false,
+    "sig": "story_photo:ecf79c3ba666217554190037681a52b7"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_f158f37d60.jpg"
     ],
     "caption": "",
@@ -1069,16 +1079,6 @@
     "sig": "story_photo:2571f26857595a3b2dcdec82f2c80640"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7c28f932f8.jpg"
-    ],
-    "caption": "",
-    "time": 1796498134.3731594,
-    "vip": false,
-    "sig": "story_photo:7c28f932f8072d1871ee57b6e3cb34d4"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_606157e620_0.jpg",
@@ -1412,16 +1412,5 @@
     "time": 1796499904.879779,
     "vip": false,
     "sig": "photo:0d74c7636a1d412951ff39955f0901f5"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_079735947f_0.jpg",
-      "drafts/ready_album_079735947f_1.jpg"
-    ],
-    "caption": "⭕️ درگیری ۲ دوست در شیراز منجر به قتل؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفرمانده انتظامی استان فارس گفت: جوانی که شب گذشته ۱۳ آذر، دوست خود را به قتل رسانده بود، با تدابیر و پیگیری‌های ویژه پلیس، تسلیم قانون شد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1796498136.7953243,
-    "vip": false,
-    "sig": "album:079735947f8c25fecae7bf7dec2aee49"
   }
 ]
