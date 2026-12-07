@@ -159,6 +159,16 @@
     "sig": "reel:64af461d3c72dce2a20030776186ac3f"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_3362666c75.jpg"
+    ],
+    "caption": "",
+    "time": 1796621890.316816,
+    "vip": false,
+    "sig": "story_photo:3362666c75ffea6e172b7b3184ec839b"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_c1d2da51c9.mp4"
@@ -999,26 +1009,6 @@
     "sig": "story_photo:5f03eb386706957f95d36fb5b602a27b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_01ba2793ae.jpg"
-    ],
-    "caption": "",
-    "time": 1796490929.083461,
-    "vip": false,
-    "sig": "story_photo:01ba2793ae4164104482122e6ac13892"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1e66e6c3e9.jpg"
-    ],
-    "caption": "",
-    "time": 1796490558.0657456,
-    "vip": false,
-    "sig": "story_photo:1e66e6c3e90771d677ec82b6bb377510"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_eb74700039_0.jpg",
@@ -1341,16 +1331,5 @@
     "time": 1796492659.9800801,
     "vip": false,
     "sig": "photo:8b0b2225823679fe9d0e876638b2bedf"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5a0468418f_0.jpg",
-      "drafts/ready_album_5a0468418f_1.jpg"
-    ],
-    "caption": "⭕️ تنها دغدغه تیم فجر سپاسی، پشتیبانی مالی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسرمربی تیم فوتبال فجر شهید سپاسی شیراز با بیان اینکه این تیم روزهای خوبی را پشت سر می‌گذارد، گفت: تنها دغدغه فعلی مجموعه فجر، پشتیبانی مالی و پرداخت به‌موقع تعهدات باشگاه به بازیکنان است تا مشکلات مالی بر روند نتیجه‌گیری تیم تاثیر نگذارد.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #فجر_سپاسی #فوتبال",
-    "time": 1796490559.877874,
-    "vip": false,
-    "sig": "album:5a0468418fb30ed8d5ac6bdfe8a245e3"
   }
 ]
