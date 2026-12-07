@@ -219,6 +219,16 @@
     "sig": "reel:5d18a23d5fbfc9f051b309e743851cc9"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_c1ae9201ff.jpg"
+    ],
+    "caption": "",
+    "time": 1796665490.7762566,
+    "vip": false,
+    "sig": "story_photo:c1ae9201ffc5f78ca4eade6b472230f9"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_574da2526d.mp4"
@@ -1579,26 +1589,6 @@
     "sig": "story_photo:80576b3b8b7624ade31efe573993568c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c58787d233.jpg"
-    ],
-    "caption": "",
-    "time": 1796535868.6003036,
-    "vip": false,
-    "sig": "story_photo:c58787d233bc8376723423e7a0439b3c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_dd9b2a97db.jpg"
-    ],
-    "caption": "",
-    "time": 1796535491.2450318,
-    "vip": false,
-    "sig": "story_photo:dd9b2a97db688030bf23c92c2a860c55"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_ad40bebb20.jpg"
@@ -2047,15 +2037,5 @@
     "time": 1796537389.4613414,
     "vip": false,
     "sig": "photo:ce0734240d9a9b59c7bdcc6b076baea5"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_6ca6e1df59.jpg"
-    ],
-    "caption": "⭕️ اختصاص ۲.۵ میلیارد تومان مسئولیت اجتماعی صنایع؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرکل بهزیستی استان فارس از اختصاص بیش از ۲ میلیارد و ۵۰۰ میلیون تومان منابع نقدی و غیرنقدی از سوی صنایع، شرکت‌ها و بنگاه‌های اقتصادی استان در قالب مسئولیت اجتماعی به جامعه هدف این اداره‌کل خبر داد و گفت: این حمایت‌ها در بخش‌های مختلفی از جمله مراکز تحت پوشش، زنان و خانواده، کودکان و نوجوانان، افراد دارای معلولیت و برنامه‌های پیشگیری از آسیب‌های اجتماعی هزینه شده است.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #خبر_شیراز",
-    "time": 1796535494.276553,
-    "vip": false,
-    "sig": "photo:6ca6e1df59236124e69627ae2e4dc925"
   }
 ]
