@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_bcb9c6317d.jpg"
+    ],
+    "caption": "",
+    "time": 1796619411.8546276,
+    "vip": false,
+    "sig": "story_photo:bcb9c6317d7a9ddfb4340e6d6d99f093"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9997738830.jpg"
     ],
     "caption": "",
@@ -1009,26 +1019,6 @@
     "sig": "story_video:66c92f239db6c51ee630f57f0f9cc630"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_411ad3a38d.jpg"
-    ],
-    "caption": "",
-    "time": 1796489061.4928079,
-    "vip": false,
-    "sig": "story_photo:411ad3a38db905b1b9f11fe7db1240ba"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_42849d86dd.jpg"
-    ],
-    "caption": "",
-    "time": 1796488694.2931592,
-    "vip": false,
-    "sig": "story_photo:42849d86dd3d03dad9b39e44f85c9c52"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_d45117e701.jpg"
@@ -1351,16 +1341,5 @@
     "time": 1796490559.877874,
     "vip": false,
     "sig": "album:5a0468418fb30ed8d5ac6bdfe8a245e3"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_8bba6efb00_0.jpg",
-      "drafts/ready_album_8bba6efb00_1.jpg"
-    ],
-    "caption": "⭕️ غیرحضوری شدن مقطع ابتدایی شیراز و صدرا؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nبر اساس اطلاعیه آموزش‌وپرورش فارس، مدارس ابتدایی شیراز و صدرا فردا به صورت مجازی برگزار می‌شود و سایر دوره‌ها حضوری است.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #طلا #تعطیلی_مدارس",
-    "time": 1796489063.293897,
-    "vip": false,
-    "sig": "album:8bba6efb00a36776091b4e60b68268ff"
   }
 ]
