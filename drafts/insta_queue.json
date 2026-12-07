@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_a9c4ed6c1a.jpg"
+    ],
+    "caption": "",
+    "time": 1796630206.6901922,
+    "vip": false,
+    "sig": "story_photo:a9c4ed6c1a64c2e41aa227d5c55fee03"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_cf4f2d58e8.jpg"
     ],
     "caption": "",
@@ -1089,16 +1099,6 @@
     "sig": "story_photo:df02c68e14c1f7c52bbd32249f9c9eac"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_2571f26857.jpg"
-    ],
-    "caption": "",
-    "time": 1796499902.7475736,
-    "vip": false,
-    "sig": "story_photo:2571f26857595a3b2dcdec82f2c80640"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_606157e620_0.jpg",
@@ -1422,15 +1422,5 @@
     "time": 1796529438.819699,
     "vip": false,
     "sig": "photo:4b917c947a4a3238475f27c43aece841"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_0d74c7636a.jpg"
-    ],
-    "caption": "⭕️ یک سال پس از مداخله آمریکا؛ وعده؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nدر تمام نقاط کشور به‌جز کاراکاس، پایتخت، برق بدون هیچ هشدار قبلی قطع می‌شود و این قطعی‌ها ساعت‌ها ادامه پیدا می‌کند.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796499904.879779,
-    "vip": false,
-    "sig": "photo:0d74c7636a1d412951ff39955f0901f5"
   }
 ]
