@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_9997738830.jpg"
+    ],
+    "caption": "",
+    "time": 1796618292.9129474,
+    "vip": false,
+    "sig": "story_photo:9997738830a53bcf08b09d5ad2c3981f"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_aff392320b.jpg"
     ],
     "caption": "",
@@ -1019,16 +1029,6 @@
     "sig": "story_photo:42849d86dd3d03dad9b39e44f85c9c52"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_37d3168fa2.jpg"
-    ],
-    "caption": "",
-    "time": 1796487707.6693246,
-    "vip": false,
-    "sig": "story_photo:37d3168fa2bee28b2c40b6a20b66ae80"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_d45117e701.jpg"
@@ -1362,15 +1362,5 @@
     "time": 1796489063.293897,
     "vip": false,
     "sig": "album:8bba6efb00a36776091b4e60b68268ff"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_78db3dfe6b.jpg"
-    ],
-    "caption": "⭕️ توزیع ۱۶۰ تن بذر اصلاح شده گندم؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n۱۶۰ تن بذر اصلاح شده گندم و جو با هدف ارتقای عملکرد مزارع و افزایش تولید محصولات در شهرستان پاسارگاد توزیع شد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #پاسارگاد #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796487709.9826252,
-    "vip": false,
-    "sig": "photo:78db3dfe6ba9ed2c68810cfb00274df8"
   }
 ]
