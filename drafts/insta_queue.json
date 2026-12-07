@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_a176236ac2.jpg"
+    ],
+    "caption": "",
+    "time": 1796659848.4511628,
+    "vip": false,
+    "sig": "story_photo:a176236ac241b67b0a60209f9c8e3d81"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_e040dc8c02.jpg"
     ],
     "caption": "",
@@ -1599,16 +1609,6 @@
     "sig": "story_photo:019bbb543420daafda06b9dc202fc1a2"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_df02c68e14.jpg"
-    ],
-    "caption": "",
-    "time": 1796529435.7713614,
-    "vip": false,
-    "sig": "story_photo:df02c68e14c1f7c52bbd32249f9c9eac"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_ad40bebb20.jpg"
@@ -2078,15 +2078,5 @@
     "time": 1796532280.3228962,
     "vip": false,
     "sig": "album:301c9f5a5593510ce2957d7c6e7b4f10"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_4b917c947a.jpg"
-    ],
-    "caption": "⭕️ افسانه «بهشت هویدا» در شبکه اینترنشنال؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nدر حالی که مجری شبکه صهیونیستی اینترنشنال در تازه‌ترین برنامه خود کوشیده با تکیه بر روایت‌های اینستاگرامی، دوران ۱۳ ساله نخست‌وزیری امیرعباس هویدا را «دوره طلایی ثبات قیمت‌ها» و «بهشت» جلوه دهد، اسناد تاریخی و اعترافات کارگزاران رژیم پهلوی این ادعا را به‌طور کامل رد می‌کند.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#شیراز #فسا #استان_فارس #اخبار_شیراز #طلا #سیاست",
-    "time": 1796529438.819699,
-    "vip": false,
-    "sig": "photo:4b917c947a4a3238475f27c43aece841"
   }
 ]
