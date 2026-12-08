@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_5682cdb272.jpg"
+    ],
+    "caption": "",
+    "time": 1796715869.897611,
+    "vip": false,
+    "sig": "story_photo:5682cdb2727b01013167befa1b545fb5"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_8edaaba76c.jpg"
     ],
     "caption": "",
@@ -1029,16 +1039,6 @@
     "sig": "story_photo:f2ba6293cb36713e3eb08c47d0f7f4f1"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b1de488b0a.jpg"
-    ],
-    "caption": "",
-    "time": 1796584547.2262077,
-    "vip": false,
-    "sig": "story_photo:b1de488b0a8a736953cac9416691d5ed"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_276f2cf7bb_0.jpg",
@@ -1349,16 +1349,5 @@
     "time": 1796587367.6650708,
     "vip": false,
     "sig": "photo:9b2af9cc78cb26088f2e35c46357da7a"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_2069d5c2e2_0.jpg",
-      "drafts/ready_album_2069d5c2e2_1.jpg"
-    ],
-    "caption": "⭕️ تکمیل خطوط مترو شیراز 110 هزار میلیارد؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون حمل‌ونقل و ترافیک شهرداری شیراز گفت: تکمیل خطوط 2، 3 و 4 تا افق 1411 به حدود 110 هزار میلیارد تومان نیاز دارد.\n\n💬 به نظرتون مقصر اصلی این حوادث، بی‌احتیاطی راننده‌هاست یا وضعیت غیراستاندارد جاده و خودروها؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #مدیریت_شهری #خبر_شیراز",
-    "time": 1796584549.6427803,
-    "vip": false,
-    "sig": "album:2069d5c2e2dbaf306ec100c510e8feea"
   }
 ]
