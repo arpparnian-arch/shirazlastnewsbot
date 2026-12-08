@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_6f2740bcae.jpg"
+    ],
+    "caption": "",
+    "time": 1796705454.7399156,
+    "vip": false,
+    "sig": "story_photo:6f2740bcaed84cb5a2e96878ae31b5a8"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_45d57e330b.jpg"
     ],
     "caption": "",
@@ -989,16 +999,6 @@
     "sig": "story_video:6524e99d433b7b0fe0a2ab96af5e8ac8"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6bcd06346d.jpg"
-    ],
-    "caption": "",
-    "time": 1796575474.1537983,
-    "vip": false,
-    "sig": "story_photo:6bcd06346d6c068f6de6399094cd61e8"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_d9d990b04a_0.jpg",
@@ -1309,16 +1309,5 @@
     "time": 1796576953.0025272,
     "vip": false,
     "sig": "album:52b26ffcf1c216452c54554e499c4f88"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_ab48d63ac8_0.jpg",
-      "drafts/ready_album_ab48d63ac8_1.jpg"
-    ],
-    "caption": "⭕️ دستگیری قاتل ۲۳ ساله بلافاصله پس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- فرمانده انتظامی شیراز از دستگیری مردی ۲۳ ساله در محل وقوع قتل خبر داد که در پی درگیری بر سر اختلافات شخصی، مردی ۲۹ ساله را با سلاح سرد به قتل رسانده بود.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1796575476.2529492,
-    "vip": false,
-    "sig": "album:ab48d63ac83bc30cb364716dc8250056"
   }
 ]
