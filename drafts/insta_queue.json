@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_8394c56dd6.jpg"
+    ],
+    "caption": "",
+    "time": 1796757374.9055746,
+    "vip": false,
+    "sig": "story_photo:8394c56dd697ddb91ad24b440d4d9ba8"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_72ed97e737.jpg"
     ],
     "caption": "",
@@ -1419,16 +1429,6 @@
     "sig": "story_photo:ecf79c3ba666217554190037681a52b7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f158f37d60.jpg"
-    ],
-    "caption": "",
-    "time": 1796627713.0702627,
-    "vip": false,
-    "sig": "story_photo:f158f37d6024e22421cc6199fb6af711"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_892e457269_0.jpg",
@@ -1844,16 +1844,5 @@
     "time": 1796630208.608139,
     "vip": false,
     "sig": "photo:8ea128dc3023f97393fe8314a757977f"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_606157e620_0.jpg",
-      "drafts/ready_album_606157e620_1.jpg"
-    ],
-    "caption": "⭕️ کشف ۲۹ دستگاه ماینر غیرمجاز در شیراز؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرعامل شرکت توزیع نیروی برق شیراز از شناسایی و جمع‌آوری ۲۹ دستگاه استخراج غیرمجاز رمزارز در یک باغ‌شهری خبر داد .\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #دلار #خبر_شیراز",
-    "time": 1796627715.0781035,
-    "vip": false,
-    "sig": "album:606157e620a303b2040758b5a7278d01"
   }
 ]
