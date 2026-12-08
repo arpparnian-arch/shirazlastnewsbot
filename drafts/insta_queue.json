@@ -219,14 +219,14 @@
     "sig": "reel:58bc7adc07a11b422aeca641cabb8d29"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_c1d2da51c9.mp4"
+      "drafts/ready_story_photo_b438d12634.jpg"
     ],
-    "caption": "⭕️ تناقض در گفتار امام جماعت مسجد مکی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشایان دنیادیده مجری مجله خبری راس یک: 🔸امام جماعت مسجد مکی اخیرا گفته‌اند کشور را دست ما بدهید تا آن را به عدالت و آزادی برسانیم؛ این درحالی است که او سال ۱۴.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796619818.985609,
+    "caption": "",
+    "time": 1796750128.3103144,
     "vip": false,
-    "sig": "reel:c1d2da51c9760c3ba0bb94113efe839e"
+    "sig": "story_photo:b438d126342a2422ded5737d011fae12"
   },
   {
     "type": "story_video",
@@ -1487,16 +1487,6 @@
     "time": 1796621890.316816,
     "vip": false,
     "sig": "story_photo:3362666c75ffea6e172b7b3184ec839b"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_c1d2da51c9.mp4"
-    ],
-    "caption": "",
-    "time": 1796619822.1355271,
-    "vip": false,
-    "sig": "story_video:c1d2da51c9760c3ba0bb94113efe839e"
   },
   {
     "type": "album",
