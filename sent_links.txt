@@ -1,9 +1,3 @@
-isna.ir/news/1405091510135/%d8%ac%d9%88%d8%ac%d9%87-%d8%b1%db%8c%d8%b2%db%8c-%db%b5-%db%b3%db%b8-%d9%85%db%8c%d9%84%db%8c%d9%88%d9%86-%d9%82%d8%b7%d8%b9%d9%87-%d8%a7%db%8c-%d8%af%d8%b1-%d9%85%d8%b1%d8%ba%d8%af%d8%a7%d8%b1%db%8c-%d9%87%d8%a7%db%8c-%d9%85%d8%b1%d9%88%d8%af%d8%b4%d8%aa-%d8%a7%d8%b2-%d8%a7%d8%a8%d8%aa%d8%af%d8%a7%db%8c
-irib-news.ir/fa/news/5986119/اهدای-خون-در-خرامه-فارس
-id:5986119
-isna.ir/news/1405091510157/%d8%b9%d8%b1%d8%b6-%d9%85%db%8c%d9%88%d9%87-%d9%88-%da%a9%d8%a7%d9%84%d8%a7%d9%87%d8%a7%db%8c-%d8%a7%d8%b3%d8%a7%d8%b3%db%8c-%d8%b4%d8%a8-%db%8c%d9%84%d8%af%d8%a7-%d8%a8%d8%a7-%d8%aa%d8%ae%d9%81%db%8c%d9%81-%d8%af%d8%b1-%d8%a8%d8%a7%d8%b2%d8%a7%d8%b1%da%86%d9%87-%d9%87%d8%a7%db%8c-%d8%b4%db%8c%d8%b1%d8%a7%d8%b2
-id:140509151015
-id:5986157
 irib-news.ir/fa/news/5986157/حمید-بورد-5-8-میلیون-متر-مکعب-گاز-صرفه-جویی-کرده-ایم
 irib-news.ir/fa/news/5986132/انحراف-خودرو-در-محور-قیروکارزین-به-فیروزآباد-با-یک-فوتی
 id:5986132
@@ -1198,3 +1192,9 @@ irib-news.ir/fa/news/5988888/ارتش-جوان-تر-از-همیشه
 id:5988888
 irib-news.ir/fa/news/5988678/لزوم-مدیریت-مصرف-انرژی-در-روز-های-سرد
 id:5988678
+hamshahrionline.ir/news/1092958/%d9%85%d9%88%d8%aa%d9%88%d8%b1-%d9%87%d9%85-%d9%88%d8%b3%db%8c%d9%84%d9%87-%d9%be%d9%88%d9%84%d8%af%d8%a7%d8%b1%d9%87%d8%a7-%d8%b4%d8%af-%d9%88%db%8c%d8%af%d8%a6%d9%88
+hamshahrionline.ir/news/1092940/%d8%b3%d8%ae%d9%86%d8%a7%d9%86-%d8%b1%d8%aa%da%a9%d9%84%db%8c%d9%81-%d9%86%d8%b4%d8%a7%d9%86%d9%87-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d8%b9%d8%b5%d8%b1-%d8%a7%d8%b1%d8%b9%d8%a7%d8%a8-%d8%a7%d8%aa%d9%85%db%8c-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7
+id:1092963
+id:1092940
+id:1092958
+hamshahrionline.ir/photo/1092963/%d8%aa%d8%b1%d8%a7%d9%85%d9%be-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%db%8c%d9%86%d9%81%d9%88%da%af%d8%b1%d8%a7%d9%81%db%8c%da%a9
