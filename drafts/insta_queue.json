@@ -159,14 +159,14 @@
     "sig": "reel:0be77d1a2aca5c01150ba51ab6d50842"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_6524e99d43.mp4"
+      "drafts/ready_story_photo_9d8e54038a.jpg"
     ],
-    "caption": "⭕️ روایت مادر شهیده مهدیس بامری از لحظه؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nمادر شهیده مهدیس بامری از شب حادثه و انتقال دخترش به زاهدان به‌دلیل نبود امکانات پزشکی و لحظات تلخ انتظار پشت اتاق عمل روایت کرد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#زاهدان #حوادث #سلامت #خبر_فوری #اخبار_ایران #ایران",
-    "time": 1796576631.8072371,
+    "caption": "",
+    "time": 1796706549.164017,
     "vip": false,
-    "sig": "reel:6524e99d433b7b0fe0a2ab96af5e8ac8"
+    "sig": "story_photo:9d8e54038a89c31818abfbcb564013e6"
   },
   {
     "type": "story_video",
@@ -1007,16 +1007,6 @@
     "time": 1796576951.0441375,
     "vip": false,
     "sig": "story_photo:bedb7a8ab89aaaff2fb24955863b39cd"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_6524e99d43.mp4"
-    ],
-    "caption": "",
-    "time": 1796576635.0771377,
-    "vip": false,
-    "sig": "story_video:6524e99d433b7b0fe0a2ab96af5e8ac8"
   },
   {
     "type": "album",
