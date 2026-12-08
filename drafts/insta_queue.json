@@ -159,14 +159,14 @@
     "sig": "reel:c1d2da51c9760c3ba0bb94113efe839e"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_0be77d1a2a.mp4"
+      "drafts/ready_story_photo_c7576a0c62.jpg"
     ],
-    "caption": "⭕️ نقش‌آفرینی اجتماعی دانشجویان؛ از تولید علم؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاز تولید علم تا حضور در میدان؛ دانشجویان ایران با حضور فعال در ۲۸۰ شبِ تجمعات ملی، مسئولیت اجتماعی خود را در دفاع از میهن به نمایش گذاشته‌اند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796582402.0338984,
+    "caption": "",
+    "time": 1796712662.3912725,
     "vip": false,
-    "sig": "reel:0be77d1a2aca5c01150ba51ab6d50842"
+    "sig": "story_photo:c7576a0c6299c69c611773118c9f413b"
   },
   {
     "type": "story_video",
@@ -997,16 +997,6 @@
     "time": 1796584547.2262077,
     "vip": false,
     "sig": "story_photo:b1de488b0a8a736953cac9416691d5ed"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_0be77d1a2a.mp4"
-    ],
-    "caption": "",
-    "time": 1796582406.5366108,
-    "vip": false,
-    "sig": "story_video:0be77d1a2aca5c01150ba51ab6d50842"
   },
   {
     "type": "photo",
