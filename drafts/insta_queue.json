@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_6748ac9954.jpg"
+    ],
+    "caption": "",
+    "time": 1796709810.022068,
+    "vip": false,
+    "sig": "story_photo:6748ac99542c1f7db6acaf046b937eb3"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9d8e54038a.jpg"
     ],
     "caption": "",
@@ -959,46 +969,6 @@
     "sig": "story_video:0be77d1a2aca5c01150ba51ab6d50842"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f3b6776453.jpg"
-    ],
-    "caption": "",
-    "time": 1796578707.4266486,
-    "vip": false,
-    "sig": "story_photo:f3b67764532dea6f69a09337bd19993e"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f4df9d24ad.jpg"
-    ],
-    "caption": "",
-    "time": 1796578073.865733,
-    "vip": false,
-    "sig": "story_photo:f4df9d24ada67d96f3743d3b40477ba3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7b6e9e9ea0.jpg"
-    ],
-    "caption": "",
-    "time": 1796577710.763437,
-    "vip": false,
-    "sig": "story_photo:7b6e9e9ea0493f999a625b50c76e76c2"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e7e3719cb2.jpg"
-    ],
-    "caption": "",
-    "time": 1796577334.0973835,
-    "vip": false,
-    "sig": "story_photo:e7e3719cb23f65a1256ccbe6a475b453"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ec1cfa6414_0.jpg",
@@ -1299,26 +1269,5 @@
     "time": 1796584549.6427803,
     "vip": false,
     "sig": "album:2069d5c2e2dbaf306ec100c510e8feea"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_8409402d42.jpg"
-    ],
-    "caption": "⭕️ هشدار هواشناسی فارس؛ بارش‌ها دوشنبه شدت می‌گیرد؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nمدیرکل هواشناسی استان فارس از ورود سامانه بارشی به استان از امروز، یکشنبه 15 آذرماه خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1796578709.8664417,
-    "vip": false,
-    "sig": "photo:8409402d42e291f21f5e9dfe9203c1bf"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_52b26ffcf1_0.jpg",
-      "drafts/ready_album_52b26ffcf1_1.jpg"
-    ],
-    "caption": "⭕️ فجر باید تا آخرین لحظه از نتیجه؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسرمربی تیم فوتبال فجر شهید سپاسی شیراز پس از تساوی ۲ بر ۲ برابر استقلال خوزستان گفت: تیمش با وجود ارائه فوتبال خوب و رسیدن به برتری ۲ گله، نتوانست از این نتیجه محافظت کند و سه امتیاز را از دست داد و این اتفاق نشان می‌دهد بازیکنان فجر باید در کنار توانایی فنی، برای حفظ تمرکز و مراقبت از نتیجه تا آخرین لحظه مسابقه به بلوغ بیشتری برسند.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #استقلال #فوتبال",
-    "time": 1796576953.0025272,
-    "vip": false,
-    "sig": "album:52b26ffcf1c216452c54554e499c4f88"
   }
 ]
