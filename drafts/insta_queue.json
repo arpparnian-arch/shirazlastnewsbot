@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_71728dda3f.jpg"
+    ],
+    "caption": "",
+    "time": 1796796166.6538823,
+    "vip": false,
+    "sig": "story_photo:71728dda3f0a925b6ed2aabb5c11559e"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_22f993f49c.jpg"
     ],
     "caption": "",
@@ -889,16 +899,6 @@
     "sig": "story_video:895a38f9dbffdc1317679f4ec6b8b90a"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c1ae9201ff.jpg"
-    ],
-    "caption": "",
-    "time": 1796665490.7762566,
-    "vip": false,
-    "sig": "story_photo:c1ae9201ffc5f78ca4eade6b472230f9"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_5e53f9a6f6_0.jpg",
@@ -1169,15 +1169,5 @@
     "time": 1796673816.7032683,
     "vip": false,
     "sig": "photo:4ec4b2fe007027d14c7d599bf7eaaac2"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_5585f16a5a.jpg"
-    ],
-    "caption": "⭕️ جشنواره تئاتر خیابانی شیراز در زمستان برگزار شود؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون امور گردشگری و زیارت استانداری فارس با تأکید بر ظرفیت بافت تاریخی شیراز برای میزبانی از اجراهای نمایشی، خواستار برگزاری جشنواره تئاتر خیابانی شیراز در زمستان و اجرای آثار برگزیده آن برای گردشگران در ایام نوروز شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #گردشگری #شیرازگردی",
-    "time": 1796665493.5001438,
-    "vip": false,
-    "sig": "photo:5585f16a5a25b659c7db9d57c3876ca4"
   }
 ]
