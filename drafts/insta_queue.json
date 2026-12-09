@@ -219,6 +219,16 @@
     "sig": "reel:821d45bad18e86b9fa4367e11abf6ec6"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_bdfffdb565.jpg"
+    ],
+    "caption": "",
+    "time": 1796836543.2552342,
+    "vip": false,
+    "sig": "story_photo:bdfffdb565ec4009206a9bb1633ba5c4"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_c362b44da4.mp4"
@@ -1399,16 +1409,6 @@
     "sig": "story_photo:6748ac99542c1f7db6acaf046b937eb3"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9d8e54038a.jpg"
-    ],
-    "caption": "",
-    "time": 1796706549.164017,
-    "vip": false,
-    "sig": "story_photo:9d8e54038a89c31818abfbcb564013e6"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_33d2b7ca44_0.jpg",
@@ -1786,16 +1786,5 @@
     "time": 1796709811.9867723,
     "vip": false,
     "sig": "photo:bd0295f351a8d8978940c3e35222b638"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_ec1cfa6414_0.jpg",
-      "drafts/ready_album_ec1cfa6414_1.jpg"
-    ],
-    "caption": "⭕️ راه اندازی مدرسه مجازی «خونخواهی خورشید» در فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز-دبیر هنرواره ملی حماسی «خونخواهی خورشید» از طراحی مدرسه مجازی خونخواهی در فارس خبر داد و گفت: علاقه‌مندان می توانند با شرکت در دوره‌های آموزشی این سامانه گواهی آموزشی دریافت کنند.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #تعطیلی_مدارس #خبر_شیراز",
-    "time": 1796706551.177859,
-    "vip": false,
-    "sig": "album:ec1cfa6414f5299ef5cf367603cf3e03"
   }
 ]
