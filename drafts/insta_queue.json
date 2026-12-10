@@ -149,14 +149,14 @@
     "sig": "reel:4f48656708de209b6027a86816c4c387"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_dbfb5ff13a.mp4"
+      "drafts/ready_story_photo_3a76cb8db0.jpg"
     ],
-    "caption": "⭕️ درمورد نقش دولت در دی میپرسم شما؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n🔸برشی از صحبت های دانشجویان دانشگاه صنعتی امیر کبیر در روز دانشجو.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#تعطیلی_مدارس #سیاست #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796755244.722631,
+    "caption": "",
+    "time": 1796884915.2125711,
     "vip": false,
-    "sig": "reel:dbfb5ff13aa22a622b8028bdd04e7986"
+    "sig": "story_photo:3a76cb8db0307bcece631c079e26b4bf"
   },
   {
     "type": "story_photo",
@@ -897,16 +897,6 @@
     "time": 1796756613.63229,
     "vip": false,
     "sig": "story_photo:ff3cc967ce44a41ad64b397d28bfcebd"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_dbfb5ff13a.mp4"
-    ],
-    "caption": "",
-    "time": 1796755247.9006293,
-    "vip": false,
-    "sig": "story_video:dbfb5ff13aa22a622b8028bdd04e7986"
   },
   {
     "type": "photo",
