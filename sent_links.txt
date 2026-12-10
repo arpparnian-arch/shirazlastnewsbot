@@ -1,5 +1,3 @@
-id:7036697
-id:1858128
 mashreghnews.ir/news/1858128/%d9%81%db%8c%d9%84%d9%85-%d8%b1%d9%88%d8%b4%d9%86%da%af%d8%b1%db%8c-%da%a9%d8%b3%d8%b1%db%8c-%d8%b7%d8%a7%d9%87%d8%b1%db%8c-%d8%af%d8%b1-%d9%85%d9%88%d8%b1%d8%af-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7%d8%af-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3
 id:7036719
 id:7036656
@@ -1198,3 +1196,5 @@ isna.ir/news/1405091913228/%db%b5%db%b5-%da%af%d8%b1%d8%af%d9%86%d9%87-%d8%a8%d8
 id:140509191322
 id:5990034
 irib-news.ir/fa/news/5990034/وضعیت-آب-و-هوای-کشور-1405-09-19
+isna.ir/news/1405091913231/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%da%a9%d8%b4%d8%aa-%d8%a8%db%8c-%d8%ae%d8%a7%da%a9-%d9%88%d8%b1%d8%b2%db%8c-%d8%af%d8%b1-%db%b4%db%b0%db%b8%db%b0-%d9%87%da%a9%d8%aa%d8%a7%d8%b1-%d8%a7%d8%b2-%d8%a7%d8%b1%d8%a7%d8%b6%db%8c-%da%a9%d8%b4%d8%a7%d9%88%d8%b1%d8%b2%db%8c-%d8%af%d8%a7%d8%b1%d8%a7%d8%a8
+id:140509191323
