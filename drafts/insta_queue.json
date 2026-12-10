@@ -219,14 +219,14 @@
     "sig": "reel:c1855cf92f1268dbbb5a15dc23b72dae"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_268792fe53.mp4"
+      "drafts/ready_story_photo_e030f0641e.jpg"
     ],
-    "caption": "⭕️ درخواست مودبانه این گربه برای غذا میلیونی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nویدئویی از درخواست مودبانه یک گربه برای غذا در استانبول در فضای مجازی پربازدید شد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796798599.7464027,
+    "caption": "",
+    "time": 1796928266.8649106,
     "vip": false,
-    "sig": "reel:268792fe5356e2c9d4851c20370c9558"
+    "sig": "story_photo:e030f0641ed9e4e1c35a64930099cb35"
   },
   {
     "type": "story_video",
@@ -1497,16 +1497,6 @@
     "time": 1796799035.346334,
     "vip": false,
     "sig": "story_photo:7591b8df989eec761a49159a911af00c"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_268792fe53.mp4"
-    ],
-    "caption": "",
-    "time": 1796798603.4400885,
-    "vip": false,
-    "sig": "story_video:268792fe5356e2c9d4851c20370c9558"
   },
   {
     "type": "photo",
