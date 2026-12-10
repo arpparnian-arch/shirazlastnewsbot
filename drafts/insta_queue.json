@@ -159,6 +159,16 @@
     "sig": "reel:dbfb5ff13aa22a622b8028bdd04e7986"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_e95ca07d9a.jpg"
+    ],
+    "caption": "",
+    "time": 1796881110.1588356,
+    "vip": false,
+    "sig": "story_photo:e95ca07d9adc31c5292e80a952283dfa"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_4bcb9af402.mp4"
@@ -889,26 +899,6 @@
     "sig": "story_photo:5858cf81a79ca40aa17fd34874f0f47a"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1b7c5a9e13.jpg"
-    ],
-    "caption": "",
-    "time": 1796750505.8160465,
-    "vip": false,
-    "sig": "story_photo:1b7c5a9e138d1c4da98e670c7e6cfeca"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b438d12634.jpg"
-    ],
-    "caption": "",
-    "time": 1796750128.3103144,
-    "vip": false,
-    "sig": "story_photo:b438d126342a2422ded5737d011fae12"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_a7a2765936.jpg"
@@ -1159,16 +1149,5 @@
     "time": 1796754096.2413406,
     "vip": false,
     "sig": "photo:0313a156377a4f8ecee400944e9b18e4"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_88677d207f_0.jpg",
-      "drafts/ready_album_88677d207f_1.jpg"
-    ],
-    "caption": "⭕️ هشدار ۱۹ تشکل انقلابی فارس درباره پیامدهای؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nشیراز- ۱۹ تشکل انقلابی استان فارس با انتشار بیانیه‌ای نسبت به پیامدهای نشست «ایران؛ اقتدار و تفاهم» در شیراز و احتمال تشدید اختلافات سیاسی و تضعیف انسجام اجتماعی هشدار دادند.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1796750130.9608076,
-    "vip": false,
-    "sig": "album:88677d207f2beb2e84659532b06ffdee"
   }
 ]
