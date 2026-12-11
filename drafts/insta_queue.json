@@ -219,6 +219,16 @@
     "sig": "reel:4bcb9af402143f5fe3b136e4c3808186"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_c892cf3a85.jpg"
+    ],
+    "caption": "",
+    "time": 1797005351.5851417,
+    "vip": false,
+    "sig": "story_photo:c892cf3a85fe13db410e70f6ccbef71d"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_507ab67988.mp4"
@@ -1309,16 +1319,6 @@
     "sig": "story_video:4bcb9af402143f5fe3b136e4c3808186"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c74740a288.jpg"
-    ],
-    "caption": "",
-    "time": 1796874273.6820934,
-    "vip": false,
-    "sig": "story_photo:c74740a288c2c060daa7a4c028dab9e8"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ec04a384ef_0.jpg",
@@ -1708,15 +1708,5 @@
     "time": 1796881112.3285189,
     "vip": false,
     "sig": "photo:14b2512df091ef9b5fe5acbc3fadc474"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_a7a2765936.jpg"
-    ],
-    "caption": "⭕️ واکنش استاندار فارس به انتقادات درباره تأخیر؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nاستاندار فارس گفت: تصمیم درباره غیرحضوری‌شدن مدارس و دورکاری، بر اساس ارزیابی دانشگاه علوم پزشکی انجام می‌شود.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #دلار #تعطیلی_مدارس #سلامت",
-    "time": 1796874276.4429634,
-    "vip": false,
-    "sig": "photo:a7a27659362fb0e0a15a62684342b2bf"
   }
 ]
