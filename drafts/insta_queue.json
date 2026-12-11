@@ -219,14 +219,14 @@
     "sig": "reel:5791a99d754c063f590d99a8505e02ce"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_309fd6f4ee.mp4"
+      "drafts/ready_story_photo_2517427feb.jpg"
     ],
-    "caption": "⭕️ وضعیت آب و هوای کشور ۱۴۰۵؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nسازمان هواشناسی امروز برای نوار شرقی کشور افزایش ابر و گاهی رگبار باران و بارش برف و وزش باد پیش‌بینی کرده است.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#هواشناسی #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1796886585.5632796,
+    "caption": "",
+    "time": 1797017903.3918104,
     "vip": false,
-    "sig": "reel:309fd6f4eea44bfe09037129c604748c"
+    "sig": "story_photo:2517427febb8c33a21a59bdf8e048751"
   },
   {
     "type": "story_video",
@@ -1279,66 +1279,6 @@
     "sig": "story_photo:1870dcee48275e1fa00e44af58acd782"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_29875bdd00.jpg"
-    ],
-    "caption": "",
-    "time": 1796888300.5967295,
-    "vip": false,
-    "sig": "story_photo:29875bdd004a67614c3f120abab003c5"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_649a566230.jpg"
-    ],
-    "caption": "",
-    "time": 1796887349.143075,
-    "vip": false,
-    "sig": "story_photo:649a5662303de603918eb8da85412920"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5013c9ffa5.jpg"
-    ],
-    "caption": "",
-    "time": 1796886985.131841,
-    "vip": false,
-    "sig": "story_photo:5013c9ffa51cfb624ae7175a4c0e4f5e"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_bf3604a564.jpg"
-    ],
-    "caption": "",
-    "time": 1796886621.9192939,
-    "vip": false,
-    "sig": "story_photo:bf3604a564964a1bdc15d725d81b61dc"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_309fd6f4ee.mp4"
-    ],
-    "caption": "",
-    "time": 1796886589.1219146,
-    "vip": false,
-    "sig": "story_video:309fd6f4eea44bfe09037129c604748c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b0f7ece44d.jpg"
-    ],
-    "caption": "",
-    "time": 1796885673.5962825,
-    "vip": false,
-    "sig": "story_photo:b0f7ece44db61e39816b6099d6ef8ae7"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_b592ad1aa1.jpg"
@@ -1728,16 +1668,5 @@
     "time": 1796890160.7313936,
     "vip": false,
     "sig": "photo:6885d7a741cba0545bc27917c0e99146"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_813bde9d6d_0.jpg",
-      "drafts/ready_album_813bde9d6d_1.jpg"
-    ],
-    "caption": "⭕️ رفع ۱۸۶ عیب شبکه برق در ۳؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیر امور خدمات فنی و نگهداشت شبکه شرکت توزیع نیروی برق شیراز از رفع ۱۸۶ عیب اولویت‌دار در سه فیدر فشار متوسط استان فارس خبر داد و گفت: در این عملیات، ۴۲ پایه شبکه نیز سرویس و اصلاح و ۲۶ دستگاه پست زمینی و هوایی نگهداری شد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1796887351.0949945,
-    "vip": false,
-    "sig": "album:813bde9d6dfffa2cb11037d73917acf3"
   }
 ]
