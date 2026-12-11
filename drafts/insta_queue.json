@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_502b900467.jpg"
+    ],
+    "caption": "",
+    "time": 1797012974.748847,
+    "vip": false,
+    "sig": "story_photo:502b900467d3d402dc0c725716461440"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_89c0c7e4ab.jpg"
     ],
     "caption": "",
@@ -1339,26 +1349,6 @@
     "sig": "story_photo:3bc9d62731a3ac763e31431f6b1f22ff"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d20ff63b6f.jpg"
-    ],
-    "caption": "",
-    "time": 1796883366.081283,
-    "vip": false,
-    "sig": "story_photo:d20ff63b6fcb282c88f707016672278c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e95ca07d9a.jpg"
-    ],
-    "caption": "",
-    "time": 1796881110.1588356,
-    "vip": false,
-    "sig": "story_photo:e95ca07d9adc31c5292e80a952283dfa"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_f5676f6b8e_0.jpg",
@@ -1760,25 +1750,5 @@
     "time": 1796885288.6876419,
     "vip": false,
     "sig": "album:9cac6fa3e8735cc3ebc2de0b5394833d"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_57b2202118.jpg"
-    ],
-    "caption": "⭕️ صعود بانوان فجر به مرحله دوم لیگ؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nبانوان فجر شهید سپاسی با پیروزی مقابل ذوب‌آهن به مرحله دوم لیگ دسته دوم صعود کردند .\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #خبر_شیراز",
-    "time": 1796883368.253194,
-    "vip": false,
-    "sig": "photo:57b22021183a4aa8d951df796293ed1f"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_14b2512df0.jpg"
-    ],
-    "caption": "⭕️ مهار هشت نزاع مسلحانه در فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفرمانده انتظامی استان فارس از مهار هشت مورد نزاع مسلحانه گزارش‌شده طی دو هفته اخیر خبر داد و گفت: در جریان این عملیات‌های پلیسی، هفت متهم دستگیر و هفت قبضه سلاح غیرمجاز نیز کشف شد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1796881112.3285189,
-    "vip": false,
-    "sig": "photo:14b2512df091ef9b5fe5acbc3fadc474"
   }
 ]
