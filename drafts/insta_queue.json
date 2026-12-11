@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_ae46bf17d1.jpg"
+    ],
+    "caption": "",
+    "time": 1796975431.2752807,
+    "vip": false,
+    "sig": "story_photo:ae46bf17d15ed44f9e0d00b67b1d15d9"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_89c93bc61c.jpg"
     ],
     "caption": "",
@@ -939,16 +949,6 @@
     "sig": "story_photo:c74740a288c2c060daa7a4c028dab9e8"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_22d27a5ba5.jpg"
-    ],
-    "caption": "",
-    "time": 1796845483.9153802,
-    "vip": false,
-    "sig": "story_photo:22d27a5ba5eff85e3aec93ecf0ea833e"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_bd6c5beb10_0.jpg",
@@ -1222,15 +1222,5 @@
     "time": 1796874276.4429634,
     "vip": false,
     "sig": "photo:a7a27659362fb0e0a15a62684342b2bf"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_f0c62f2081.jpg"
-    ],
-    "caption": "⭕️ نقد عملکرد وزیر تعاون باید به دور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس مجمع نمایندگان استان فارس در مجلس شورای اسلامی، با تأکید بر ضرورت حمایت از وزیر تعاون، کار و رفاه اجتماعی گفت: احمد میدری از جمله وزیرانی است که با دانش، تخصص و شناخت مسائل حوزه مسئولیت خود فعالیت می‌کند و نباید اجازه داد برخی حاشیه‌ها و عملکردهای نادرست در سطوح اجرایی، به پای شخص وزیر نوشته شود.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1796845485.7892365,
-    "vip": false,
-    "sig": "photo:f0c62f208148d762a70dc0c1206e42ff"
   }
 ]
