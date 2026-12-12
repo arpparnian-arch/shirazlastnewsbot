@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_777e7ffb51.jpg"
+    ],
+    "caption": "",
+    "time": 1797090446.3475416,
+    "vip": false,
+    "sig": "story_photo:777e7ffb516caf6a0791b0e256b11271"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_8927d9a5b5.jpg"
     ],
     "caption": "",
@@ -1239,16 +1249,6 @@
     "sig": "story_photo:b53158b082a6013d66fb3ef50f535b40"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5d248b7bb5.jpg"
-    ],
-    "caption": "",
-    "time": 1796960672.219917,
-    "vip": false,
-    "sig": "story_photo:5d248b7bb50bd613f128b2ccb48e0dcd"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_b50e9cbae9_0.jpg",
@@ -1627,15 +1627,5 @@
     "time": 1796963884.3716009,
     "vip": false,
     "sig": "album:027408633e3e59e4f3159d9988a42754"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_cd5f646a82.jpg"
-    ],
-    "caption": "⭕️ عدالت و تقوا معیارهای اساسی رهبری؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nشیراز- مدیر حوزه تولیت حرم مطهر شاهچراغ(ع) با تأکید بر جایگاه عدالت و تقوا در قانون اساسی، این دو ویژگی را از شروط اساسی رهبری در نظام اسلامی و مبنای صیانت از حقوق مردم دانست.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1796960674.9618652,
-    "vip": false,
-    "sig": "photo:cd5f646a82219fcb318f753f4db122d0"
   }
 ]
