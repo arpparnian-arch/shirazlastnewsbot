@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_9e142897de.jpg"
+    ],
+    "caption": "",
+    "time": 1797054275.3664687,
+    "vip": false,
+    "sig": "story_photo:9e142897de8dceeb636066e386fe15b9"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_281c92b7ac.jpg"
     ],
     "caption": "",
@@ -789,16 +799,6 @@
     "sig": "story_video:6d9eb28588dca85194995c031cc6d234"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f7d5fb4b43.jpg"
-    ],
-    "caption": "",
-    "time": 1796924401.6053324,
-    "vip": false,
-    "sig": "story_photo:f7d5fb4b43d842b6bd1b6932ee8f83b2"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_90e96e0011_0.jpg",
@@ -1051,15 +1051,5 @@
     "time": 1796928269.0276673,
     "vip": false,
     "sig": "album:9a2f2ebf0d2d5c3641efcd3596e6044d"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_d0ac7fa808.jpg"
-    ],
-    "caption": "⭕️ تیم هندبال استقلال کازرون با عبور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتیم هندبال استقلال کازرون در هفته هشتم رقابت‌های لیگ برتر مردان کشور با پیروزی برابر هپکو اراک، جایگاه دوم جدول رده‌بندی را حفظ کرد تا رقابت این تیم با فولاد مبارکه سپاهان اصفهان برای صدرنشینی همچنان ادامه داشته باشد.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #کازرون #استان_فارس #اخبار_شیراز #استقلال #فوتبال",
-    "time": 1796924404.552426,
-    "vip": false,
-    "sig": "photo:d0ac7fa808f3326c64fb8b34d91b902a"
   }
 ]
