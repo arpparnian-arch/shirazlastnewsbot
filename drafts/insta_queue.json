@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_b8997a3954.jpg"
+    ],
+    "caption": "",
+    "time": 1797105510.4078448,
+    "vip": false,
+    "sig": "story_photo:b8997a39544747a183143e24134de422"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_65f93b0270.jpg"
     ],
     "caption": "",
@@ -1279,56 +1289,6 @@
     "sig": "story_photo:fbeb0bc423085620b76cdea7f6b13ee9"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8fab862c53.jpg"
-    ],
-    "caption": "",
-    "time": 1796975800.7694519,
-    "vip": false,
-    "sig": "story_photo:8fab862c53115bec213a6455f44f4842"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ae46bf17d1.jpg"
-    ],
-    "caption": "",
-    "time": 1796975431.2752807,
-    "vip": false,
-    "sig": "story_photo:ae46bf17d15ed44f9e0d00b67b1d15d9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_89c93bc61c.jpg"
-    ],
-    "caption": "",
-    "time": 1796975064.531301,
-    "vip": false,
-    "sig": "story_photo:89c93bc61cd011803e4a6f5d7e4ff095"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_92da2fdf51.jpg"
-    ],
-    "caption": "",
-    "time": 1796974694.9306915,
-    "vip": false,
-    "sig": "story_photo:92da2fdf515a8628880d4b0a39d6e6bd"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7cef44b25e.jpg"
-    ],
-    "caption": "",
-    "time": 1796973729.225424,
-    "vip": false,
-    "sig": "story_photo:7cef44b25ea88987b85574d4fff5c003"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_8941cbf3b5_0.jpg",
@@ -1727,26 +1687,5 @@
     "time": 1796978456.4063065,
     "vip": false,
     "sig": "album:c4e3bcafabec2f45336517f61754e401"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_ac4b769209.jpg"
-    ],
-    "caption": "⭕️ دستگیری اعضای باند کلاهبرداری از بیماران؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nپلیس استان فارس از شناسایی و دستگیری چهار عضو باند کلاهبرداری خبر داد که با جعل هویت پزشکان متخصص و استفاده از فناوری هوش مصنوعی، بیش از ۵۰ میلیارد تومان از شهروندان را در چندین استان کلاهبرداری کرده بودند.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1796975802.3585613,
-    "vip": false,
-    "sig": "photo:ac4b7692093b9cad3816eb3deb2080c8"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_bd6c5beb10_0.jpg",
-      "drafts/ready_album_bd6c5beb10_1.jpg"
-    ],
-    "caption": "⭕️ ۶ متخلف شکار در اقلید دستگیر شدند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاقلید- رئیس اداره حفاظت محیط زیست شهرستان اقلید از دستگیری ۶ متخلف شکار و شروع به شکار در این شهرستان و کشف و ضبط ۶ قبضه اسلحه ساچمه‌زنی خبر داد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #اقلید #استان_فارس #اخبار_شیراز #پلیس",
-    "time": 1796973731.00444,
-    "vip": false,
-    "sig": "album:bd6c5beb10005d7dd4f8a3f97e2376f4"
   }
 ]
