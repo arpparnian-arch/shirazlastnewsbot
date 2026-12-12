@@ -1,4 +1,3 @@
-story_photo:3a76cb8db0307bcece631c079e26b4bf
 story_photo:c8bd88ec1dec142821f22752a9f2e72a
 story_photo:5d9828e07095be36f19ea3e38c5a74ff
 story_photo:8faf079febe900613879a45b361f0686
@@ -206,6 +205,7 @@ reel:c3c2ac81bfb7517fa643f627b30b54a2
 story_photo:dbf495c4d9fe00cbfbade0f60627bec3
 story_video:8171874e8877edc962692571329b4d1f
 story_photo:405c0e10e04d11cde684bf1ec8bca208
+story_photo:e0ab57bdf0410ad16fa6f3814a3c54c0
 story_photo:bc8d14126f458d785797dc24e6e30704
 album:d8263600f4cadd495399ca66babdf47d
 story_photo:649a5662303de603918eb8da85412920
