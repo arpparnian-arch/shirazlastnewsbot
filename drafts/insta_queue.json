@@ -41,6 +41,16 @@
   {
     "type": "reel",
     "files": [
+      "drafts/ready_reel_34cf1c1e56.mp4"
+    ],
+    "caption": "⭕️ جست‌وجوی طنزآمیز جوان یمنی برای یافتن بحرین؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n🔸جوان یمنی پس از آنکه برخی مدعی شده بودند بحرین در حملات به یمن دست دارد با ذره بین به دنبال جزیره کوچک بحرین روی نقشه میگردد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
+    "time": 1797186623.5202034,
+    "vip": false,
+    "sig": "reel:34cf1c1e56e177dcc8095ba74b6122b4"
+  },
+  {
+    "type": "reel",
+    "files": [
       "drafts/ready_reel_849462ae6d.mp4"
     ],
     "caption": "⭕️ جزئیات حمله گسترده نیرو‌های مسلح یمن؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنیروهای مسلح یمن با به‌کارگیری ترکیبی از پهپادها و انواع موشک‌ها، ۵ هدف حیاتی را در جغرافیای عربستان سعودی مورد اصابت قرار دادند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
@@ -1619,86 +1629,6 @@
     "sig": "story_video:1f01127053ba25123bda1c78c8575a4d"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ffaabdfe74.jpg"
-    ],
-    "caption": "",
-    "time": 1797056149.2211742,
-    "vip": false,
-    "sig": "story_photo:ffaabdfe743df6f89ad955923a31b380"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_087bc405ce.jpg"
-    ],
-    "caption": "",
-    "time": 1797055769.772238,
-    "vip": false,
-    "sig": "story_photo:087bc405ce5c77d6ba4851fd7133144e"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_cefc0289ba.jpg"
-    ],
-    "caption": "",
-    "time": 1797055395.7968338,
-    "vip": false,
-    "sig": "story_photo:cefc0289ba1ba6b7e01c4da2f8fd4b01"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3212b72a33.jpg"
-    ],
-    "caption": "",
-    "time": 1797054648.1312938,
-    "vip": false,
-    "sig": "story_photo:3212b72a330d8e989ace1486ceceec3e"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9e142897de.jpg"
-    ],
-    "caption": "",
-    "time": 1797054275.3664687,
-    "vip": false,
-    "sig": "story_photo:9e142897de8dceeb636066e386fe15b9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_281c92b7ac.jpg"
-    ],
-    "caption": "",
-    "time": 1797053896.250768,
-    "vip": false,
-    "sig": "story_photo:281c92b7aca7d823e5ae2cde12d08dd9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d7b1d21a61.jpg"
-    ],
-    "caption": "",
-    "time": 1797053248.384487,
-    "vip": false,
-    "sig": "story_photo:d7b1d21a6192eeaff11486a3355b3e2a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7aeb7c0a52.jpg"
-    ],
-    "caption": "",
-    "time": 1797052881.232443,
-    "vip": false,
-    "sig": "story_photo:7aeb7c0a5201463735226f39b7d29939"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_a2c808f2e5_0.jpg",
@@ -2139,25 +2069,5 @@
     "time": 1797058303.7823944,
     "vip": false,
     "sig": "album:26da65acd1d53851bf3bb9995f1f5aed"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_cd7c9bc38f.jpg"
-    ],
-    "caption": "⭕️ مشارکت ۹۰۰ پزشک در اجرای ۶۶ مرحله؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون درمان دانشگاه علوم پزشکی گفت: طرح «مهر درمان» با مشارکت بیش از ۹۰۰ پزشک متخصص، تاکنون ۶۶ مرحله را در شهرستان‌های استان فارس پشت سر گذاشته و زمینه ارائه بیش از ۳۴ هزار خدمت تخصصی پزشکی را برای مردم فراهم کرده است.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #تعطیلی_مدارس #سلامت",
-    "time": 1797056151.1896,
-    "vip": false,
-    "sig": "photo:cd7c9bc38f04bd85b33ded3ad0ce6777"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_8d7da6ad5a.jpg"
-    ],
-    "caption": "⭕️ هشدار یخ زدگی و ترکیدن لوله‌ها؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nرئیس اداره آبفای شهر بهمن شهرستان آباده در پی کاهش دمای هوا، درباره یخ زدگی و ترکیدن لوله‌ها در این شهر هشدار داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #آباده #استان_فارس #اخبار_شیراز #هواشناسی",
-    "time": 1797054277.2596424,
-    "vip": false,
-    "sig": "photo:8d7da6ad5a8edb127b13874014e10587"
   }
 ]
