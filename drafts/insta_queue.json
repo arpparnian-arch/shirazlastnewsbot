@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_c2fd6e2d74.jpg"
+    ],
+    "caption": "",
+    "time": 1797140662.0467653,
+    "vip": false,
+    "sig": "story_photo:c2fd6e2d74664b4195065f0ac05d6867"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_1bcd6d2e57.jpg"
     ],
     "caption": "",
@@ -949,16 +959,6 @@
     "sig": "story_photo:502b900467d3d402dc0c725716461440"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_89c0c7e4ab.jpg"
-    ],
-    "caption": "",
-    "time": 1797009705.024213,
-    "vip": false,
-    "sig": "story_photo:89c0c7e4abedab19e305cdc5bbd5555f"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_502ca36ef3_0.jpg",
@@ -1251,16 +1251,5 @@
     "time": 1797012976.6618612,
     "vip": false,
     "sig": "photo:b592ad1aa1eaeeb1cf1fd4a879e6c1c6"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_f5676f6b8e_0.jpg",
-      "drafts/ready_album_f5676f6b8e_1.jpg"
-    ],
-    "caption": "⭕️ تأسیس شرکت مسافربری ریلی با مشارکت بخش؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون هماهنگی امور گردشگری و زیارت استانداری فارس از پیگیری تأسیس یک شرکت مسافربری ریلی با مشارکت بخش خصوصی در این استان خبر داد و گفت: این طرح با هدف راه‌اندازی قطارهای گردشگری پنج‌ستاره و پنج‌ستاره پلاس از مبدأ شیراز اجرا می‌شود و می‌تواند در بلندمدت به توسعه گردشگری فارس کمک کند.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #گردشگری #شیرازگردی",
-    "time": 1797009707.1871076,
-    "vip": false,
-    "sig": "album:f5676f6b8eae3a59fcc2ac73c8a7afba"
   }
 ]
