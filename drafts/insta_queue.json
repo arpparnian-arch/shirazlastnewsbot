@@ -159,14 +159,14 @@
     "sig": "reel:52da66a524805c1400a34232b90f7b4b"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_507ab67988.mp4"
+      "drafts/ready_story_photo_8b4ce42dac.jpg"
     ],
-    "caption": "⭕️ لوتنیک، وزیر ترامپ درگیر به خطر انداختن؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nپاول کروگمن، برنده نوبل اقتصاد و تحلیلگر سیاسی اقتصادی در گفتگو با شبکه MSNOW: 🔸یک مدیر اجرایی برجسته(جنسن هوانگ)، امنیت ملی ایالات متحده را به خاطر منافع شخ.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#اقتصاد #سیاست #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797003531.628809,
+    "caption": "",
+    "time": 1797133477.4346483,
     "vip": false,
-    "sig": "reel:507ab67988fa0b3ca8cdb69597e8f336"
+    "sig": "story_photo:8b4ce42dac546ed3a8ff85b1fdcef324"
   },
   {
     "type": "story_photo",
@@ -967,16 +967,6 @@
     "time": 1797005351.5851417,
     "vip": false,
     "sig": "story_photo:c892cf3a85fe13db410e70f6ccbef71d"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_507ab67988.mp4"
-    ],
-    "caption": "",
-    "time": 1797003534.8200507,
-    "vip": false,
-    "sig": "story_video:507ab67988fa0b3ca8cdb69597e8f336"
   },
   {
     "type": "photo",
