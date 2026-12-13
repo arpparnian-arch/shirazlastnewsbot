@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_fbcd6f81a4.jpg"
+    ],
+    "caption": "",
+    "time": 1797138310.1033444,
+    "vip": false,
+    "sig": "story_photo:fbcd6f81a417bcade0d185de9516f5bb"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_2af30dfd8a.jpg"
     ],
     "caption": "",
@@ -939,16 +949,6 @@
     "sig": "story_video:52da66a524805c1400a34232b90f7b4b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4ed0eb79db.jpg"
-    ],
-    "caption": "",
-    "time": 1797008247.3614316,
-    "vip": false,
-    "sig": "story_photo:4ed0eb79db9c9606b2677e9e6097761b"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_d367b8dc2f_0.jpg",
@@ -1241,16 +1241,5 @@
     "time": 1797009707.1871076,
     "vip": false,
     "sig": "album:f5676f6b8eae3a59fcc2ac73c8a7afba"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_813de8189d_0.jpg",
-      "drafts/ready_album_813de8189d_1.jpg"
-    ],
-    "caption": "⭕️ آیا سرانجام فیلم «بروس لی» ساخته خواهد؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاین همکاری‌ای است که مدت‌هاست مشتاق دیدنش هستم. مارک لی پینگ‌بینگ، فیلم‌بردار افسانه‌ای تایوانی که پشت دوربین آثاری چون «در حال‌وهوای عشق»، «گل‌های شانگهای» و «قاتل» بوده، در گفت‌وگو با نشریه «ورایتی» گفته است که ممکن است سرانجام در سال ۲۰۲۷ با انگ لی همکاری کند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#شیراز #فسا #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797008250.0085936,
-    "vip": false,
-    "sig": "album:813de8189d1a1ba919dc02788d5e14cd"
   }
 ]

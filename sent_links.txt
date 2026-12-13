@@ -1,5 +1,3 @@
-id:5990939
-irib-news.ir/fa/news/5990939/امام-جمعه-شیراز-تقوا-و-ایستادگی-در-برابر-دشمنان-ویژگی-اصلی-شهید-دستغیب-بود
 irib-news.ir/fa/news/5990904/دستگیری-شکارچیان-متخلف-در-شهرستان-اقلید
 id:5990904
 ilna.ir/fa/tiny/news-1878031
@@ -1198,3 +1196,5 @@ id:1859069
 id:1859063
 mashreghnews.ir/news/1859069/%d8%b9%d8%b1%d8%a7%d9%82%da%86%db%8c-%d9%88%d8%a7%d8%b1%d8%af-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d9%be%d8%a7%db%8c%d8%aa%d8%ae%d8%aa-%d9%84%db%8c%d8%a8%db%8c-%d8%b4%d8%af
 id:1504883
+mehrnews.com/news/7040628/%d8%b4%db%8c%d8%b1%d8%a7%d8%b2-%d8%af%d8%b1-%d9%85%d8%b3%db%8c%d8%b1-%d8%aa%d8%a8%d8%af%db%8c%d9%84-%d8%b4%d8%af%d9%86-%d8%a8%d9%87-%d8%b4%d9%87%d8%b1-%d8%b2%d9%86%d8%af%da%af%db%8c-%d8%a8%d8%a7-%d8%a2%db%8c%d9%87-%d9%87%d8%a7
+id:7040628
