@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_60f7ffd4a9.jpg"
+    ],
+    "caption": "",
+    "time": 1797180292.838258,
+    "vip": false,
+    "sig": "story_photo:60f7ffd4a91188fe4519ad0b020cfaa2"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_21ec9bdd2d.jpg"
     ],
     "caption": "",
@@ -1689,26 +1699,6 @@
     "sig": "story_photo:c359dec8e9193b097c515ae468b8d45b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c6fb96c5d2.jpg"
-    ],
-    "caption": "",
-    "time": 1797050674.7469015,
-    "vip": false,
-    "sig": "story_photo:c6fb96c5d26d1c83cfbfe04e61ff01ad"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6d1728c7b9.jpg"
-    ],
-    "caption": "",
-    "time": 1797050307.955012,
-    "vip": false,
-    "sig": "story_photo:6d1728c7b93c71158ca65e0ceca3d113"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_e41bf39713_0.jpg",
@@ -2169,16 +2159,5 @@
     "time": 1797052131.81566,
     "vip": false,
     "sig": "album:90e96e0011cbe1619ffe1865a45d2cc4"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_81c5213531_0.jpg",
-      "drafts/ready_album_81c5213531_1.jpg"
-    ],
-    "caption": "⭕️ فارس روی گنج معدن؛ رشد هشت درصدی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتعداد معادن فعال استان فارس در ۲ سال فعالیت دولت چهاردهم از ۷۷۳ معدن در پاییز سال ۱۴۰۳ به ۸۳۵ معدن افزایش یافته است، رشدی هشت درصدی که به معنای اضافه شدن ۶۲ معدن به ظرفیت معدنی استان است و می‌تواند با تقویت سرمایه‌گذاری، توسعه صنایع فرآوری، ایجاد اشتغال و افزایش ارزش افزوده، نقش موثری در رونق تولید و تقویت جایگاه معدن در اقتصاد فارس ایفا کند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #دلار #اقتصاد #سیاست",
-    "time": 1797050310.2733247,
-    "vip": false,
-    "sig": "album:81c5213531d4a5f62472e31ad2fbfe87"
   }
 ]
