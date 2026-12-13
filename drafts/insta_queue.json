@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_2af30dfd8a.jpg"
+    ],
+    "caption": "",
+    "time": 1797136686.1025343,
+    "vip": false,
+    "sig": "story_photo:2af30dfd8aa7ed35560e309a0f0df7c6"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_8b4ce42dac.jpg"
     ],
     "caption": "",
@@ -939,36 +949,6 @@
     "sig": "story_photo:4ed0eb79db9c9606b2677e9e6097761b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_cbd4a7f3ec.jpg"
-    ],
-    "caption": "",
-    "time": 1797006462.7723966,
-    "vip": false,
-    "sig": "story_photo:cbd4a7f3ec858a304925d1f638a18c8d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7a799425b4.jpg"
-    ],
-    "caption": "",
-    "time": 1797005719.453551,
-    "vip": false,
-    "sig": "story_photo:7a799425b4eddb11f40c40c75e42256f"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c892cf3a85.jpg"
-    ],
-    "caption": "",
-    "time": 1797005351.5851417,
-    "vip": false,
-    "sig": "story_photo:c892cf3a85fe13db410e70f6ccbef71d"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_8f4365e426.jpg"
@@ -1261,15 +1241,5 @@
     "time": 1797008250.0085936,
     "vip": false,
     "sig": "album:813de8189d1a1ba919dc02788d5e14cd"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_77125c119b.jpg"
-    ],
-    "caption": "⭕️ تراکتور تیمی مدعی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسرمربی تیم فوتبال فجر شهید سپاسی شیراز با بیان اینکه تراکتور از تیم‌های مدعی و برخوردار از بازیکنان باکیفیت فوتبال کشور است، گفت: برای کسب نتیجه در این دیدار خانگی باید با برنامه بازی کنیم و از حمایت هواداران پرشمار خود بهره ببریم.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #خبر_شیراز",
-    "time": 1797005354.1061656,
-    "vip": false,
-    "sig": "photo:77125c119ba33dc2fdbca6f0c682830f"
   }
 ]
