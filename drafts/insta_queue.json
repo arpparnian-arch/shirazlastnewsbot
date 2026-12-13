@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_b422faccd0.jpg"
+    ],
+    "caption": "",
+    "time": 1797142878.4798398,
+    "vip": false,
+    "sig": "story_photo:b422faccd020ed831c2de7e7c907bf2a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_4058e278e2.jpg"
     ],
     "caption": "",
@@ -969,16 +979,6 @@
     "sig": "story_video:837480748d760afb4d533a552bfce77b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_502b900467.jpg"
-    ],
-    "caption": "",
-    "time": 1797012974.748847,
-    "vip": false,
-    "sig": "story_photo:502b900467d3d402dc0c725716461440"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_f2820a55f1.jpg"
@@ -1271,15 +1271,5 @@
     "time": 1797017905.606416,
     "vip": false,
     "sig": "photo:26396988cd2d87cebcec660f068bba40"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_b592ad1aa1.jpg"
-    ],
-    "caption": "⭕️ ۵ حادثه دیده در پی وقوع ۲؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nبر اثر وقوع ۲ سانحه در شیراز یک نفر جان باخت، یک تن مصدوم و ۳ نفر دچار مسمومیت شدند.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #حوادث #خبر_شیراز",
-    "time": 1797012976.6618612,
-    "vip": false,
-    "sig": "photo:b592ad1aa1eaeeb1cf1fd4a879e6c1c6"
   }
 ]
