@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_232d2d9aac.jpg"
+    ],
+    "caption": "",
+    "time": 1797223098.0309677,
+    "vip": false,
+    "sig": "story_photo:232d2d9aace66c5152f35c48cff5fadb"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9bba1fee19.jpg"
     ],
     "caption": "",
@@ -1139,16 +1149,6 @@
     "sig": "story_photo:c62cf75495b97eb477a4e0317a33de93"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_24ab07663c.jpg"
-    ],
-    "caption": "",
-    "time": 1797092849.3727257,
-    "vip": false,
-    "sig": "story_photo:24ab07663cc27deadf4656355de0bb57"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_d46c314750.jpg"
@@ -1452,15 +1452,5 @@
     "time": 1797095256.73114,
     "vip": false,
     "sig": "album:03bfa23d3e6e3ad248b333a2e64a025b"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_8fe63d0e39.jpg"
-    ],
-    "caption": "⭕️ فحاشی در ورزشگاه‌ها باید متوقف شود؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- سرمربی تراکتور با انتقاد از فحاشی به بازیکنان این تیم در دیدار مقابل فجر سپاسی شیراز، خواستار برخورد مسئولان فوتبال با توهین‌های قومیتی در ورزشگاه‌ها شد.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #فجر_سپاسی #فوتبال",
-    "time": 1797092851.022381,
-    "vip": false,
-    "sig": "photo:8fe63d0e397514e87e1da1a00576de5f"
   }
 ]
