@@ -219,14 +219,14 @@
     "sig": "reel:241a0fa6af7142320b620640a61a4eb4"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_46d6eb85c7.mp4"
+      "drafts/ready_story_photo_60709ba0af.jpg"
     ],
-    "caption": "⭕️ تجمعات مردمی در حمایت از غزه همزمان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n🔸شماری از مردم نروژ همزمان با برگزاری مراسم سنت لوسیا، با اجرای سرود و سردادن شعارهایی در حمایت از فلسطین، همبستگی خود را با مردم غزه و تنفر عمومی از جنایات.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797139198.4989512,
+    "caption": "",
+    "time": 1797272165.448511,
     "vip": false,
-    "sig": "reel:46d6eb85c7d8af0ebe050d4351c47b48"
+    "sig": "story_photo:60709ba0affe1cd84aa02f9b98a17c21"
   },
   {
     "type": "story_photo",
@@ -1709,56 +1709,6 @@
     "sig": "story_photo:b422faccd020ed831c2de7e7c907bf2a"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4058e278e2.jpg"
-    ],
-    "caption": "",
-    "time": 1797142502.7101853,
-    "vip": false,
-    "sig": "story_photo:4058e278e20a9459ca55426dce1fb871"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_eaa60f0f3d.jpg"
-    ],
-    "caption": "",
-    "time": 1797142132.649845,
-    "vip": false,
-    "sig": "story_photo:eaa60f0f3dd86f2f27dc708272bd52b7"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c2fd6e2d74.jpg"
-    ],
-    "caption": "",
-    "time": 1797140662.0467653,
-    "vip": false,
-    "sig": "story_photo:c2fd6e2d74664b4195065f0ac05d6867"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1bcd6d2e57.jpg"
-    ],
-    "caption": "",
-    "time": 1797139265.5234299,
-    "vip": false,
-    "sig": "story_photo:1bcd6d2e57557341bd85f04d70e8e36f"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_46d6eb85c7.mp4"
-    ],
-    "caption": "",
-    "time": 1797139201.1543684,
-    "vip": false,
-    "sig": "story_video:46d6eb85c7d8af0ebe050d4351c47b48"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_d1ef1cb945_0.jpg",
@@ -2187,26 +2137,5 @@
     "time": 1797144270.3916235,
     "vip": false,
     "sig": "album:d7e2be4e007387b715febfd63aed9e90"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_f2820a55f1.jpg"
-    ],
-    "caption": "⭕️ پایش مصارف غیرضروری برق و گاز؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرعامل شرکت توزیع نیروی برق شیراز از اجرای مانور مشترک مقابله با بدمصرفی انرژی با مشارکت ۷۰ گروه اجرایی برق و ۲۵ اکیپ عملیاتی گاز در شیراز خبر داد و گفت: در این مانور، مصارف روشنایی و مشترکان پرمصرف تجاری و عمومی پایش می‌شوند.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797142134.522586,
-    "vip": false,
-    "sig": "photo:f2820a55f1aaa8ced22b3aeacaaa8563"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_502ca36ef3_0.jpg",
-      "drafts/ready_album_502ca36ef3_1.jpg"
-    ],
-    "caption": "⭕️ هم‌افزایی برق و گاز فارس برای مهار؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمانور گسترده مدیریت مصرف با حضور مسئولان استانی و ده‌ها تیم عملیاتی برای رصد مصارف تجاری و معابر در شیراز اجرا شد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797139266.9544907,
-    "vip": false,
-    "sig": "album:502ca36ef32d4d4eef6be01df2e33d26"
   }
 ]
