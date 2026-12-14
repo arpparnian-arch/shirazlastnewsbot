@@ -1,5 +1,3 @@
-id:86347272
-id:1858656
 mashreghnews.ir/news/1858656/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%da%a9%d8%b4%d9%88%d8%b1%db%8c-%d8%aa%d9%85%d8%af%d9%86%db%8c-%d8%a7%d8%b3%d8%aa-%d9%88-%d9%85%d8%b1%d8%af%d9%85%db%8c-%d8%a8%d8%a7%d9%87%d9%88%d8%b4-%d9%88-%d8%aa%d9%88%d8%a7%d9%86%d9%85%d9%86%d8%af-%d8%af%d8%a7%d8%b1%d8%af
 isna.ir/news/1405092013874/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d8%a8%d8%a7%d9%84%db%8c%d9%86%db%8c-%d8%a8%d8%a7-%d8%a7%d9%81%d8%b2%d8%a7%db%8c%d8%b4-%d8%b8%d8%b1%d9%81%db%8c%d8%aa-%d8%af%d8%a7%d9%86%d8%b4%d8%ac%d9%88%db%8c%d8%a7%d9%86-%d9%be%d8%b2%d8%b4%da%a9%db%8c-%d8%aa%d8%ad%d8%aa-%d9%81%d8%b4%d8%a7%d8%b1-%d9%82%d8%b1%d8%a7%d8%b1-%d9%85%db%8c-%da%af%db%8c%d8%b1%d8%af
 id:140509201387
@@ -1198,3 +1196,5 @@ id:7041908
 ilna.ir/fa/tiny/news-1879201
 id:7041929
 mehrnews.com/news/7041929/%d9%88%d8%b1%d9%88%d8%af-%d8%af%d8%a7%d8%af%d8%b3%d8%aa%d8%a7%d9%86%db%8c-%d9%81%d8%a7%d8%b1%d8%b3-%d8%a8%d8%b1%d8%a7%db%8c-%d8%b1%d9%81%d8%b9-%d9%85%d9%88%d8%a7%d9%86%d8%b9-%d8%aa%d9%88%d8%b3%d8%b9%d9%87-%d8%b2%db%8c%d8%b1%d8%b3%d8%a7%d8%ae%d8%aa-%d9%87%d8%a7%db%8c-%d8%a7%d8%b1%d8%aa%d8%a8%d8%a7%d8%b7%db%8c-%d8%a7%d8%b3%d8%aa%d8%a7%d9%86
+id:5993215
+irib-news.ir/fa/news/5993215/راهیابی-سه-مستند-از-لامرد-فارس-به-جشنواره-سینماحقیقت-روایت-رؤیا-های-ورزشی-که-با-حمله-آمریکا-زخمی-شدند
