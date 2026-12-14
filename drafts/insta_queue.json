@@ -209,14 +209,14 @@
     "sig": "reel:e9b19088898f4ddf250e44488379a590"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_f6cca89d16.mp4"
+      "drafts/ready_story_photo_4565f7bf81.jpg"
     ],
-    "caption": "⭕️ پلیس نایس آمریکا؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nبر اساس گزارش‌های منتشرشده، پلیس نایس آمریکا و جزئیات تکمیلی این خبر اعلام شد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#پلیس #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797149295.3733158,
+    "caption": "",
+    "time": 1797279482.341116,
     "vip": false,
-    "sig": "reel:f6cca89d16056cfb889c8d4a6da826a3"
+    "sig": "story_photo:4565f7bf81481402877ded4f4469cadc"
   },
   {
     "type": "story_photo",
@@ -1629,36 +1629,6 @@
     "sig": "story_photo:d50a2cb7b89c47174e3ce3147569fa72"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0c857d1d73.jpg"
-    ],
-    "caption": "",
-    "time": 1797149711.7940977,
-    "vip": false,
-    "sig": "story_photo:0c857d1d73d239c9a3de92e853d0cf1c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3dbeb990b4.jpg"
-    ],
-    "caption": "",
-    "time": 1797149332.2253702,
-    "vip": false,
-    "sig": "story_photo:3dbeb990b4227e9d31084b5eaa9b0145"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_f6cca89d16.mp4"
-    ],
-    "caption": "",
-    "time": 1797149298.4323208,
-    "vip": false,
-    "sig": "story_video:f6cca89d16056cfb889c8d4a6da826a3"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_1fd604145d.jpg"
@@ -2075,15 +2045,5 @@
     "time": 1797151834.2633646,
     "vip": false,
     "sig": "album:8c55f3d9ce39616a5cdb4c394450d46e"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_eaea9b3952.jpg"
-    ],
-    "caption": "⭕️ شناسایی ۴۰۰ نقطه حادثه‌خیز در شیراز؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nمعاون حمل‌ونقل و ترافیک شهرداری شیراز از شناسایی بیش از ۴۰۰ نقطه حادثه‌خیز در این کلان‌شهر خبر داد و گفت: تاکنون عملیات اصلاح و ایمن‌سازی ۳۵۰ نقطه به پایان رسیده و کمتر از ۵۰ نقطه دیگر نیز در دستور کار قرار دارد.\n\n💬 به نظرتون مقصر اصلی این حوادث، بی‌احتیاطی راننده‌هاست یا وضعیت غیراستاندارد جاده و خودروها؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #حوادث #مدیریت_شهری",
-    "time": 1797149333.8991308,
-    "vip": false,
-    "sig": "photo:eaea9b39527e1a153a40d58270e4627f"
   }
 ]
