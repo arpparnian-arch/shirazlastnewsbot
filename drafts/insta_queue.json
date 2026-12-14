@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_843f0d1fa1.jpg"
+    ],
+    "caption": "",
+    "time": 1797229691.679145,
+    "vip": false,
+    "sig": "story_photo:843f0d1fa1ea8e0d4063e44c1598cc31"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_583897ccfd.jpg"
     ],
     "caption": "",
@@ -1149,16 +1159,6 @@
     "sig": "story_video:b007ba3b5624f8685b0181780a30b5f7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e83127a50d.jpg"
-    ],
-    "caption": "",
-    "time": 1797099736.1201758,
-    "vip": false,
-    "sig": "story_photo:e83127a50dadb4841d8b658c2d98dd6b"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_9ca3590eee.jpg"
@@ -1472,15 +1472,5 @@
     "time": 1797101442.9814699,
     "vip": false,
     "sig": "album:94e08d36c0a02f9f36c722561daae0c5"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_769bedb65c.jpg"
-    ],
-    "caption": "⭕️ هواداران فجرسپاسی محروم شدند؛ ابلاغیه انضباطی؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nبا اعلام کمیته انضباطی فدراسیون فوتبال، هواداران تیم فجرسپاسی تا اطلاع ثانوی از همراهی تیم خود محروم شدند.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #طلا #فجر_سپاسی #فوتبال",
-    "time": 1797099738.0907567,
-    "vip": false,
-    "sig": "photo:769bedb65c2ba83c41bd9ee40a81b986"
   }
 ]
