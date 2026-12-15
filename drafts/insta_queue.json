@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_d33fca4145.jpg"
+    ],
+    "caption": "",
+    "time": 1797307033.0283592,
+    "vip": false,
+    "sig": "story_photo:d33fca4145f14db66f42fd17b1b6648f"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_daae692ea0.jpg"
     ],
     "caption": "",
@@ -1079,16 +1089,6 @@
     "sig": "story_photo:2a554333425b63ee6c29c6c4f5cea8a0"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_da846186d8.jpg"
-    ],
-    "caption": "",
-    "time": 1797177405.8021417,
-    "vip": false,
-    "sig": "story_photo:da846186d889774aff9c6b4b3130d47e"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_dfac3769be.jpg"
@@ -1379,15 +1379,5 @@
     "time": 1797179904.8321464,
     "vip": false,
     "sig": "album:e41bf39713516ee84823d7549fe1333d"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_b025a1268c.jpg"
-    ],
-    "caption": "⭕️ ۹ مصدوم با واژگونی خودرو در محور؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nواژگونی یک دستگاه خودرو پژو ۴۰۵ در محور داراب - فسا، ۹ مصدوم به همراه داشت.\n\n💬 به نظرتون مقصر اصلی این حوادث، بی‌احتیاطی راننده‌هاست یا وضعیت غیراستاندارد جاده و خودروها؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #فسا #استان_فارس #اخبار_شیراز #خودرو",
-    "time": 1797177407.7057106,
-    "vip": false,
-    "sig": "photo:b025a1268c07e63c6b96acda8079e55a"
   }
 ]
