@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_7e37428a07.jpg"
+    ],
+    "caption": "",
+    "time": 1797309506.1499083,
+    "vip": false,
+    "sig": "story_photo:7e37428a07f081c3698dc39fb4401ba7"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9c05b2fd28.jpg"
     ],
     "caption": "",
@@ -1059,36 +1069,6 @@
     "sig": "story_photo:60f7ffd4a91188fe4519ad0b020cfaa2"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_21ec9bdd2d.jpg"
-    ],
-    "caption": "",
-    "time": 1797179901.9078875,
-    "vip": false,
-    "sig": "story_photo:21ec9bdd2d8b596bfc5a1f78d88ca049"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7654ecf5ab.jpg"
-    ],
-    "caption": "",
-    "time": 1797178928.2357008,
-    "vip": false,
-    "sig": "story_photo:7654ecf5ab4f2d7b716e8da845c570cd"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_058429fd08.jpg"
-    ],
-    "caption": "",
-    "time": 1797178549.0057535,
-    "vip": false,
-    "sig": "story_photo:058429fd080175bc16d10488fc5f9534"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_29d386f623.jpg"
@@ -1378,16 +1358,5 @@
     "time": 1797181847.5430756,
     "vip": false,
     "sig": "album:a2c808f2e5f76e9d2981906d19228657"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_e41bf39713_0.jpg",
-      "drafts/ready_album_e41bf39713_1.jpg"
-    ],
-    "caption": "⭕️ مرگ سالانه 35 هزار زن زیر 50؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nکامران باقری لنکرانی در شیراز اعلام کرد، سوانح رانندگی، سرطان‌ها و بیماری‌های قلبی از مهم‌ترین علل مرگ زودهنگام زنان است.\n\n💬 به نظرتون مقصر اصلی این حوادث، بی‌احتیاطی راننده‌هاست یا وضعیت غیراستاندارد جاده و خودروها؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797179904.8321464,
-    "vip": false,
-    "sig": "album:e41bf39713516ee84823d7549fe1333d"
   }
 ]
