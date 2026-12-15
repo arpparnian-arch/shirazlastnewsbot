@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_1b26e4a6f9.jpg"
+    ],
+    "caption": "",
+    "time": 1797357063.4470546,
+    "vip": false,
+    "sig": "story_photo:1b26e4a6f94f75b82a10b009cadfda07"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_02d3284fed.jpg"
     ],
     "caption": "",
@@ -1799,16 +1809,6 @@
     "sig": "story_photo:3e9113968298c3e94fa88e8491560345"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9ba70e91a3.jpg"
-    ],
-    "caption": "",
-    "time": 1797227086.6377068,
-    "vip": false,
-    "sig": "story_photo:9ba70e91a3c4a21d0971c91a26e1bc32"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_320c5b6b45_0.jpg",
@@ -2278,15 +2278,5 @@
     "time": 1797229315.049113,
     "vip": false,
     "sig": "photo:9ca3590eee2d36acb469c67373ad474a"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_eeec9146ee.jpg"
-    ],
-    "caption": "⭕️ چراغ سبز شورا به شهرداری شیراز؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشهرداری شیراز مجاز شد برای خرید 100 دستگاه اتوبوس دیزلی اتوماتیک تا شهریور 1406، قراردادی 3 هزار میلیارد تومانی منعقد کند.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #مدیریت_شهری #خبر_شیراز",
-    "time": 1797227088.5595224,
-    "vip": false,
-    "sig": "photo:eeec9146ee01e97763e5f5ec549ec261"
   }
 ]
