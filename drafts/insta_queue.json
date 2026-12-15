@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_827e9c57e1.jpg"
+    ],
+    "caption": "",
+    "time": 1797359031.137488,
+    "vip": false,
+    "sig": "story_photo:827e9c57e1b475126ac99d5113e9c405"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_73fe768840.jpg"
     ],
     "caption": "",
@@ -1819,16 +1829,6 @@
     "sig": "story_photo:843f0d1fa1ea8e0d4063e44c1598cc31"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_583897ccfd.jpg"
-    ],
-    "caption": "",
-    "time": 1797229313.0258968,
-    "vip": false,
-    "sig": "story_photo:583897ccfdc8f08faafb542d68432cf2"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_57a5ff4d7a.jpg"
@@ -2308,15 +2308,5 @@
     "time": 1797231405.5083032,
     "vip": false,
     "sig": "album:0e73c10d78e3ea57205f7bca4008a6b7"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_9ca3590eee.jpg"
-    ],
-    "caption": "⭕️ دستور فرماندار شیراز برای پایان دادن؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفرماندار شیراز در جریان بازدید میدانی از بخش مرکزی این شهرستان، با بررسی مشکلات زیرساختی روستای دهنو، دستور تعیین پیمانکار و آغاز فوری عملیات برق‌رسانی به ورزشگاه این روستا را صادر کرد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #خبر_شیراز",
-    "time": 1797229315.049113,
-    "vip": false,
-    "sig": "photo:9ca3590eee2d36acb469c67373ad474a"
   }
 ]
