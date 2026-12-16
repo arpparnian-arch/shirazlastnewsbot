@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_7fbe4283d2.jpg"
+    ],
+    "caption": "",
+    "time": 1797402099.6981435,
+    "vip": false,
+    "sig": "story_photo:7fbe4283d2ffb2b1a1d44bf7ac923a4a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_d1df2df0f0.jpg"
     ],
     "caption": "",
@@ -1209,16 +1219,6 @@
     "sig": "story_video:02681f2aa50389abfaf1975e406a5ee6"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_60709ba0af.jpg"
-    ],
-    "caption": "",
-    "time": 1797272165.448511,
-    "vip": false,
-    "sig": "story_photo:60709ba0affe1cd84aa02f9b98a17c21"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_5fb06db4be.jpg"
@@ -1530,15 +1530,5 @@
     "time": 1797277500.2167761,
     "vip": false,
     "sig": "photo:1fd604145d51ebb2b9150ce0040766d2"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_5a279dcd8a.jpg"
-    ],
-    "caption": "⭕️ تیم والیبال فولاد غدیر نی‌ریز با اقتدار؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتیم والیبال فولاد غدیر نی‌ریز در هفته هشتم رقابت‌های لیگ دسته یک مردان کشور، با پیروزی سه بر صفر مقابل مناطق نفت‌خیز جنوب( اهواز ) جایگاه دوم خود را در جدول گروه نخست تثبیت کرد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #نی_ریز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797272167.5310698,
-    "vip": false,
-    "sig": "photo:5a279dcd8aec1aebda5c5729fe395d27"
   }
 ]
