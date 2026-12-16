@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_a984c32814.jpg"
+    ],
+    "caption": "",
+    "time": 1797451397.1395025,
+    "vip": false,
+    "sig": "story_photo:a984c32814636d3998582f43daa5fcde"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_22c2e50c90.jpg"
     ],
     "caption": "",
@@ -1769,66 +1779,6 @@
     "sig": "story_video:ddefa42f71e25c23116e1aad5ad6088c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f024048dd9.jpg"
-    ],
-    "caption": "",
-    "time": 1797321406.6490722,
-    "vip": false,
-    "sig": "story_photo:f024048dd92759932c8ffac7e7f4cb86"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_253099ed25.jpg"
-    ],
-    "caption": "",
-    "time": 1797321038.6639369,
-    "vip": false,
-    "sig": "story_photo:253099ed250b48e8ecf412cebbce3ac9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_11e35dc255.jpg"
-    ],
-    "caption": "",
-    "time": 1797320669.9741087,
-    "vip": false,
-    "sig": "story_photo:11e35dc25501b840daa96b8e18843467"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_2dcc9c95b4.jpg"
-    ],
-    "caption": "",
-    "time": 1797320302.6008496,
-    "vip": false,
-    "sig": "story_photo:2dcc9c95b4a0b6a6ae975363a25ab07b"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_947b15bd78.jpg"
-    ],
-    "caption": "",
-    "time": 1797319641.7274926,
-    "vip": false,
-    "sig": "story_photo:947b15bd78c5a7778e8932c5723d2e5d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e9f012a6ee.jpg"
-    ],
-    "caption": "",
-    "time": 1797319269.064649,
-    "vip": false,
-    "sig": "story_photo:e9f012a6eee6467b4d9501dc8693de16"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_57c1575aef_0.jpg",
@@ -2298,16 +2248,5 @@
     "time": 1797322150.1867464,
     "vip": false,
     "sig": "photo:6b1991ef9dbc46c8c127185082666d3a"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_3edfbcb650_0.jpg",
-      "drafts/ready_album_3edfbcb650_1.jpg"
-    ],
-    "caption": "⭕️ ۵ پیشنهاد محوری برای توسعه گردشگری؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرکل میراث فرهنگی، گردشگری و صنایع دستی استان فارس، پنج محور راهبردی برای پیوند صنایع خلاق با اقتصاد گردشگری و توسعه همکاری‌های مشترک میان کشورهای عضو این گروه پیشنهاد کرد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #گردشگری",
-    "time": 1797319643.534127,
-    "vip": false,
-    "sig": "album:3edfbcb6504e454edc6198bf7b093c0d"
   }
 ]
