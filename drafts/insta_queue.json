@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_738be03374.jpg"
+    ],
+    "caption": "",
+    "time": 1797437718.1149023,
+    "vip": false,
+    "sig": "story_photo:738be033748b7ce1fe14f0b5f97070cf"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_e4899de422.jpg"
     ],
     "caption": "",
@@ -1739,16 +1749,6 @@
     "sig": "story_photo:9c05b2fd2835505aabb997aa1f63be6b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a239d20e63.jpg"
-    ],
-    "caption": "",
-    "time": 1797307776.829369,
-    "vip": false,
-    "sig": "story_photo:a239d20e6355123e50711eec9e6c92c8"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_13f3a75ef8.jpg"
@@ -2197,15 +2197,5 @@
     "time": 1797310640.6686485,
     "vip": false,
     "sig": "album:66f89173ca3b35fb6a74482756b6c055"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_29d386f623.jpg"
-    ],
-    "caption": "⭕️ فارس دومین استان کشور در عرضه مستقیم؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nشیراز- مدیرکل صمت فارس با اشاره به تأمین روغن موتور ناوگان حمل‌ونقل جاده‌ای گفت: این استان دومین استان کشور در عرضه مستقیم این محصول با قیمت دولتی بوده و کمبودهای موجود عمدتاً مقطعی است.\n\n💬 به نظرتون مقصر اصلی این حوادث، بی‌احتیاطی راننده‌هاست یا وضعیت غیراستاندارد جاده و خودروها؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1797307778.8819726,
-    "vip": false,
-    "sig": "photo:29d386f6236208dd531b5fdc49c4b3d3"
   }
 ]
