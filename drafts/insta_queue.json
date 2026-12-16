@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_3674a776c0.jpg"
+    ],
+    "caption": "",
+    "time": 1797445304.4593456,
+    "vip": false,
+    "sig": "story_photo:3674a776c069cd434699b5527b598fe1"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_319701686d.jpg"
     ],
     "caption": "",
@@ -1829,16 +1839,6 @@
     "sig": "story_photo:36e64f6a72ffab619741a2434c92d00a"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_273e6c0e83.jpg"
-    ],
-    "caption": "",
-    "time": 1797315667.4214215,
-    "vip": false,
-    "sig": "story_photo:273e6c0e836a7c39ed01edead3bd7bcf"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_700ccc80e4.jpg"
@@ -2308,15 +2308,5 @@
     "time": 1797317798.1251264,
     "vip": false,
     "sig": "album:65a0f56d9f2d54d2fb8370a0e7732212"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_06a79bfe2c.jpg"
-    ],
-    "caption": "⭕️ مرمت تل تخت پاسارگاد با هدف حفاظت؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nمدیر پایگاه میراث جهانی پاسارگاد از تداوم عملیات حفاظت و مرمت محوطه تاریخی تل تخت با هدف صیانت از بقایای ارزشمند معماری، حفاظت از ساختارهای خشتی و سنگی و کنترل عوامل آسیب‌رسان محیطی خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #پاسارگاد #استان_فارس #اخبار_شیراز #دلار #گردشگری",
-    "time": 1797315669.305931,
-    "vip": false,
-    "sig": "photo:06a79bfe2c4297223d888974b2f0b729"
   }
 ]
