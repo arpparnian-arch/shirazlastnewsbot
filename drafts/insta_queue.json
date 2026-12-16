@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_ba60483c34.jpg"
+    ],
+    "caption": "",
+    "time": 1797409283.703764,
+    "vip": false,
+    "sig": "story_photo:ba60483c348bccb716e9fd1d191a4cf3"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_875f6bce42.jpg"
     ],
     "caption": "",
@@ -1299,16 +1309,6 @@
     "sig": "story_photo:8810c5f815d88a4986bc0c18108b897e"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4565f7bf81.jpg"
-    ],
-    "caption": "",
-    "time": 1797279482.341116,
-    "vip": false,
-    "sig": "story_photo:4565f7bf81481402877ded4f4469cadc"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_f7a1d8d2b0.jpg"
@@ -1641,15 +1641,5 @@
     "time": 1797305913.8614247,
     "vip": false,
     "sig": "photo:dfac3769be66fda59698a6d6c3b85837"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_c955e18318.jpg"
-    ],
-    "caption": "⭕️ کسر دو امتیاز انضباطی از فجرسپاسی بابت؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nکمیته انضباطی فدراسیون فوتبال خبر از کسر دو امتیاز از فجرسپاسی شیراز داد.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #فجر_سپاسی #فوتبال",
-    "time": 1797279484.6101396,
-    "vip": false,
-    "sig": "photo:c955e1831882753f781695aa909d9075"
   }
 ]
