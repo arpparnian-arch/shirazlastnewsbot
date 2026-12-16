@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_c3c0902e99.jpg"
+    ],
+    "caption": "",
+    "time": 1797407441.4442058,
+    "vip": false,
+    "sig": "story_photo:c3c0902e9927208aafb8213a77763d7c"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_3c0bf41cd6.jpg"
     ],
     "caption": "",
@@ -1269,16 +1279,6 @@
     "sig": "story_photo:eb395ff1b62c295bfc6f8462051a8ae2"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_18c6d0d864.jpg"
-    ],
-    "caption": "",
-    "time": 1797277497.6907141,
-    "vip": false,
-    "sig": "story_photo:18c6d0d864e6fa59c75aff88e80c5877"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_cdee4d38c4.jpg"
@@ -1611,15 +1611,5 @@
     "time": 1797279484.6101396,
     "vip": false,
     "sig": "photo:c955e1831882753f781695aa909d9075"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_1fd604145d.jpg"
-    ],
-    "caption": "⭕️ قرارگیری جایگاه شیراز در جمع ۱۰۰ شهر؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشهردار شیراز با تاکید بر اینکه آینده مطلوب شهر تنها با مشارکت و احساس مسئولیت همه شهروندان محقق می‌شود، گفت: شهروند رسانه‌ای کسی است که در کنار شناسایی و انعکاس مشکلات و نارسایی‌های شهریض برای رفع آنها راهکار و پیشنهاد نیز ارائه دهد و تا حصول نتیجه پیگیر باشد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797277500.2167761,
-    "vip": false,
-    "sig": "photo:1fd604145d51ebb2b9150ce0040766d2"
   }
 ]
