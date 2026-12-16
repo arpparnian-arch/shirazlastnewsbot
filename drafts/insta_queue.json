@@ -219,14 +219,14 @@
     "sig": "reel:39a27fe81930191875ddcd528de4aa28"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_2817f4de7e.mp4"
+      "drafts/ready_story_photo_d9249a1330.jpg"
     ],
-    "caption": "⭕️ ترس رهبر چین از ترور؟؛ ماگ شی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرفتار شی جین‌پینگ رئیس‌جمهور چین که در نشست سران گروه ۲۰ حضور داشت، سوژه خبرنگاران شد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797312392.3129115,
+    "caption": "",
+    "time": 1797442083.647413,
     "vip": false,
-    "sig": "reel:2817f4de7ea0ef2b5eb39e7fc601e6fb"
+    "sig": "story_photo:d9249a1330c166987b4bb468cf11a3a1"
   },
   {
     "type": "story_photo",
@@ -1777,16 +1777,6 @@
     "time": 1797315667.4214215,
     "vip": false,
     "sig": "story_photo:273e6c0e836a7c39ed01edead3bd7bcf"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_2817f4de7e.mp4"
-    ],
-    "caption": "",
-    "time": 1797312394.8732758,
-    "vip": false,
-    "sig": "story_video:2817f4de7ea0ef2b5eb39e7fc601e6fb"
   },
   {
     "type": "album",
