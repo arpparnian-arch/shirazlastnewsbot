@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_4e537f459f.jpg"
+    ],
+    "caption": "",
+    "time": 1797488449.1778054,
+    "vip": false,
+    "sig": "story_photo:4e537f459ff3c06a708195e366956a08"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_bac61d83a6.jpg"
     ],
     "caption": "",
@@ -1159,16 +1169,6 @@
     "sig": "story_photo:827e9c57e1b475126ac99d5113e9c405"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_73fe768840.jpg"
-    ],
-    "caption": "",
-    "time": 1797358569.3094556,
-    "vip": false,
-    "sig": "story_photo:73fe7688401eb1abd41c7447718bf1be"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_c930cd3824.jpg"
@@ -1491,15 +1491,5 @@
     "time": 1797394898.2066119,
     "vip": false,
     "sig": "photo:12cc98a89586d1b424c947f0d51b78ff"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_57a5ff4d7a.jpg"
-    ],
-    "caption": "⭕️ تجلیل از نویسندگان برتر شهرستان مهر؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاداره فرهنگ و ارشاد اسلامی شهرستان مهر، در مراسمی با حضور مسئولین اجرایی و اهالی فرهنگ، از نویسندگان برتر این شهرستان قدردانی کرد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797358572.1012166,
-    "vip": false,
-    "sig": "photo:57a5ff4d7a6efb6d2378de25a4e778db"
   }
 ]
