@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_e4acb5cc97.jpg"
+    ],
+    "caption": "",
+    "time": 1797484924.4657173,
+    "vip": false,
+    "sig": "story_photo:e4acb5cc97833618333ddd0210bef118"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_b03dba1595.jpg"
     ],
     "caption": "",
@@ -1159,26 +1169,6 @@
     "sig": "story_photo:02d3284fed341003d0dde4f9c6a8e3e7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8a0eddf628.jpg"
-    ],
-    "caption": "",
-    "time": 1797355311.1678803,
-    "vip": false,
-    "sig": "story_photo:8a0eddf628184507f345e87440263ff9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_864e6ad04f.jpg"
-    ],
-    "caption": "",
-    "time": 1797354568.342325,
-    "vip": false,
-    "sig": "story_photo:864e6ad04fc271cb9846cc4c4beba7f5"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_146b8aca66_0.jpg",
@@ -1500,16 +1490,5 @@
     "time": 1797357066.2486954,
     "vip": false,
     "sig": "photo:426dd35d59ead84ab226a0fc0bba7e8c"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_320c5b6b45_0.jpg",
-      "drafts/ready_album_320c5b6b45_1.jpg"
-    ],
-    "caption": "⭕️ شیراز میزبان نشست وزیران گردشگری کشورهای عضو؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرکل میراث فرهنگی، گردشگری و صنایع‌دستی استان فارس گفت: ششمین نشست وزیران گردشگری کشورهای عضو سازمان همکاری‌های اقتصادی دی‌هشت (D-8) و مجمع سرمایه‌گذاری گردشگری این سازمان در سال ۲۰۲۷ به میزبانی شیراز برگزار خواهد شد؛ میزبانی‌ای که با پیشنهاد و پیگیری هیئت جمهوری اسلامی ایران و موافقت کشورهای عضو به فارس واگذار شده است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #گردشگری #سیاست",
-    "time": 1797354570.4839745,
-    "vip": false,
-    "sig": "album:320c5b6b45122730302effbc7ec97d5f"
   }
 ]
