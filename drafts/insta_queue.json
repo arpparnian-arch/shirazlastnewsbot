@@ -159,14 +159,14 @@
     "sig": "reel:014bb59d0eed08657388c1995f449425"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_89bedff025.mp4"
+      "drafts/ready_story_photo_98110749db.jpg"
     ],
-    "caption": "⭕️ اجتماعات شبانه و روایتی از پویش؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمردم مبعوث در قرار‌های شبانه، بار دیگر حضور و همراهی خود را در حمایت از ایران به نمایش گذاشته و همدلی برا‌ی صرفه جویی در مصرف انرژی را ضروری دانستند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797360064.1284406,
+    "caption": "",
+    "time": 1797489903.1423092,
     "vip": false,
-    "sig": "reel:89bedff0255c4ee5cbd19caf5f56b06d"
+    "sig": "story_photo:98110749db19fa50eb67b122c34e2d17"
   },
   {
     "type": "story_video",
@@ -1177,16 +1177,6 @@
     "time": 1797394895.4936857,
     "vip": false,
     "sig": "story_photo:360519049185cb20065eba55a8c05fb0"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_89bedff025.mp4"
-    ],
-    "caption": "",
-    "time": 1797360069.3041275,
-    "vip": false,
-    "sig": "story_video:89bedff0255c4ee5cbd19caf5f56b06d"
   },
   {
     "type": "photo",
