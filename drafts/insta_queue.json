@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_ac3c9c2f52.jpg"
+    ],
+    "caption": "",
+    "time": 1797483417.3563285,
+    "vip": false,
+    "sig": "story_photo:ac3c9c2f52873833e8c901358e321dd7"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_d16baad175.jpg"
     ],
     "caption": "",
@@ -1159,26 +1169,6 @@
     "sig": "story_video:38f84a8ffefa112b18c4bce5281566e6"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8e3cadca8e.jpg"
-    ],
-    "caption": "",
-    "time": 1797353461.5134563,
-    "vip": false,
-    "sig": "story_photo:8e3cadca8e85e92587a337a7494928cd"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_297c444aab.jpg"
-    ],
-    "caption": "",
-    "time": 1797353088.6338072,
-    "vip": false,
-    "sig": "story_photo:297c444aabb53289549cdd900ca2f2ff"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_146b8aca66_0.jpg",
@@ -1511,16 +1501,5 @@
     "time": 1797354570.4839745,
     "vip": false,
     "sig": "album:320c5b6b45122730302effbc7ec97d5f"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_fd8e82492d_0.jpg",
-      "drafts/ready_album_fd8e82492d_1.jpg"
-    ],
-    "caption": "⭕️ انهدام کنترل‌شده بمب‌های عمل‌نکرده در جهرم؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nجهرم- تعدادی بمب عمل‌نکرده از جنگ رمضان با حضور تیم‌های تخصصی خنثی‌سازی، فردا چهارشنبه ۲۵ آذرماه در محدوده شهرک محمدآباد جهرم به‌صورت کنترل‌شده منهدم خواهند شد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #جهرم #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797353091.0607097,
-    "vip": false,
-    "sig": "album:fd8e82492d256ceba8d6e22ca96a0d52"
   }
 ]
