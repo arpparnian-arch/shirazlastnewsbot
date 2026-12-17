@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_bac61d83a6.jpg"
+    ],
+    "caption": "",
+    "time": 1797488085.577826,
+    "vip": false,
+    "sig": "story_photo:bac61d83a69fda4a5f5e0c314d5eb20e"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9e23a3ad37.jpg"
     ],
     "caption": "",
@@ -1159,36 +1169,6 @@
     "sig": "story_photo:73fe7688401eb1abd41c7447718bf1be"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_040ea08935.jpg"
-    ],
-    "caption": "",
-    "time": 1797358185.939142,
-    "vip": false,
-    "sig": "story_photo:040ea0893578fddebea20f2df5dd28c4"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_74ca61b4ff.jpg"
-    ],
-    "caption": "",
-    "time": 1797357804.2397132,
-    "vip": false,
-    "sig": "story_photo:74ca61b4ffcacbed90a3819cd99c5deb"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1b26e4a6f9.jpg"
-    ],
-    "caption": "",
-    "time": 1797357063.4470546,
-    "vip": false,
-    "sig": "story_photo:1b26e4a6f94f75b82a10b009cadfda07"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_85d2d982fe_0.jpg",
@@ -1511,15 +1491,5 @@
     "time": 1797358572.1012166,
     "vip": false,
     "sig": "photo:57a5ff4d7a6efb6d2378de25a4e778db"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_426dd35d59.jpg"
-    ],
-    "caption": "⭕️ برنامه‌های سفر رئیس‌جمهور به فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاستاندار فارس با اعلام برنامه‌های سفر رئیس‌جمهور به این استان گفت: مسعود پزشکیان در بیست‌وپنجمین مقصد از سفرهای استانی دولت چهاردهم، صبح روز چهارشنبه ۲۵ آذرماه عازم شیراز می‌شود و ضمن زیارت حرم مطهر حضرت احمدبن موسی شاهچراغ(ع) و ادای احترام به شهدا، با علما، دانشگاهیان، سرمایه‌گذاران، فعالان اقتصادی و فرهنگی و جمعی از ایران‌پژوهان و مورخان دیدار خواهد کرد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #تعطیلی_مدارس #سلامت",
-    "time": 1797357066.2486954,
-    "vip": false,
-    "sig": "photo:426dd35d59ead84ab226a0fc0bba7e8c"
   }
 ]
