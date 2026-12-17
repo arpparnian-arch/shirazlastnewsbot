@@ -219,6 +219,16 @@
     "sig": "reel:fb95b6aed65be9fb7efbcbd2f0948f62"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_1bf0252ad4.jpg"
+    ],
+    "caption": "",
+    "time": 1797528112.6866305,
+    "vip": false,
+    "sig": "story_photo:1bf0252ad4dd4d89dde76895fe470b5a"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_222d082876.mp4"
@@ -1819,26 +1829,6 @@
     "sig": "story_photo:544dfc146504afaae511c1921eb67654"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0e34eb4746.jpg"
-    ],
-    "caption": "",
-    "time": 1797398133.138336,
-    "vip": false,
-    "sig": "story_photo:0e34eb474636e2cbbe9dd9764720a5c3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5dd8e7e014.jpg"
-    ],
-    "caption": "",
-    "time": 1797397764.7464204,
-    "vip": false,
-    "sig": "story_photo:5dd8e7e014d7c115e51f97c689b83bcd"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ab15a68f86_0.jpg",
@@ -2341,16 +2331,5 @@
     "time": 1797399877.4255683,
     "vip": false,
     "sig": "photo:5fb06db4be61a27e25b44eafea580ffc"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_beba40b1f9_0.jpg",
-      "drafts/ready_album_beba40b1f9_1.jpg"
-    ],
-    "caption": "⭕️ اهدای یک دستگاه اکسیژن ساز به هلال؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nیک دستگاه اکسیژن ساز به ارزش یک میلیارد ریال به بانک امانات هلال احمر شهرستان نی ریز اهدا کردند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #نی_ریز #استان_فارس #اخبار_شیراز #دلار",
-    "time": 1797397766.7570117,
-    "vip": false,
-    "sig": "album:beba40b1f9687587023b7cfe9b46bfc2"
   }
 ]
