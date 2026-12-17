@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_21edede0b2.jpg"
+    ],
+    "caption": "",
+    "time": 1797529477.5632765,
+    "vip": false,
+    "sig": "story_photo:21edede0b2a1e71242f4a6af014ccbaa"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_1bf0252ad4.jpg"
     ],
     "caption": "",
@@ -1819,16 +1829,6 @@
     "sig": "story_photo:92e14303559c57c27f7d39b137ca3a36"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_544dfc1465.jpg"
-    ],
-    "caption": "",
-    "time": 1797399874.925802,
-    "vip": false,
-    "sig": "story_photo:544dfc146504afaae511c1921eb67654"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_de47fe72f0_0.jpg",
@@ -2332,15 +2332,5 @@
     "time": 1797402101.4364767,
     "vip": false,
     "sig": "photo:1c989e504559dfb2eb7cc3a5dba763a3"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_5fb06db4be.jpg"
-    ],
-    "caption": "⭕️ مرحله دوم توسعه عمرانی صدرا با اعتبار؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nآیین آغاز عملیات اجرایی مرحله دوم پروژه‌های عمرانی و خدماتی شهر صدرا با حضور شهردار، رئیس شورای اسلامی شهر، معاون فنی و عمرانی شهرداری، امام جمعه، مدیرعامل شرکت عمران صدرا، اعضای شورای اسلامی شهر، جمعی از مسئولان، معتمدان و شهروندان برگزار شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #شهر_صدرا #استان_فارس #اخبار_شیراز #هواشناسی #مدیریت_شهری",
-    "time": 1797399877.4255683,
-    "vip": false,
-    "sig": "photo:5fb06db4be61a27e25b44eafea580ffc"
   }
 ]
