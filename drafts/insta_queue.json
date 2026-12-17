@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_88956cf5c5.jpg"
+    ],
+    "caption": "",
+    "time": 1797532794.3993487,
+    "vip": false,
+    "sig": "story_photo:88956cf5c56a290bf9a0c3ca27d6078a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_47814f840e.jpg"
     ],
     "caption": "",
@@ -1789,36 +1799,6 @@
     "sig": "story_video:fb95b6aed65be9fb7efbcbd2f0948f62"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ada7df485a.jpg"
-    ],
-    "caption": "",
-    "time": 1797402479.441541,
-    "vip": false,
-    "sig": "story_photo:ada7df485a5c05b59fa49e0e184c792d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7fbe4283d2.jpg"
-    ],
-    "caption": "",
-    "time": 1797402099.6981435,
-    "vip": false,
-    "sig": "story_photo:7fbe4283d2ffb2b1a1d44bf7ac923a4a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d1df2df0f0.jpg"
-    ],
-    "caption": "",
-    "time": 1797401345.7648053,
-    "vip": false,
-    "sig": "story_photo:d1df2df0f00051bc80396c717b78a664"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_9b6ef46a7c.jpg"
@@ -2322,15 +2302,5 @@
     "time": 1797404601.0436933,
     "vip": false,
     "sig": "album:923f45103194f9cde59a04af0ff72ff3"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_1c989e5045.jpg"
-    ],
-    "caption": "⭕️ فراهم شدن امکان ثبت مستقیم مطالبات مردم؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nهمزمان با سفر جناب آقای دکتر پزشکیان، رئیس‌جمهور محترم، به استان فارس، شهروندان این استان می‌توانند در روز‌های چهارشنبه و پنجشنبه (۲۵ و ۲۶ آذرماه) مطالبات، پیشنهاد‌ها و شکایات خود را مستقیماً از طریق سامانه ارتباط مردمی دولت به گوش دولت برسانند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #سلامت #سیاست",
-    "time": 1797402101.4364767,
-    "vip": false,
-    "sig": "photo:1c989e504559dfb2eb7cc3a5dba763a3"
   }
 ]
