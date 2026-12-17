@@ -1,5 +1,3 @@
-id:1094744
-id:1094748
 hamshahrionline.ir/news/1094748/%d8%b4%d9%88%d8%ae%db%8c-%d9%87%d8%a7%db%8c-%d8%af%d8%b3%d8%aa%db%8c-%d8%aa%d8%b1%d8%a7%d9%85%d9%be-%d8%a8%d8%a7-%d8%b4%db%8c-%d8%ac%db%8c%d9%86-%d9%be%db%8c%d9%86%da%af-%d8%b9%d8%b5%d8%a7-%d9%82%d9%88%d8%b1%d8%aa-%d8%af%d8%a7%d8%af%d9%87-%d9%88%db%8c%d8%af%d8%a6%d9%88
 yjc.ir/fa/news/9158671/انتشار-فراخوان-جشنواره-سراسری-عکس-عزیزم-حسین-رقابت-عکاسان-در-دو-بخش-حرفه‌ای-و-موبایلی
 id:9158671
@@ -1198,3 +1196,5 @@ id:1095534
 id:1095533
 hamshahrionline.ir/news/1095533/%d9%86%d8%aa%d8%a7%d9%86%db%8c%d8%a7%d9%87%d9%88-%d8%a2%db%8c%d8%b2%d9%86%da%a9%d9%88%d8%aa-%d8%b1%d8%a7-%d8%aa%d8%b1%d9%88%d8%b1-%d8%ae%d9%88%d8%a7%d9%87%d8%af-%da%a9%d8%b1%d8%af-%d8%b4%d8%b1%d8%a7%db%8c%d8%b7-%d8%a8%d8%b3%db%8c%d8%a7%d8%b1-%d8%ae%d8%b7%d8%b1%d9%86%d8%a7%da%a9-%d8%a7%d8%b3%d8%aa
 id:1095535
+id:5996520
+irib-news.ir/fa/news/5996520/روایت-پیشرفت-فارس-در-نشست-شورای-برنامه-ریزی-و-توسعه-استان
