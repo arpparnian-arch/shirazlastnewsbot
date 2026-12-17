@@ -1,4 +1,4 @@
-story_video:38f84a8ffefa112b18c4bce5281566e6
+album:069a56959595f5e2f72e29c70ceaa9be
 reel:39a27fe81930191875ddcd528de4aa28
 photo:c930cd3824ddaba32b6c6eb31f24c7f8
 story_photo:bbba04263d7adbecc59c25ff2fed6a5c
