@@ -159,14 +159,14 @@
     "sig": "reel:fe4124c38426d58c4d25925c2b59865b"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_4c77d868bd.mp4"
+      "drafts/ready_story_photo_fdd05a0702.jpg"
     ],
-    "caption": "⭕️ همدلی جنوب با شمال در مدیریت مصرف انرژی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nهموطنان در شهر‌های جنوبی کشورمان با پیوستن به پویش همدلی با مردم شهر‌های شمالی و سردسیر کشور، مصرف انرژی به خصوص گاز را مدیریت می‌کنند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797435584.2343113,
+    "caption": "",
+    "time": 1797565474.4171793,
     "vip": false,
-    "sig": "reel:4c77d868bd5342d4bda0481dd13bdec3"
+    "sig": "story_photo:fdd05a0702475cc426358ebda915b418"
   },
   {
     "type": "story_photo",
@@ -1257,16 +1257,6 @@
     "time": 1797436247.446881,
     "vip": false,
     "sig": "story_photo:83dae54a1bf567013961b4621df7d34a"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_4c77d868bd.mp4"
-    ],
-    "caption": "",
-    "time": 1797435588.5836277,
-    "vip": false,
-    "sig": "story_video:4c77d868bd5342d4bda0481dd13bdec3"
   },
   {
     "type": "photo",
