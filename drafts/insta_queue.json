@@ -219,6 +219,16 @@
     "sig": "reel:53a532cfa44a457cd74a5eeac08b49e2"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_bd787450b2.jpg"
+    ],
+    "caption": "",
+    "time": 1797620038.2594016,
+    "vip": false,
+    "sig": "story_photo:bd787450b2bc2ae404c4b5263b8a050b"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_973ff95c2b.mp4"
@@ -1429,26 +1439,6 @@
     "sig": "story_photo:0a95b9ceaa876435ddf8cfa71274e24f"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c4f0927b67.jpg"
-    ],
-    "caption": "",
-    "time": 1797490264.0495536,
-    "vip": false,
-    "sig": "story_photo:c4f0927b67ffcc5654fcf8d9355199a5"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_98110749db.jpg"
-    ],
-    "caption": "",
-    "time": 1797489903.1423092,
-    "vip": false,
-    "sig": "story_photo:98110749db19fa50eb67b122c34e2d17"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_fcc55b4c8f.jpg"
@@ -1869,16 +1859,5 @@
     "time": 1797491746.3516626,
     "vip": false,
     "sig": "album:1b2b077c41e7d68e49028efa66bc0c82"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5f7768f6dc_0.jpg",
-      "drafts/ready_album_5f7768f6dc_1.jpg"
-    ],
-    "caption": "⭕️ ضرورت تعیین‌تکلیف صنایع راکد فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنماینده مردم شیراز در مجلس خواستار تعیین‌تکلیف سریع کارخانه‌های بلاتکلیف برای احیای سرمایه‌های معطل‌مانده استان شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #لامرد #استان_فارس #اخبار_شیراز #سیاست",
-    "time": 1797489905.168553,
-    "vip": false,
-    "sig": "album:5f7768f6dcf6f22e20cda6e8a9806e93"
   }
 ]
