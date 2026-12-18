@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_79e793a97b.jpg"
+    ],
+    "caption": "",
+    "time": 1797622060.6682045,
+    "vip": false,
+    "sig": "story_photo:79e793a97ba6316bb9d05f18a8048ec4"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_bd787450b2.jpg"
     ],
     "caption": "",
@@ -1399,46 +1409,6 @@
     "sig": "story_photo:6970101857ff52c600a3e31a3cf72f73"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3f0c9a06c4.jpg"
-    ],
-    "caption": "",
-    "time": 1797492119.4025595,
-    "vip": false,
-    "sig": "story_photo:3f0c9a06c4e4670b0fc2b01f2e0f8f1d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f76dfd586a.jpg"
-    ],
-    "caption": "",
-    "time": 1797491744.4106464,
-    "vip": false,
-    "sig": "story_photo:f76dfd586ad0ce62fb31b307c21bb736"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0a87e66de5.jpg"
-    ],
-    "caption": "",
-    "time": 1797491373.445895,
-    "vip": false,
-    "sig": "story_photo:0a87e66de5a3e3afce86c893d3214898"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0a95b9ceaa.jpg"
-    ],
-    "caption": "",
-    "time": 1797490630.720851,
-    "vip": false,
-    "sig": "story_photo:0a95b9ceaa876435ddf8cfa71274e24f"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_3540cfb5dd_0.jpg",
@@ -1859,16 +1829,5 @@
     "time": 1797493847.4612572,
     "vip": false,
     "sig": "photo:c9e1359eba046dfc3ba378e4e735d7ef"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_1b2b077c41_0.jpg",
-      "drafts/ready_album_1b2b077c41_1.jpg"
-    ],
-    "caption": "⭕️ اعتبار ۴۰ میلیاردی برای احیای هویت تاریخی لار؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nلارستان- شهردار لار از اجرای طرح‌های احیا و بازآفرینی بافت تاریخی این شهر با اعتباری بیش از ۴۰ میلیارد تومان خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #لارستان #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797491746.3516626,
-    "vip": false,
-    "sig": "album:1b2b077c41e7d68e49028efa66bc0c82"
   }
 ]
