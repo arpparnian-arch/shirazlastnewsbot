@@ -1,5 +1,5 @@
-album:1044325af67db681ddb20ee743585abc
 story_photo:87c3ee1223cda70775563d3a4ead5940
+photo:19af51a507c38fc386e7b942b0adf907
 story_photo:74169cdb636676d81ccb0e145260a1d1
 story_photo:54cf569f4e6a051635b5afaefb498426
 story_photo:e213c9fbf1b830d7ba78a5c0ad270d89
