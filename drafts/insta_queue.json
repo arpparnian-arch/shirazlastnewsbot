@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_0df57ce9c8.jpg"
+    ],
+    "caption": "",
+    "time": 1797570264.16076,
+    "vip": false,
+    "sig": "story_photo:0df57ce9c8362be77a64a8dd26c7f94c"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_7228eb5cfe.jpg"
     ],
     "caption": "",
@@ -1199,66 +1209,6 @@
     "sig": "story_video:fe4124c38426d58c4d25925c2b59865b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_70727b47f4.jpg"
-    ],
-    "caption": "",
-    "time": 1797440236.7284656,
-    "vip": false,
-    "sig": "story_photo:70727b47f413265ced5e0e86bab8e4e9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7ee7839b85.jpg"
-    ],
-    "caption": "",
-    "time": 1797439860.0228634,
-    "vip": false,
-    "sig": "story_photo:7ee7839b85d37e47c68bab57a703c58c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_74169cdb63.jpg"
-    ],
-    "caption": "",
-    "time": 1797438460.8281424,
-    "vip": false,
-    "sig": "story_photo:74169cdb636676d81ccb0e145260a1d1"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0a7c49aefb.jpg"
-    ],
-    "caption": "",
-    "time": 1797438086.329533,
-    "vip": false,
-    "sig": "story_photo:0a7c49aefb40ebd7d7d24606a141eeb5"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_738be03374.jpg"
-    ],
-    "caption": "",
-    "time": 1797437718.1149023,
-    "vip": false,
-    "sig": "story_photo:738be033748b7ce1fe14f0b5f97070cf"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e4899de422.jpg"
-    ],
-    "caption": "",
-    "time": 1797436978.3804862,
-    "vip": false,
-    "sig": "story_photo:e4899de422604c1b795d8c507ee1e0a0"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_e24df4a6e9.jpg"
@@ -1616,26 +1566,5 @@
     "time": 1797441337.7592373,
     "vip": false,
     "sig": "album:a6d5512e4d6bfee813ee8d98af4b648d"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_ffe5a6aa64_0.jpg",
-      "drafts/ready_album_ffe5a6aa64_1.jpg"
-    ],
-    "caption": "⭕️ نشست رئیس‌جمهور با سرمایه‌گذاران و فعالان اقتصادی فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- در این ویدئو گزیده‌ای از نشست رئیس‌جمهور با سرمایه‌گذاران و فعالان اقتصادی استان فارس در شیراز مشاهده کنید.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #خبر_شیراز",
-    "time": 1797439862.380557,
-    "vip": false,
-    "sig": "album:ffe5a6aa64adf8d61f589ca2a6adb5f2"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_13f3a75ef8.jpg"
-    ],
-    "caption": "⭕️ آینده فناوری‌های نوین کشور در شیراز رقم می‌خورد؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز-رئیس‌جمهور با تأکید بر ظرفیت‌های علمی و دانشگاهی فارس،شیراز را مستعد تبدیل شدن به قطب هوش مصنوعی و فناوری‌های نوین کشور دانست و برنقش دانشگاهیان و مشارکت مردم درتحقق این هدف تأکید کرد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #تعطیلی_مدارس #خبر_شیراز",
-    "time": 1797436980.7485056,
-    "vip": false,
-    "sig": "photo:13f3a75ef82d6307fd342042f721020d"
   }
 ]
