@@ -159,6 +159,16 @@
     "sig": "reel:c88431e8f48bd6a1f7e1524a2e2da298"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_49d6eafb11.jpg"
+    ],
+    "caption": "",
+    "time": 1797577745.5247757,
+    "vip": false,
+    "sig": "story_photo:49d6eafb1120e4ce2dec5f95d7a10b77"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_04adb6c319.mp4"
@@ -1079,36 +1089,6 @@
     "sig": "story_photo:a984c32814636d3998582f43daa5fcde"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_22c2e50c90.jpg"
-    ],
-    "caption": "",
-    "time": 1797448145.4551342,
-    "vip": false,
-    "sig": "story_photo:22c2e50c908d515c9bdb25aabe911113"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a8f683e85f.jpg"
-    ],
-    "caption": "",
-    "time": 1797447778.076126,
-    "vip": false,
-    "sig": "story_photo:a8f683e85fbc7813cda720c7c66f7f9f"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ac99d26af7.jpg"
-    ],
-    "caption": "",
-    "time": 1797446678.0210793,
-    "vip": false,
-    "sig": "story_photo:ac99d26af7976d5d65569354fe0fc437"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_6be28f66e9.jpg"
@@ -1445,16 +1425,5 @@
     "time": 1797448147.5901835,
     "vip": false,
     "sig": "album:57c1575aefd8ad93d86895b892600366"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_e284a82788_0.jpg",
-      "drafts/ready_album_e284a82788_1.jpg"
-    ],
-    "caption": "⭕️ کشت ۷۲۰ هکتار کلزا در مرودشت؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیر جهاد کشاورزی شهرستان مرودشت از تحقق برنامه ابلاغی کشت دانه‌های روغنی در این شهرستان با اختصاص ۷۲۰ هکتار از اراضی کشاورزی به کشت کلزا خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #مرودشت #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797446680.0937896,
-    "vip": false,
-    "sig": "album:e284a82788388e52696508f35bb5088a"
   }
 ]
