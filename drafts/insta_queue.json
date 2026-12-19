@@ -169,6 +169,16 @@
     "sig": "reel:54ebbb68fbd58192ebdfa7e6aa7df4b7"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_548de0bba5.jpg"
+    ],
+    "caption": "",
+    "time": 1797662662.107081,
+    "vip": false,
+    "sig": "story_photo:548de0bba58291ba144de6f041cdd54e"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_77a682f18b.mp4"
@@ -839,16 +849,6 @@
     "sig": "story_video:54ebbb68fbd58192ebdfa7e6aa7df4b7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_88956cf5c5.jpg"
-    ],
-    "caption": "",
-    "time": 1797532794.3993487,
-    "vip": false,
-    "sig": "story_photo:88956cf5c56a290bf9a0c3ca27d6078a"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_f64858f8b8.jpg"
@@ -1101,16 +1101,5 @@
     "time": 1797535277.4105606,
     "vip": false,
     "sig": "album:6cd4cc59cd836a813ee713dc8ce30c27"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_6845b0c96d_0.jpg",
-      "drafts/ready_album_6845b0c96d_1.jpg"
-    ],
-    "caption": "⭕️ تخصیص ۲ هزار و ۱۰۰ میلیارد تومان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس‌جمهور از اختصاص ۲ هزار و ۱۰۰ میلیارد تومان اعتبار برای اجرای طرح‌های آبرسانی، تکمیل تصفیه‌خانه‌ها و آبگیری سد نرگسی در استان فارس خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797532796.9024975,
-    "vip": false,
-    "sig": "album:6845b0c96d29093371b56bb2511a65c2"
   }
 ]
