@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_c5586f2377.jpg"
+    ],
+    "caption": "",
+    "time": 1797658090.4499645,
+    "vip": false,
+    "sig": "story_photo:c5586f237786f0b1d9d7341992f69a67"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_cad2ab078d.jpg"
     ],
     "caption": "",
@@ -799,16 +809,6 @@
     "sig": "story_photo:21edede0b2a1e71242f4a6af014ccbaa"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1bf0252ad4.jpg"
-    ],
-    "caption": "",
-    "time": 1797528112.6866305,
-    "vip": false,
-    "sig": "story_photo:1bf0252ad4dd4d89dde76895fe470b5a"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_bc17da1c5a_0.jpg",
@@ -1072,16 +1072,5 @@
     "time": 1797529480.8094935,
     "vip": false,
     "sig": "photo:9b6ef46a7cfba328a1e3e88675b97642"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_de47fe72f0_0.jpg",
-      "drafts/ready_album_de47fe72f0_1.jpg"
-    ],
-    "caption": "⭕️ نجابت مردم فارس نباید به نادیده گرفتن؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nفعال سیاسی اصلاح‌طلب و رئیس ستاد مسعود پزشکیان در انتخابات ریاست‌جمهوری سال ۱۴۰۳ در فارس، در سخنانی خطاب به رئیس‌جمهور، با اشاره به مطالبات مردم و ضرورت اصلاح ساختار حکمرانی، بر لزوم تحقق وعده‌های انتخاباتی، تقویت شایسته‌سالاری، بهبود وضعیت معیشتی، اجرای حقوق شهروندی و توجه بیشتر دولت به ظرفیت‌های استان فارس تأکید کرد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #سلامت #سیاست",
-    "time": 1797528114.797302,
-    "vip": false,
-    "sig": "album:de47fe72f065a749f155ad5814477132"
   }
 ]
