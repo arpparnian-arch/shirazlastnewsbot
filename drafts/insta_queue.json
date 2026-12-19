@@ -159,14 +159,14 @@
     "sig": "reel:676100b8e0c58ad29ca30a5078c6956c"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_54ebbb68fb.mp4"
+      "drafts/ready_story_photo_000f12614e.jpg"
     ],
-    "caption": "⭕️ پیامی از قلب میدان انقلاب؛ از اجتماعات؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمردم مبعوث با حضور پرشور در اجتماع شبانه همدلی، بار دیگر بر اتحاد ملی و پایبندی به آرمان‌های انقلاب اسلامی تأکید کردند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797533388.4225137,
+    "caption": "",
+    "time": 1797663037.9739923,
     "vip": false,
-    "sig": "reel:54ebbb68fbd58192ebdfa7e6aa7df4b7"
+    "sig": "story_photo:000f12614eb2253117075472b76989d7"
   },
   {
     "type": "story_photo",
@@ -837,16 +837,6 @@
     "time": 1797535275.2070744,
     "vip": false,
     "sig": "story_photo:94f5c024d67e3624fa94938133f6586e"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_54ebbb68fb.mp4"
-    ],
-    "caption": "",
-    "time": 1797533393.1722014,
-    "vip": false,
-    "sig": "story_video:54ebbb68fbd58192ebdfa7e6aa7df4b7"
   },
   {
     "type": "album",
