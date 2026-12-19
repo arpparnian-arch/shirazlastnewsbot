@@ -159,14 +159,14 @@
     "sig": "reel:54ebbb68fbd58192ebdfa7e6aa7df4b7"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_222d082876.mp4"
+      "drafts/ready_story_photo_cad2ab078d.jpg"
     ],
-    "caption": "⭕️ در داخل و خارج عده‌ای می‌خواهند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمسعود پزشکیان گفت باید از وضعیت نه جنگ و نه صلح خارج شویم اما عده‌ای در داخل و خارج نمی‌گذارند این اتفاق بیفتد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#سلامت #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797527130.3064864,
+    "caption": "",
+    "time": 1797657706.9539666,
     "vip": false,
-    "sig": "reel:222d082876b5b2147e3e4b006bedf6b9"
+    "sig": "story_photo:cad2ab078d1630f28a79b006b9293568"
   },
   {
     "type": "story_video",
@@ -807,16 +807,6 @@
     "time": 1797528112.6866305,
     "vip": false,
     "sig": "story_photo:1bf0252ad4dd4d89dde76895fe470b5a"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_222d082876.mp4"
-    ],
-    "caption": "",
-    "time": 1797527134.1978066,
-    "vip": false,
-    "sig": "story_video:222d082876b5b2147e3e4b006bedf6b9"
   },
   {
     "type": "album",
