@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_eb0e4c4eb3.jpg"
+    ],
+    "caption": "",
+    "time": 1797659799.7954624,
+    "vip": false,
+    "sig": "story_photo:eb0e4c4eb39947c8731e2a1bab538f4d"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_c5586f2377.jpg"
     ],
     "caption": "",
@@ -799,16 +809,6 @@
     "sig": "story_photo:47814f840edfd2c650eba0bfeea4d43a"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_21edede0b2.jpg"
-    ],
-    "caption": "",
-    "time": 1797529477.5632765,
-    "vip": false,
-    "sig": "story_photo:21edede0b2a1e71242f4a6af014ccbaa"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_bc17da1c5a_0.jpg",
@@ -1062,15 +1062,5 @@
     "time": 1797532796.9024975,
     "vip": false,
     "sig": "album:6845b0c96d29093371b56bb2511a65c2"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_9b6ef46a7c.jpg"
-    ],
-    "caption": "⭕️ جهش سرمایه‌گذاری در فارس با تصویب اعتبارات؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nدر سفر رئیس جمهور به فارس اجرای طرح‌های مختلف با سرمایه گذاری، اعتبارات دولتی و تسهیلات بانکی ۸۳ هزار میلیارد تومانی به تصویب رسید.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1797529480.8094935,
-    "vip": false,
-    "sig": "photo:9b6ef46a7cfba328a1e3e88675b97642"
   }
 ]
