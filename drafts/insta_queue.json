@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_a99c601a49.jpg"
+    ],
+    "caption": "",
+    "time": 1797665296.851193,
+    "vip": false,
+    "sig": "story_photo:a99c601a49b7d57e1aba161d0499429e"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_cc4dbb486b.jpg"
     ],
     "caption": "",
@@ -869,16 +879,6 @@
     "sig": "story_photo:a1020cee82f3fd3f810ce8ae1307941c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_94f5c024d6.jpg"
-    ],
-    "caption": "",
-    "time": 1797535275.2070744,
-    "vip": false,
-    "sig": "story_photo:94f5c024d67e3624fa94938133f6586e"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_e85b82a3e3_0.jpg",
@@ -1142,16 +1142,5 @@
     "time": 1797565106.960665,
     "vip": false,
     "sig": "photo:e24df4a6e91f6d85c161ba96e1175f9e"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_6cd4cc59cd_0.jpg",
-      "drafts/ready_album_6cd4cc59cd_1.jpg"
-    ],
-    "caption": "⭕️ فارس در رتبه سوم رضایتمندی مردم کشور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون اجرایی رئیس‌جمهور با اشاره به جایگاه استان فارس در شاخص رضایتمندی عمومی اعلام کرد: این استان در میان ۳۱ استان کشور موفق به کسب رتبه سوم شده است؛ آماری که نشان‌دهنده وضعیت قابل قبول رضایت شهروندان در این منطقه است.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797535277.4105606,
-    "vip": false,
-    "sig": "album:6cd4cc59cd836a813ee713dc8ce30c27"
   }
 ]
