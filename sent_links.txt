@@ -1,5 +1,3 @@
-id:7046107
-mehrnews.com/news/7046107/%d8%b4%d8%a8-%d9%84%db%8c%d9%84%d8%a9%d8%a7%d9%84%d8%b1%d8%ba%d8%a7%d8%a6%d8%a8-%d8%af%d8%b1-%d8%ad%d8%b1%d9%85-%d8%a8%d8%a7%d9%86%d9%88%db%8c-%da%a9%d8%b1%d8%a7%d9%85%d8%aa
 id:7046089
 mehrnews.com/news/7046089/%d8%a8%d8%a7%d8%b1%d8%b4-%d8%b4%d8%af%db%8c%d8%af-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86-%d9%88-%d8%a2%d8%a8%da%af%d8%b1%d9%81%d8%aa%da%af%db%8c-%d8%ae%db%8c%d8%a7%d8%a8%d8%a7%d9%86-%d9%87%d8%a7%db%8c-%d8%a2%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%a7%d8%b4%d8%b1%d9%81%db%8c%d9%87
 id:7046120
@@ -1198,3 +1196,5 @@ id:5998376
 irib-news.ir/fa/news/5998376/گرماتاب-های-بد-مصرف
 id:86354505
 irna.ir/news/86354505/%d8%aa%d9%85%d9%87%db%8c%d8%af%d8%a7%d8%aa-%d9%88-%d8%aa%d9%88%d8%b5%db%8c%d9%87-%d9%87%d8%a7%db%8c-%d8%aa%d8%b1%d8%a7%d9%81%db%8c%da%a9%db%8c-%d9%88%db%8c%da%98%d9%87-%d8%b1%d9%88%db%8c%d8%af%d8%a7%d8%af-%d9%85%d9%84%db%8c-%db%8c%d8%a7%d8%af%d9%85%d8%a7%d9%86-%d8%b4%d9%87%d8%af%d8%a7%db%8c-%d9%84%d8%a7%d9%85%d8%b1%d8%af
+irib-news.ir/fa/news/5998142/حفاظت-از-جنگل-های-بلوط-دشت-برم-کازرون-با-مشارکت-جوامع-محلی
+id:5998142
