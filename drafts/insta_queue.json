@@ -209,14 +209,14 @@
     "sig": "reel:d2cb7904fd5bcf7c0f09a0c7844a9ef6"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_9d2043ab01.mp4"
+      "drafts/ready_story_photo_fd4dd7f3e7.jpg"
     ],
-    "caption": "⭕️ حمله دریایی جدید آمریکا ؛ یک شناور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفرماندهی جنوبی ارتش آمریکا (ساوتکام) اعلام کرد که امروز، به دستور این فرماندهی، نیروی ویژه مشترک نیمکره غربی حمله‌ای مرگبار علیه یک شناور تندرو در دریای کارائیب انجام داده است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797580998.1702218,
+    "caption": "",
+    "time": 1797711041.6915529,
     "vip": false,
-    "sig": "reel:9d2043ab010f2a65f860e77c10aba568"
+    "sig": "story_photo:fd4dd7f3e7f3228bab1c92f9b5a06068"
   },
   {
     "type": "story_photo",
@@ -1497,16 +1497,6 @@
     "time": 1797581722.3061166,
     "vip": false,
     "sig": "story_photo:5080cb32ab90bc13a39a6dbab1a095a0"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_9d2043ab01.mp4"
-    ],
-    "caption": "",
-    "time": 1797581000.695142,
-    "vip": false,
-    "sig": "story_video:9d2043ab010f2a65f860e77c10aba568"
   },
   {
     "type": "photo",
