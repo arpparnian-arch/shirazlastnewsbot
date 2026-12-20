@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_fa2f80117d.jpg"
+    ],
+    "caption": "",
+    "time": 1797796629.258962,
+    "vip": false,
+    "sig": "story_photo:fa2f80117d47c2835d7188990e7ffe38"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_58d3f293db.jpg"
     ],
     "caption": "",
@@ -1669,36 +1679,6 @@
     "sig": "story_video:a6533c0566c28d3d9f449b4fdbe5ceb7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_081608a7cc.jpg"
-    ],
-    "caption": "",
-    "time": 1797666999.632499,
-    "vip": false,
-    "sig": "story_photo:081608a7ccef2fadc0d5d9ccd7512b74"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_cc009f94c4.jpg"
-    ],
-    "caption": "",
-    "time": 1797666629.1422243,
-    "vip": false,
-    "sig": "story_photo:cc009f94c4faeca267aa9903133adfd6"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_bf0ca9025e.jpg"
-    ],
-    "caption": "",
-    "time": 1797666259.0400627,
-    "vip": false,
-    "sig": "story_photo:bf0ca9025e3a4a7ac69be22357520253"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_018409ba8e.jpg"
@@ -2159,15 +2139,5 @@
     "time": 1797668475.3060699,
     "vip": false,
     "sig": "photo:d51b1d497a94b2f7e43e5b4fd10c3f61"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_54c0c9a729.jpg"
-    ],
-    "caption": "⭕️ ایجاد پوشش فیبر نوری برای ۴۱۱ هزار؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nسرپرست اداره‌کل ارتباطات و فناوری اطلاعات استان فارس از ایجاد پوشش فیبر نوری برای ۴۱۱ هزار و ۱۲۵ خانوار در استان خبر داد و گفت: تاکنون ۳۲۶ مدرسه نیز در استان به شبکه فیبر نوری متصل و از خدمات ارتباطی مبتنی بر این فناوری بهره‌مند شده‌اند.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #طلا #هواشناسی",
-    "time": 1797666631.2346025,
-    "vip": false,
-    "sig": "photo:54c0c9a7294a5c9e541263e396f628f0"
   }
 ]
