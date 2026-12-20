@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_49813e22f5.jpg"
+    ],
+    "caption": "",
+    "time": 1797750145.0058947,
+    "vip": false,
+    "sig": "story_photo:49813e22f5038a1cd40c82da6c2ff800"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_22556a59d8.jpg"
     ],
     "caption": "",
@@ -1099,16 +1109,6 @@
     "sig": "story_photo:79e793a97ba6316bb9d05f18a8048ec4"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_bd787450b2.jpg"
-    ],
-    "caption": "",
-    "time": 1797620038.2594016,
-    "vip": false,
-    "sig": "story_photo:bd787450b2bc2ae404c4b5263b8a050b"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_5a2b4fd9db_0.jpg",
@@ -1412,16 +1412,5 @@
     "time": 1797622062.6509488,
     "vip": false,
     "sig": "album:e1b1e1f3fc3ee5a4ba0f122e58d42f41"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_3540cfb5dd_0.jpg",
-      "drafts/ready_album_3540cfb5dd_1.jpg"
-    ],
-    "caption": "⭕️ اعتراض فجرسپاسی به رای دیدار با تراکتور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسرمربی تیم فوتبال فجرسپاسی، از اعتراض رسمی این باشگاه به رأی کمیته انضباطی فدراسیون فوتبال خبر داد و تأکید کرد در صورت بی‌نتیجه ماندن پیگیری‌ها پرونده را به دادگاه CAS خواهند برد.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #فجر_سپاسی #فوتبال",
-    "time": 1797620039.9388978,
-    "vip": false,
-    "sig": "album:3540cfb5dde20c1049a034d7137dd7c2"
   }
 ]
