@@ -159,14 +159,14 @@
     "sig": "reel:1797d95ba0c78bb02e003d2f12933f43"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_973ff95c2b.mp4"
+      "drafts/ready_story_photo_22556a59d8.jpg"
     ],
-    "caption": "⭕️ آقای وتو، وتو؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nترامپ وتو شد، ترامپ که گفته بود اگر کنگره با او راه نیاید به آقای وتو تبدیل خواهد شد در اولین قدم یک پاسخ دندان شکن دریافت کرد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797619477.0821557,
+    "caption": "",
+    "time": 1797749419.506065,
     "vip": false,
-    "sig": "reel:973ff95c2b9fb50b62b850b7d323d4b4"
+    "sig": "story_photo:22556a59d8df52d1e62d1ea6e4de7b6a"
   },
   {
     "type": "story_photo",
@@ -1107,16 +1107,6 @@
     "time": 1797620038.2594016,
     "vip": false,
     "sig": "story_photo:bd787450b2bc2ae404c4b5263b8a050b"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_973ff95c2b.mp4"
-    ],
-    "caption": "",
-    "time": 1797619481.5988398,
-    "vip": false,
-    "sig": "story_video:973ff95c2b9fb50b62b850b7d323d4b4"
   },
   {
     "type": "album",
