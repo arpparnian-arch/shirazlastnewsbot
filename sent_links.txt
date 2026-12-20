@@ -1,5 +1,3 @@
-irib-news.ir/fa/news/5996809/دیپلماسی-ایران-از-همسایگی-تا-اقدامات-فرامنطقه-ای
-id:5996809
 id:7046252
 id:7046249
 mehrnews.com/news/7046240/%d8%a8%d8%a7%d8%b1%d8%b4-%d8%a8%d8%a7%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%ad%d8%b1%d9%85-%d9%85%d8%b7%d9%87%d8%b1-%d8%a7%d9%85%d8%a7%d9%85-%d8%b1%d8%b6%d8%a7-%d8%b9
@@ -1198,3 +1196,5 @@ mehrnews.com/news/7048153/%d8%b1%d9%88%d9%86%d9%85%d8%a7%db%8c%db%8c-%d9%88-%d8%
 mehrnews.com/news/7048182/%d8%aa%d8%ac%d9%85%d8%b9-%d8%b4%d8%a8%d8%a7%d9%86%d9%87-%d9%85%d8%b1%d8%af%d9%85-%d9%85%d8%b4%d9%87%d8%af
 id:7048112
 ilna.ir/fa/tiny/news-1881594
+tasnimnews.ir/fa/news/1405/09/27/3775312/%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-20-%d9%87%d8%b2%d8%a7%d8%b1-%d8%b1%d8%af-%d8%b5%d9%84%d8%a7%d8%ad%db%8c%d8%aa-%d8%b4%d8%af%d9%87-%d8%a8%d9%87-%da%86%d8%b1%d8%ae%d9%87-%d9%81%d8%b9%d8%a7%d9%84%db%8c%d8%aa-%d8%a8%d8%a7-%d8%a7%d8%b5%d9%84%d8%a7%d8%ad-%d9%81%d8%b1%d8%a2%db%8c%d9%86%d8%af-%da%af%d8%b2%db%8c%d9%86%d8%b4
+id:3775312
