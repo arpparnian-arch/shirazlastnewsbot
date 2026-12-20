@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_58d3f293db.jpg"
+    ],
+    "caption": "",
+    "time": 1797795511.65572,
+    "vip": false,
+    "sig": "story_photo:58d3f293db498dde85c313d50dc5269f"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_8999d67dae.jpg"
     ],
     "caption": "",
@@ -1689,36 +1699,6 @@
     "sig": "story_photo:bf0ca9025e3a4a7ac69be22357520253"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b4d6da34e4.jpg"
-    ],
-    "caption": "",
-    "time": 1797665888.056533,
-    "vip": false,
-    "sig": "story_photo:b4d6da34e4e5c6d1b914c8bd639e52ae"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a99c601a49.jpg"
-    ],
-    "caption": "",
-    "time": 1797665296.851193,
-    "vip": false,
-    "sig": "story_photo:a99c601a49b7d57e1aba161d0499429e"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_cc4dbb486b.jpg"
-    ],
-    "caption": "",
-    "time": 1797664537.5047917,
-    "vip": false,
-    "sig": "story_photo:cc4dbb486b8eb5f10a8d76fe88e35246"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ebaf345f79_0.jpg",
@@ -2179,16 +2159,5 @@
     "time": 1797666631.2346025,
     "vip": false,
     "sig": "photo:54c0c9a7294a5c9e541263e396f628f0"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_e85b82a3e3_0.jpg",
-      "drafts/ready_album_e85b82a3e3_1.jpg"
-    ],
-    "caption": "⭕️ ضرورت تعیین‌تکلیف صنایع راکد فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنماینده مردم شیراز در مجلس خواستار تعیین‌تکلیف سریع کارخانه‌های بلاتکلیف برای احیای سرمایه‌های معطل‌مانده استان شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #لامرد #استان_فارس #اخبار_شیراز #سیاست",
-    "time": 1797664539.125491,
-    "vip": false,
-    "sig": "album:e85b82a3e3f30d4082f3e622a2eb2a93"
   }
 ]
