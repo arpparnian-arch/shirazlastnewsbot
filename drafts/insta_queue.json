@@ -219,6 +219,16 @@
     "sig": "reel:a6533c0566c28d3d9f449b4fdbe5ceb7"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_0150e180b3.jpg"
+    ],
+    "caption": "",
+    "time": 1797792263.9203238,
+    "vip": false,
+    "sig": "story_photo:0150e180b3d79bda367bc5229d51fa3a"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_4277039c82.mp4"
@@ -1729,16 +1739,6 @@
     "sig": "story_photo:000f12614eb2253117075472b76989d7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_548de0bba5.jpg"
-    ],
-    "caption": "",
-    "time": 1797662662.107081,
-    "vip": false,
-    "sig": "story_photo:548de0bba58291ba144de6f041cdd54e"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_c700a9ec2f_0.jpg",
@@ -2188,16 +2188,5 @@
     "time": 1797664539.125491,
     "vip": false,
     "sig": "album:e85b82a3e3f30d4082f3e622a2eb2a93"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_47f72fcd10_0.jpg",
-      "drafts/ready_album_47f72fcd10_1.jpg"
-    ],
-    "caption": "⭕️ شیراز، دی ماه ۱۴۰۵ میزبان سومین رویداد؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسومین رویداد ملی اعطای نشان سقا با هدف پاسداشت سنت‌های دیرین نیکوکاری و معرفی الگو‌های ماندگار خدمت ،۲۳ دی‌ امسال در شیراز برگزار خواهد شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797662663.7110758,
-    "vip": false,
-    "sig": "album:47f72fcd108e7805f039dd60d2ba3103"
   }
 ]
