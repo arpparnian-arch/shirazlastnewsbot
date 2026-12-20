@@ -209,14 +209,14 @@
     "sig": "reel:7e296cf9d628b298ccfa8ca509b4558b"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_a6533c0566.mp4"
+      "drafts/ready_story_photo_ba7d4c05c5.jpg"
     ],
-    "caption": "⭕️ جمهوری خواهان که سال‌ها تحت ترس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nجان هیلمن، تحلیلگر امنیت ملی در گفتگو با شبکه خبری MSNOW:🔸نانسی میس گزارش داد که ۱۳۹ جمهوری‌خواه مجلس نمایندگان، برای اولین بار، اعلام کردند که مسائل مربوط ب.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#سیاست #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797667417.3862858,
+    "caption": "",
+    "time": 1797797739.8576412,
     "vip": false,
-    "sig": "reel:a6533c0566c28d3d9f449b4fdbe5ceb7"
+    "sig": "story_photo:ba7d4c05c56e9fc90b2cbceeacdf8ee5"
   },
   {
     "type": "story_photo",
@@ -1647,36 +1647,6 @@
     "time": 1797668473.2698567,
     "vip": false,
     "sig": "story_photo:4a4aa569276a9c69bbbfd1ed143cae12"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5537b24537.jpg"
-    ],
-    "caption": "",
-    "time": 1797668104.744052,
-    "vip": false,
-    "sig": "story_photo:5537b245375f8dbeb9efd7ba9676db5a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a0e5246bdf.jpg"
-    ],
-    "caption": "",
-    "time": 1797667737.667961,
-    "vip": false,
-    "sig": "story_photo:a0e5246bdfacae6e5cfdc2e9cec22be5"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_a6533c0566.mp4"
-    ],
-    "caption": "",
-    "time": 1797667420.7337346,
-    "vip": false,
-    "sig": "story_video:a6533c0566c28d3d9f449b4fdbe5ceb7"
   },
   {
     "type": "photo",
