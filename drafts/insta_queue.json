@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_30d0d7f72c.jpg"
+    ],
+    "caption": "",
+    "time": 1797798113.1167364,
+    "vip": false,
+    "sig": "story_photo:30d0d7f72c91655dfb9f73dec5ae22eb"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_ba7d4c05c5.jpg"
     ],
     "caption": "",
@@ -1639,16 +1649,6 @@
     "sig": "story_photo:073e3ecd3c970dcce36359de37fd2750"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4a4aa56927.jpg"
-    ],
-    "caption": "",
-    "time": 1797668473.2698567,
-    "vip": false,
-    "sig": "story_photo:4a4aa569276a9c69bbbfd1ed143cae12"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_f8be606d24.jpg"
@@ -2109,15 +2109,5 @@
     "time": 1797671366.625385,
     "vip": false,
     "sig": "album:ef5f15f7275c1c5d430f5faf541497bd"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_d51b1d497a.jpg"
-    ],
-    "caption": "⭕️ میزان بارندگی فارس نسبت به میانگین بلندمدت؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nمدیرکل هواشناسی فارس از افزایش ۴۵ درصدی بارندگی استان در سال زراعی جاری نسبت به میانگین بلندمدت خبر داد و گفت: میزان بارش‌ها از ابتدای مهر تاکنون به ۹۶.۹ میلی‌متر رسیده که در مقایسه با مدت مشابه سال زراعی گذشته یک درصد کاهش داشته است.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1797668475.3060699,
-    "vip": false,
-    "sig": "photo:d51b1d497a94b2f7e43e5b4fd10c3f61"
   }
 ]
