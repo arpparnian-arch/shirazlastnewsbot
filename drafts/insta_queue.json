@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_ed06cc8bc5.jpg"
+    ],
+    "caption": "",
+    "time": 1797752288.8122663,
+    "vip": false,
+    "sig": "story_photo:ed06cc8bc5732b6d4c1312916d86c67d"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_8fff226e37.jpg"
     ],
     "caption": "",
@@ -1119,16 +1129,6 @@
     "sig": "story_photo:5a7c57d8847969336613d044367ca2fa"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_79e793a97b.jpg"
-    ],
-    "caption": "",
-    "time": 1797622060.6682045,
-    "vip": false,
-    "sig": "story_photo:79e793a97ba6316bb9d05f18a8048ec4"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_cf017a9484_0.jpg",
@@ -1432,16 +1432,5 @@
     "time": 1797655112.5886343,
     "vip": false,
     "sig": "album:2930a2561b6cf08335fa0b5f82b61507"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_e1b1e1f3fc_0.jpg",
-      "drafts/ready_album_e1b1e1f3fc_1.jpg"
-    ],
-    "caption": "⭕️ نفرات برتر مردان و زنان پاراتنیس روی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمسابقات پاراتنیس روی میز منطقه یک (جنوب کشور) در بخش مردان و زنان که با حضور ورزشکارانی از ۹ استان به میزبانی مجموعه ورزشی یادگار امام شیراز برگزار شد، در پایان نفرات برتر معرفی شدند.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #خبر_شیراز",
-    "time": 1797622062.6509488,
-    "vip": false,
-    "sig": "album:e1b1e1f3fc3ee5a4ba0f122e58d42f41"
   }
 ]
