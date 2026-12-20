@@ -159,14 +159,14 @@
     "sig": "reel:973ff95c2b9fb50b62b850b7d323d4b4"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_d0e505de4c.mp4"
+      "drafts/ready_story_photo_89c0db2838.jpg"
     ],
-    "caption": "⭕️ در قطر اختراعم را شکستند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n🔸لیلا کشاورزی، نخبه ایرانی و مدال آورنده مسابقات جهانی در گفتگو با SNNTV:در مسیر سفر به مسابقات مالزی، ۹ ساعت در فرودگاه قطر تحت بازجویی قرار گرفتم و اختراعم.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797614008.490131,
+    "caption": "",
+    "time": 1797745095.5913498,
     "vip": false,
-    "sig": "reel:d0e505de4c934c087e539180d3b16c5e"
+    "sig": "story_photo:89c0db2838a8f6d93f389cb45ca06558"
   },
   {
     "type": "story_photo",
@@ -1057,16 +1057,6 @@
     "time": 1797619481.5988398,
     "vip": false,
     "sig": "story_video:973ff95c2b9fb50b62b850b7d323d4b4"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_d0e505de4c.mp4"
-    ],
-    "caption": "",
-    "time": 1797614012.8024862,
-    "vip": false,
-    "sig": "story_video:d0e505de4c934c087e539180d3b16c5e"
   },
   {
     "type": "album",
