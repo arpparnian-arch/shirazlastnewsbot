@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_390e4b1207.jpg"
+    ],
+    "caption": "",
+    "time": 1797832207.6608512,
+    "vip": false,
+    "sig": "story_photo:390e4b1207a0c4b49999b870fc670750"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_c707da1cf2.jpg"
     ],
     "caption": "",
@@ -1189,16 +1199,6 @@
     "sig": "story_photo:d803089eb38689ae462e3ed265a4b3a6"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6f79501bb6.jpg"
-    ],
-    "caption": "",
-    "time": 1797701911.4452114,
-    "vip": false,
-    "sig": "story_photo:6f79501bb66e9330be44c28fac88ae16"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_cae6b65d08_0.jpg",
@@ -1544,15 +1544,5 @@
     "time": 1797704152.118544,
     "vip": false,
     "sig": "photo:07f570c71d5423a38e64d174677b9be2"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_2043f5b946.jpg"
-    ],
-    "caption": "⭕️ بانک‌های فارس زیر تیغ تند انتقاد؛ تسهیلات؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز-مدیرکل امور اقتصادی و دارایی فارس با انتقاد از عملکرد بانک‌ها این استان گفت: فاصله ۱۷ واحد درصدی نسبت تسهیلات به سپرده‌های استان با میانگین کشور اصلا قابل قبول نیست.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #خبر_شیراز",
-    "time": 1797701913.565222,
-    "vip": false,
-    "sig": "photo:2043f5b946140bcf1cb987a93c36eee2"
   }
 ]
