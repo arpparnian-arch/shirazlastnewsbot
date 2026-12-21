@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_22acc717f7.jpg"
+    ],
+    "caption": "",
+    "time": 1797874704.0778096,
+    "vip": false,
+    "sig": "story_photo:22acc717f759dd20e88e4df63eb12651"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_cf15363a8c.jpg"
     ],
     "caption": "",
@@ -1769,16 +1779,6 @@
     "sig": "story_photo:b100536fe598efd31a2eb4e465e72dbe"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_89c0db2838.jpg"
-    ],
-    "caption": "",
-    "time": 1797745095.5913498,
-    "vip": false,
-    "sig": "story_photo:89c0db2838a8f6d93f389cb45ca06558"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_3993cf7ecf_0.jpg",
@@ -2281,15 +2281,5 @@
     "time": 1797746964.7623649,
     "vip": false,
     "sig": "photo:723d90f9855d8b11fae236ab097408bd"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_baba2bfb70.jpg"
-    ],
-    "caption": "⭕️ کشت گندم در پنج هکتار زمین لارستان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nلارستان-دبیر کانون خدمت رضوی لارستان از اجرای طرح کشت گندم در پنج هکتار زمین با هدف تأمین منابع مالی برای کمک به نیازمندان و توسعه فعالیت‌های عام‌المنفعه رضوی در این شهرستان خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #لارستان #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797745097.9934766,
-    "vip": false,
-    "sig": "photo:baba2bfb703339ed216ec11d67b1ddcc"
   }
 ]
