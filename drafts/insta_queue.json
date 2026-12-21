@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_c18ff9aa9b.jpg"
+    ],
+    "caption": "",
+    "time": 1797836589.0504916,
+    "vip": false,
+    "sig": "story_photo:c18ff9aa9b92468b532ac022c34762fe"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_4e08d86ba4.jpg"
     ],
     "caption": "",
@@ -1179,16 +1189,6 @@
     "sig": "story_photo:54b84724ba86f52becb7cd322aaf56bc"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a27c2d96af.jpg"
-    ],
-    "caption": "",
-    "time": 1797705876.8158913,
-    "vip": false,
-    "sig": "story_photo:a27c2d96afe830be9fbd3f4a8fd324a6"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_67be04936a.jpg"
@@ -1533,16 +1533,5 @@
     "time": 1797709851.643005,
     "vip": false,
     "sig": "photo:7f84da22ffc9305310836c9ae38afd5a"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_3a3e91fd24_0.jpg",
-      "drafts/ready_album_3a3e91fd24_1.jpg"
-    ],
-    "caption": "⭕️ هنر در ایران موضوع تزئینی و حاشیه‌ای نیست؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nسیدعباس صالحی شامگاه شنبه (۲۸ آذرماه) در برنامه «سروستان»؛ شب یلدای هنر آیین اهدای درجه یک هنری و پاسداشت چهره‌های شاخص و پیشکسوت فرهنگ و هنر ایران، با اشاره به جایگاه ممتاز هنر ایرانی گفت: هنر در ایران نه امری حاشیه‌ای و تزئینی بلکه رکن رکین هویت تاریخی ماست و وامدار تلاش، خرد و هنرآفرینی یکایک هنرمندان هستیم.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #سروستان #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797705878.5289013,
-    "vip": false,
-    "sig": "album:3a3e91fd24184a9930cad57b99be1cef"
   }
 ]
