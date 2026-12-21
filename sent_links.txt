@@ -1,7 +1,3 @@
-id:9160275
-yjc.ir/fa/news/9160297/ردگیری-آفت‌کش‌های-قاچاق-در-فروشگاه‌های-فارس
-yjc.ir/fa/news/9160275/قطعی-گاز-در-محدوده-بلوارهای-رحمت-نواب-صفوی-و-ارتش-شیراز
-id:9160285
 yjc.ir/fa/news/9160285/هفته-پژوهش-فارس-از-شناسایی-استعدادها-تا-تجاری‌سازی-فناوری
 id:9160297
 isna.ir/news/1405092819440/%d8%b3%d8%a7%db%8c%d8%aa-%d8%af%d9%81%d9%86-%d9%be%d8%b3%d9%85%d8%a7%d9%86%d8%af-%d8%ae%d8%a7%d9%86-%d8%b2%d9%86%db%8c%d8%a7%d9%86-%d8%a8%d8%b1%d8%a7%db%8c-%d9%85%d8%af%db%8c%d8%b1%db%8c%d8%aa-%d9%be%d8%b3%d9%85%d8%a7%d9%86%d8%af%d9%87%d8%a7%db%8c-%d8%a8%d8%ae%d8%b4-%d8%a7%d8%b1%da%98%d9%86-%d8%a8%d9%87
@@ -1198,3 +1194,7 @@ id:1861052
 id:1096848
 hamshahrionline.ir/news/1096750/%d9%86%d8%aa%d8%a7%d9%86%db%8c%d8%a7%d9%87%d9%88-%d8%af%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%db%8c-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a8%d9%87-%d9%82%d8%af%d8%b1%d8%aa-%d9%be%d8%b1%d9%88%da%98%d9%87-%d8%a8%d8%b1%d8%a7%d9%86%d8%af%d8%a7%d8%b2%db%8c-%d8%a2%db%8c%d8%b2%d9%86%da%a9%d9%88%d8%aa-%da%a9%d9%84%db%8c%d8%af
 hamshahrionline.ir/news/1096848/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b1%d8%a7-%d8%a8%d9%87-%d8%b3%d9%85%d8%aa-%d8%b3%d9%84%d8%a7%d8%ad-%d9%87%d8%b3%d8%aa%d9%87-%d8%a7%db%8c-%d8%b3%d9%88%d9%82-%d9%86%d8%af%d9%87%db%8c%d8%af
+mashreghnews.ir/news/1861044/%d8%a8%d8%a7%d8%b2%d8%aa%d8%a7%d8%a8-%d9%be%db%8c%d8%a7%d9%85%d8%af%d9%87%d8%a7%db%8c-%d8%ac%d9%86%da%af-%d8%b9%d9%84%db%8c%d9%87-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%af%d8%b1-%d8%b1%d8%b3%d8%a7%d9%86%d9%87-%d9%87%d8%a7%db%8c-%d8%ac%d9%87%d8%a7%d9%86
+mehrnews.com/news/7050404/%d8%aa%d9%88%d9%84%db%8c%d8%aa-%d8%a2%d8%b3%d8%aa%d8%a7%d9%86-%d9%82%d8%af%d8%b3-%d8%b1%d8%b6%d9%88%db%8c-%d8%b4%d8%a8-%db%8c%d9%84%d8%af%d8%a7-%d8%b1%d8%a7-%d8%af%d8%b1-%da%a9%d9%86%d8%a7%d8%b1-%d9%88%d8%a7%d9%84%d8%af%db%8c%d9%86-%d9%85%d8%b9%d8%b8%d9%85-%d8%b4%d9%87%d8%af%d8%a7-%da%af%d8%b0%d8%b1%d8%a7%d9%86%d8%af
+id:7050404
+id:1861044
