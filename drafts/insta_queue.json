@@ -219,14 +219,14 @@
     "sig": "reel:6b074a95124b0667b59b4dec9594a89d"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_bb5fad93a0.mp4"
+      "drafts/ready_story_photo_7452f7af21.jpg"
     ],
-    "caption": "⭕️ اجتماعات شبانه و روایت میدان‌داری مردم مبعوث؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمردم میدان‌دار در دویست و نود و چهارمین شب و در سوز سرما هم نشان دادند پای کار هستند. آنها در دل میدان از رمز ماندگاری و ایستادگی جمهوری اسلامی گفتند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797749014.4625447,
+    "caption": "",
+    "time": 1797883380.63014,
     "vip": false,
-    "sig": "reel:bb5fad93a0212fc83a94a0d1c4864001"
+    "sig": "story_photo:7452f7af21b96a02bd9e1205b06f8b16"
   },
   {
     "type": "story_video",
@@ -1709,96 +1709,6 @@
     "sig": "story_video:6b074a95124b0667b59b4dec9594a89d"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_601b1a7979.jpg"
-    ],
-    "caption": "",
-    "time": 1797753385.9214396,
-    "vip": false,
-    "sig": "story_photo:601b1a7979b255ad6f408a8fdb45e71d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0175b6db44.jpg"
-    ],
-    "caption": "",
-    "time": 1797753017.5068069,
-    "vip": false,
-    "sig": "story_photo:0175b6db44489c35c6b9f690dd73fd0a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ed06cc8bc5.jpg"
-    ],
-    "caption": "",
-    "time": 1797752288.8122663,
-    "vip": false,
-    "sig": "story_photo:ed06cc8bc5732b6d4c1312916d86c67d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8fff226e37.jpg"
-    ],
-    "caption": "",
-    "time": 1797750877.7263613,
-    "vip": false,
-    "sig": "story_photo:8fff226e372c696563f15347d7185902"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a383f57b87.jpg"
-    ],
-    "caption": "",
-    "time": 1797750514.6056478,
-    "vip": false,
-    "sig": "story_photo:a383f57b87e9e807bf6e8e68ec7e8fe8"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_49813e22f5.jpg"
-    ],
-    "caption": "",
-    "time": 1797750145.0058947,
-    "vip": false,
-    "sig": "story_photo:49813e22f5038a1cd40c82da6c2ff800"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_22556a59d8.jpg"
-    ],
-    "caption": "",
-    "time": 1797749419.506065,
-    "vip": false,
-    "sig": "story_photo:22556a59d8df52d1e62d1ea6e4de7b6a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_92398a3706.jpg"
-    ],
-    "caption": "",
-    "time": 1797749050.5403364,
-    "vip": false,
-    "sig": "story_photo:92398a37061b90300a1c371fe7c7120f"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_bb5fad93a0.mp4"
-    ],
-    "caption": "",
-    "time": 1797749018.6397772,
-    "vip": false,
-    "sig": "story_video:bb5fad93a0212fc83a94a0d1c4864001"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_9945c40ca0.jpg"
@@ -2269,37 +2179,5 @@
     "time": 1797754888.1802232,
     "vip": false,
     "sig": "photo:58173e34beb0e2fd982d758660c9f9c4"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_be2672daf8.jpg"
-    ],
-    "caption": "⭕️ فارس در محاصره سرمای زمستانی؛ دمای ۵؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nشیراز-با تشدید سرمای زمستانی در فارس، دمای پنج ایستگاه هواشناسی استان به زیر صفر رسید و اختلاف دمای سردترین و گرم‌ترین مناطق فارس از ۱۶ درجه سانتی‌گراد فراتر رفت.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1797753019.0465965,
-    "vip": false,
-    "sig": "photo:be2672daf824645166d8fc8c915197cb"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_cf017a9484_0.jpg",
-      "drafts/ready_album_cf017a9484_1.jpg"
-    ],
-    "caption": "⭕️ برنامه مدیریت شهری شیراز برای شب یلدا؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nرئیس کمیسیون سلامت، محیط زیست و خدمات شهری شورای اسلامی شهر شیراز از برنامه مدیریت شهری برای حمایت از معیشت شهروندان در آستانه شب یلدا خبر داد و گفت: عرضه میوه، تره‌بار و گوشت با قیمت حداقل ۲۰ درصد کمتر از سایر بازارچه‌ها در مراکز عرضه شهرداری ادامه دارد و تمدید فعالیت برخی بازارچه‌ها نیز در حال پیگیری است.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #دلار #اقتصاد #هواشناسی",
-    "time": 1797750879.4564824,
-    "vip": false,
-    "sig": "album:cf017a948409835750dec45b67287f22"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5a2b4fd9db_0.jpg",
-      "drafts/ready_album_5a2b4fd9db_1.jpg"
-    ],
-    "caption": "⭕️ کشف گونه جدید ماهی در آب‌های ساحلی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nگونه جدیدی از گوبی‌ماهیان در آب‌های ساحلی خلیج چابهار شناسایی و توصیف شد که به افتخار روستای تاریخی تیس در استان سیستان و بلوچستان، «گوبی تیس» نام‌گذاری شده است.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #تعطیلی_مدارس #خبر_شیراز",
-    "time": 1797749052.2206986,
-    "vip": false,
-    "sig": "album:5a2b4fd9db9c6b109ed892d8a0f61142"
   }
 ]
