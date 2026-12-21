@@ -1,5 +1,3 @@
-id:1860410
-id:1095743
 id:1507930
 id:7047156
 id:1860399
@@ -1198,3 +1196,5 @@ irib-news.ir/fa/news/6000051/کاشت-دانه-روغنی-کاملینا-در-ز
 id:9161021
 ilna.ir/fa/tiny/news-1882727
 yjc.ir/fa/news/9161021/پسته-و-خرمای-فارس-در-مسیر-بازار-قزاقستان
+id:1861003
+mashreghnews.ir/news/1861003/%d8%aa%d8%b4%d8%b1%db%8c%d8%ad-%d9%85%d8%ad%d9%88%d8%b1%d9%87%d8%a7%db%8c-%d8%af%db%8c%d8%af%d8%a7%d8%b1-%d9%85%db%8c%d8%a7%d9%86-%d8%b1%d8%a6%db%8c%d8%b3-%d8%b1%d9%88%d8%b3-%d8%a7%d8%aa%d9%85-%d8%a8%d8%a7-%d8%b1%d8%a7%d9%81%d8%a7%d8%a6%d9%84-%da%af%d8%b1%d9%88%d8%b3%db%8c
