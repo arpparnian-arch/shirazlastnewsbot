@@ -1,9 +1,3 @@
-id:5998007
-irib-news.ir/fa/news/5998007/مدیرکل-امور-مالیاتی-فارس-30-آذر-آخرین-مهلت-بررسی-معاملات-تابستان-1405
-id:140509281942
-isna.ir/news/1405092819420/%d9%85%d8%b1%d8%a7%d9%82%d8%a8-%da%a9%d9%84%d8%a7%d9%87%d8%a8%d8%b1%d8%af%d8%a7%d8%b1%db%8c-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d9%86%d8%aa%d8%b1%d9%86%d8%aa%db%8c-%d8%a8%d9%87-%d8%a8%d9%87%d8%a7%d9%86%d9%87-%d8%b4%d8%a8-%db%8c%d9%84%d8%af%d8%a7-%d8%a8%d8%a7%d8%b4%db%8c%d8%af
-isna.ir/news/1405092819432/%d8%b4%d9%86%d8%a7%d8%b3%d8%a7%db%8c%db%8c-%d9%88-%d8%aa%d8%b9%d8%b7%db%8c%d9%84%db%8c-%db%b7-%d9%85%d8%b1%da%a9%d8%b2-%d8%ba%db%8c%d8%b1%d9%85%d8%ac%d8%a7%d8%b2-%d8%af%d8%b1%d9%85%d8%a7%d9%86%db%8c-%d8%af%d8%b1-%d8%b4%db%8c%d8%b1%d8%a7%d8%b2-%d8%b7%db%8c-%d8%a2%d8%b0%d8%b1%d9%85%d8%a7%d9%87
-id:140509281943
 id:9160275
 yjc.ir/fa/news/9160297/ردگیری-آفت‌کش‌های-قاچاق-در-فروشگاه‌های-فارس
 yjc.ir/fa/news/9160275/قطعی-گاز-در-محدوده-بلوارهای-رحمت-نواب-صفوی-و-ارتش-شیراز
@@ -1198,3 +1192,9 @@ mashreghnews.ir/news/1861053/%d9%81%db%8c%d9%84%d9%85-%d8%a7%d8%ac%d8%aa%d9%85%d
 id:1861053
 id:1861050
 mashreghnews.ir/news/1861050/%d8%aa%d9%85%d8%af%db%8c%d8%af-%d9%87%d8%b4%d8%af%d8%a7%d8%b1-%d9%88%d8%b2%d8%a7%d8%b1%d8%aa-%d8%ae%d8%a7%d8%b1%d8%ac%d9%87-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d8%af%d8%b1-%d8%ae%d8%b5%d9%88%d8%b5-%d8%b3%d9%81%d8%b1-%d8%a8%d9%87-%d8%a7%d9%85%d8%a7%d8%b1%d8%a7%d8%aa
+mashreghnews.ir/news/1861052/%d9%87%d9%86%d8%af%d9%88%d8%a7%d9%86%d9%87-%d9%85%d8%ad%d8%a8%d9%88%d8%a8-%d8%b3%d9%81%d8%b1%d9%87-%db%8c%d9%84%d8%af%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c%d8%a7%d9%86-%d9%88-%d9%be%d8%b1%da%86%d9%85-%db%8c%d9%88%d8%a7%d8%b4%da%a9%db%8c-%d9%81%d9%84%d8%b3%d8%b7%db%8c%d9%86%db%8c-%d9%87%d8%a7
+id:1096750
+id:1861052
+id:1096848
+hamshahrionline.ir/news/1096750/%d9%86%d8%aa%d8%a7%d9%86%db%8c%d8%a7%d9%87%d9%88-%d8%af%d8%b1-%d8%b3%d9%88%d8%af%d8%a7%db%8c-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a8%d9%87-%d9%82%d8%af%d8%b1%d8%aa-%d9%be%d8%b1%d9%88%da%98%d9%87-%d8%a8%d8%b1%d8%a7%d9%86%d8%af%d8%a7%d8%b2%db%8c-%d8%a2%db%8c%d8%b2%d9%86%da%a9%d9%88%d8%aa-%da%a9%d9%84%db%8c%d8%af
+hamshahrionline.ir/news/1096848/%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b1%d8%a7-%d8%a8%d9%87-%d8%b3%d9%85%d8%aa-%d8%b3%d9%84%d8%a7%d8%ad-%d9%87%d8%b3%d8%aa%d9%87-%d8%a7%db%8c-%d8%b3%d9%88%d9%82-%d9%86%d8%af%d9%87%db%8c%d8%af
