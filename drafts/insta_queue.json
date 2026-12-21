@@ -159,14 +159,14 @@
     "sig": "reel:24dd0dd3d63ca18bf7efafee3e5fd190"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_8e0b76a237.mp4"
+      "drafts/ready_story_photo_4e08d86ba4.jpg"
     ],
-    "caption": "⭕️ کودکان میدان دار؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاگر بود امشب دو ساله می شد، کودکان با عروسک هایشان آمدند به میدان تا تولد زهرای شهید را متفاوت برگزار کنند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797705621.3465502,
+    "caption": "",
+    "time": 1797835469.3384066,
     "vip": false,
-    "sig": "reel:8e0b76a23720317b5d09bed934c48a0e"
+    "sig": "story_photo:4e08d86ba429629168f4092c59179921"
   },
   {
     "type": "story_video",
@@ -1187,16 +1187,6 @@
     "time": 1797705876.8158913,
     "vip": false,
     "sig": "story_photo:a27c2d96afe830be9fbd3f4a8fd324a6"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_8e0b76a237.mp4"
-    ],
-    "caption": "",
-    "time": 1797705624.5402133,
-    "vip": false,
-    "sig": "story_video:8e0b76a23720317b5d09bed934c48a0e"
   },
   {
     "type": "photo",
