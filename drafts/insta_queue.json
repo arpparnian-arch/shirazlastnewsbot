@@ -199,6 +199,16 @@
     "sig": "reel:24dd0dd3d63ca18bf7efafee3e5fd190"
   },
   {
+    "type": "story_video",
+    "files": [
+      "drafts/ready_story_video_5a380fa1ae.mp4"
+    ],
+    "caption": "",
+    "time": 1797856747.3328853,
+    "vip": false,
+    "sig": "story_video:5a380fa1ae79d41bf30cd7d9b97a3f2d"
+  },
+  {
     "type": "story_photo",
     "files": [
       "drafts/ready_story_photo_77e9636669.jpg"
