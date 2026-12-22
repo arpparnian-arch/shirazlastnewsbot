@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_2633d70969.jpg"
+    ],
+    "caption": "",
+    "time": 1797927701.0462587,
+    "vip": false,
+    "sig": "story_photo:2633d70969f2c07a17d09eb9495a64b5"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_f1bf37bf40.jpg"
     ],
     "caption": "",
@@ -1099,16 +1109,6 @@
     "sig": "story_photo:30d0d7f72c91655dfb9f73dec5ae22eb"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ba7d4c05c5.jpg"
-    ],
-    "caption": "",
-    "time": 1797797739.8576412,
-    "vip": false,
-    "sig": "story_photo:ba7d4c05c56e9fc90b2cbceeacdf8ee5"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_e3347f79ab.jpg"
@@ -1419,15 +1419,5 @@
     "time": 1797825642.2491398,
     "vip": false,
     "sig": "photo:2df3b44bd5c7f37df1ebc68c481b7421"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_f8be606d24.jpg"
-    ],
-    "caption": "⭕️ رؤیای سقوط و اشغال ایران با مقاومت؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nلامرد- استاندار فارس با اشاره به ناکامی اهداف دشمن برای سرنگونی نظام، اشغال و تجزیه ایران گفت: ایستادگی نیروهای مسلح، انسجام ملی و حضور مستمر مردم عامل برهم خوردن محاسبات متجاوزان است.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #لامرد #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797797741.989647,
-    "vip": false,
-    "sig": "photo:f8be606d2468e4c42fdd5cf5eb420e9f"
   }
 ]
