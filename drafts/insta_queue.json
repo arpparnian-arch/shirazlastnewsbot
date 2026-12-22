@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_97a9fde246.jpg"
+    ],
+    "caption": "",
+    "time": 1797925833.64792,
+    "vip": false,
+    "sig": "story_photo:97a9fde246cdc648a339960cc80d951c"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_0bf9f1dc00.jpg"
     ],
     "caption": "",
@@ -1069,16 +1079,6 @@
     "sig": "story_photo:fa2f80117d47c2835d7188990e7ffe38"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_58d3f293db.jpg"
-    ],
-    "caption": "",
-    "time": 1797795511.65572,
-    "vip": false,
-    "sig": "story_photo:58d3f293db498dde85c313d50dc5269f"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_e35f5463ba.jpg"
@@ -1389,15 +1389,5 @@
     "time": 1797797741.989647,
     "vip": false,
     "sig": "photo:f8be606d2468e4c42fdd5cf5eb420e9f"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_018409ba8e.jpg"
-    ],
-    "caption": "⭕️ هیئت‌رئیسه سال ششم شورای شیراز با رأی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nدر دویست‌وچهل‌وششمین جلسه شورا، حسینی برای چهارمین سال متوالی رئیس شد و دیگر مسئولیت‌های هیئت‌رئیسه نیز میان اعضا تقسیم شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797795513.922119,
-    "vip": false,
-    "sig": "photo:018409ba8ee39dea3dfec9120a797437"
   }
 ]
