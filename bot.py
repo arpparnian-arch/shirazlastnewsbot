@@ -4106,14 +4106,14 @@ VIDEO_PRIORITY_FEEDS = [
     'https://www.isna.ir/rss/tp/401',
     'https://www.irna.ir/rss/tp/139',
     'https://www.mehrnews.com/rss/tp/121',
-    'https://www.mashreghnews.ir/rss/tp/8',
+    'https://www.irib-news.ir/fa/rss/3/mostvisited',
     'https://www.irib-news.ir/fa/rss/3',
     'https://www.hamshahrionline.ir/rss/pl/9',
     'https://www.mehrnews.com/rss/pl/9',
     'https://www.isna.ir/rss/tp/440',
     'https://www.isna.ir/rss/tp/414',
     'https://www.isna.ir/rss/tp/416',
-    'https://www.mashreghnews.ir/rss/pl/11',
+    'https://www.irib-news.ir/fa/rss/3/mostcommented',
     'https://snn.ir/fa/rss/3',
     'https://www.varzesh3.ir/rss/videos'
 ]
