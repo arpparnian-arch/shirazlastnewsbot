@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_2e596a6411.jpg"
+    ],
+    "caption": "",
+    "time": 1797966629.1171029,
+    "vip": false,
+    "sig": "story_photo:2e596a6411c403db35610327092393a9"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9054914016.jpg"
     ],
     "caption": "",
@@ -1349,16 +1359,6 @@
     "sig": "story_photo:ecf4158ad32c8db9c9ba67f6589ea7af"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c18ff9aa9b.jpg"
-    ],
-    "caption": "",
-    "time": 1797836589.0504916,
-    "vip": false,
-    "sig": "story_photo:c18ff9aa9b92468b532ac022c34762fe"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_7b3cee91b0_0.jpg",
@@ -1743,16 +1743,5 @@
     "time": 1797840938.6232276,
     "vip": false,
     "sig": "photo:11de8c16b2a41ed9caa81a93b0c42401"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_ca755d4487_0.jpg",
-      "drafts/ready_album_ca755d4487_1.jpg"
-    ],
-    "caption": "⭕️ جنایت دشمن در لامرد باید در حافظه؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nلامرد-فرمانده سپاه فجر فارس با تأکید بر ضرورت ثبت جنایت آمریکا و رژیم صهیونیستی در لامرد گفت: یادمان شهدای این شهرستان، روایت مظلومیت قربانیان جنگ تحمیلی سوم را به ایران و جهان منتقل می‌کند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #لامرد #استان_فارس #اخبار_شیراز #هواشناسی",
-    "time": 1797836591.075399,
-    "vip": false,
-    "sig": "album:ca755d44876e99ecf27a3aa31b41bd7d"
   }
 ]
