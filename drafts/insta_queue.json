@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_581513aeff.jpg"
+    ],
+    "caption": "",
+    "time": 1797929830.3763747,
+    "vip": false,
+    "sig": "story_photo:581513aeff3debc00b3f3ac70f7a4b87"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_2633d70969.jpg"
     ],
     "caption": "",
@@ -1097,16 +1107,6 @@
     "time": 1797825639.5523353,
     "vip": false,
     "sig": "story_photo:445a346d34d9788975a3d1ded8639ab0"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_30d0d7f72c.jpg"
-    ],
-    "caption": "",
-    "time": 1797798113.1167364,
-    "vip": false,
-    "sig": "story_photo:30d0d7f72c91655dfb9f73dec5ae22eb"
   },
   {
     "type": "photo",
