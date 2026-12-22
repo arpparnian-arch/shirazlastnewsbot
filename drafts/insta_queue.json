@@ -199,14 +199,14 @@
     "sig": "reel:8b5f8f057826e4c6c76b202dcb440eea"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_c4e4e7016c.mp4"
+      "drafts/ready_story_photo_594c9999ce.jpg"
     ],
-    "caption": "⭕️ ساحل عمان پر از بسته سیگار؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\n🔸گفته می‌شود این سیگارها متعلق به یک کشتی باری بوده که در تنگه هرمز با حادثه امنیتی مواجه شده است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#حوادث #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797840221.9448884,
+    "caption": "",
+    "time": 1797970206.2963226,
     "vip": false,
-    "sig": "reel:c4e4e7016c2941d3926d3b103b3c1642"
+    "sig": "story_photo:594c9999cede42ada5cceef46dd1897f"
   },
   {
     "type": "story_photo",
@@ -1347,16 +1347,6 @@
     "time": 1797840936.5470898,
     "vip": false,
     "sig": "story_photo:9ab17eea027d918047a8d5377c02654b"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_c4e4e7016c.mp4"
-    ],
-    "caption": "",
-    "time": 1797840224.3597138,
-    "vip": false,
-    "sig": "story_video:c4e4e7016c2941d3926d3b103b3c1642"
   },
   {
     "type": "photo",
