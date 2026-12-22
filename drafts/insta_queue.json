@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_3b19740f3f.jpg"
+    ],
+    "caption": "",
+    "time": 1797964767.1685686,
+    "vip": false,
+    "sig": "story_photo:3b19740f3f12e83bbf088615930e5ffc"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_ee1fab529e.jpg"
     ],
     "caption": "",
@@ -1369,66 +1379,6 @@
     "sig": "story_video:2b1ecf08cd82b0c119d32a710bdac722"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9944a860a1.jpg"
-    ],
-    "caption": "",
-    "time": 1797834460.9159079,
-    "vip": false,
-    "sig": "story_photo:9944a860a115415a5d4d574536c8d663"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_624f9fa11a.jpg"
-    ],
-    "caption": "",
-    "time": 1797834087.059071,
-    "vip": false,
-    "sig": "story_photo:624f9fa11a1a78f85cc67f6ef075bf27"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e3c50b7ae2.jpg"
-    ],
-    "caption": "",
-    "time": 1797832966.3646355,
-    "vip": false,
-    "sig": "story_photo:e3c50b7ae282cb325c157f77692a1481"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_390e4b1207.jpg"
-    ],
-    "caption": "",
-    "time": 1797832207.6608512,
-    "vip": false,
-    "sig": "story_photo:390e4b1207a0c4b49999b870fc670750"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c707da1cf2.jpg"
-    ],
-    "caption": "",
-    "time": 1797830962.0126202,
-    "vip": false,
-    "sig": "story_photo:c707da1cf2655d4bdf77eb7adbce26e3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a83ea44cf0.jpg"
-    ],
-    "caption": "",
-    "time": 1797830599.5063956,
-    "vip": false,
-    "sig": "story_photo:a83ea44cf0b072b89bfe3deea24271d5"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_8e13c569f4_0.jpg",
@@ -1813,25 +1763,5 @@
     "time": 1797836591.075399,
     "vip": false,
     "sig": "album:ca755d44876e99ecf27a3aa31b41bd7d"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_67be04936a.jpg"
-    ],
-    "caption": "⭕️ تسهیل تردد در غرب شیراز با تکمیل؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nنماینده مردم شیراز و زرقان در مجلس گفت: مسیر تکمیل بزرگراه از تنگ‌خیاره با عبور از کمربندی لپویی، امکان تردد خودروها را بدون ورود به محدوده شهری فراهم می‌کند و از این طریق، بار ترافیکی غرب شیراز به شدت کاهش می‌یابد.\n\n💬 به نظرتون مقصر اصلی این حوادث، بی‌احتیاطی راننده‌هاست یا وضعیت غیراستاندارد جاده و خودروها؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #زرقان #استان_فارس #اخبار_شیراز #خودرو #مدیریت_شهری",
-    "time": 1797834088.6401513,
-    "vip": false,
-    "sig": "photo:67be04936a0996a7c757a2dbf294ed76"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_8bcd2d082f.jpg"
-    ],
-    "caption": "⭕️ یلدا زیر سقف کوتاه سفره‌ها؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nدر آستانه شب یلدا، بازارهای شیراز در شرایطی متفاوت از سال‌های گذشته به استقبال بلندترین شب سال می‌روند؛ افزایش هزینه‌های زندگی، افت قدرت خرید خانوارها و کاهش تقاضا، حال‌وهوای خرید این مناسبت سنتی را تحت تأثیر قرار داده است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797832209.2541778,
-    "vip": false,
-    "sig": "photo:8bcd2d082fe71de5e59f92a083590308"
   }
 ]
