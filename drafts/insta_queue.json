@@ -209,14 +209,14 @@
     "sig": "reel:c4e4e7016c2941d3926d3b103b3c1642"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_2b1ecf08cd.mp4"
+      "drafts/ready_story_photo_9054914016.jpg"
     ],
-    "caption": "⭕️ مسجد شهدای شیراز مهیای بزرگترین اعتکاف جوانان کشور؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمراسم معنوی اعتکاف امسال از دوم دی ۱۳ رجب در سراسر کشور آغاز می‌شود، مسجد شهدای شیراز یکی از اماکنی است که میزبان بزرگترین اعتکاف جوانان کشور است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797835189.7861412,
+    "caption": "",
+    "time": 1797965210.7696998,
     "vip": false,
-    "sig": "reel:2b1ecf08cd82b0c119d32a710bdac722"
+    "sig": "story_photo:90549140165d2a86f3590bc57cb89d5b"
   },
   {
     "type": "story_photo",
@@ -1357,26 +1357,6 @@
     "time": 1797836589.0504916,
     "vip": false,
     "sig": "story_photo:c18ff9aa9b92468b532ac022c34762fe"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4e08d86ba4.jpg"
-    ],
-    "caption": "",
-    "time": 1797835469.3384066,
-    "vip": false,
-    "sig": "story_photo:4e08d86ba429629168f4092c59179921"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_2b1ecf08cd.mp4"
-    ],
-    "caption": "",
-    "time": 1797835194.2786577,
-    "vip": false,
-    "sig": "story_video:2b1ecf08cd82b0c119d32a710bdac722"
   },
   {
     "type": "album",
