@@ -149,6 +149,16 @@
     "sig": "reel:889229eea8e658ce647a0a5ae1542a3f"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_c092fe537c.jpg"
+    ],
+    "caption": "",
+    "time": 1798013033.6165802,
+    "vip": false,
+    "sig": "story_photo:c092fe537ccbe7c09bd56ab5141fc296"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_100b001979.mp4"
@@ -819,16 +829,6 @@
     "sig": "story_photo:b312895944636a2a8339e2e7f860daf2"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7452f7af21.jpg"
-    ],
-    "caption": "",
-    "time": 1797883380.63014,
-    "vip": false,
-    "sig": "story_photo:7452f7af21b96a02bd9e1205b06f8b16"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_873d488f10.jpg"
@@ -1088,15 +1088,5 @@
     "time": 1797915077.2449324,
     "vip": false,
     "sig": "album:27166c4da10fdb965d78f32fdaba764e"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_7efffe5696.jpg"
-    ],
-    "caption": "⭕️ فیلم | آیین یلدا در مجموعه جهانی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nآیین یلدا در مجموعه جهانی بیشاپور و معبد آناهیتا دوشنبه با حضور فرماندار، هنرمندان و جمعی از علاقه‌مندان برگزار شد، مراسمی که در آن هنرمندان و نقالان به نقالی پرداختند و اجرای چند برنامه موسیقی محلی از جمله برنامه‌های آن بود.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #کازرون #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797883383.022813,
-    "vip": false,
-    "sig": "photo:7efffe569685f2f99a6ea4406f35cefe"
   }
 ]
