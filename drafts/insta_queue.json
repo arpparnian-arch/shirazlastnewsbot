@@ -149,14 +149,14 @@
     "sig": "reel:53d31962f27e4836d9b6867a6eac6a5c"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_40b304ecc0.mp4"
+      "drafts/ready_story_photo_e3b6fc9733.jpg"
     ],
-    "caption": "⭕️ هم قدم، برای آینده روشن ایران؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمردم در دویست و نود و پنجمین قرار شبانه و در آستانه شب یلدا و روز پدر از دلتنگی، امید و عشق به ایران می‌گویند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797867577.7709541,
+    "caption": "",
+    "time": 1797997477.9206495,
     "vip": false,
-    "sig": "reel:40b304ecc00be644488ab0972e0cb37d"
+    "sig": "story_photo:e3b6fc9733f28e7875166c4d94273936"
   },
   {
     "type": "story_photo",
@@ -827,16 +827,6 @@
     "time": 1797867881.2412257,
     "vip": false,
     "sig": "story_photo:1e6d51632a4b425ac901261324e94ddf"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_40b304ecc0.mp4"
-    ],
-    "caption": "",
-    "time": 1797867581.9746234,
-    "vip": false,
-    "sig": "story_video:40b304ecc00be644488ab0972e0cb37d"
   },
   {
     "type": "photo",
