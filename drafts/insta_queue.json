@@ -151,6 +151,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_8746d63393.jpg"
+    ],
+    "caption": "",
+    "time": 1798000692.2279565,
+    "vip": false,
+    "sig": "story_photo:8746d63393c09131cd39f4f4e8db98b8"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_ca6d70160a.jpg"
     ],
     "caption": "",
@@ -809,26 +819,6 @@
     "sig": "story_video:53d31962f27e4836d9b6867a6eac6a5c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d77f76924e.jpg"
-    ],
-    "caption": "",
-    "time": 1797869760.69424,
-    "vip": false,
-    "sig": "story_photo:d77f76924ec81a43b04ae8257000515d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_782b25a89a.jpg"
-    ],
-    "caption": "",
-    "time": 1797868256.0643375,
-    "vip": false,
-    "sig": "story_photo:782b25a89a314ca91a77a3ceb677fd4f"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_eae234a1ea.jpg"
@@ -1077,15 +1067,5 @@
     "time": 1797872988.8877308,
     "vip": false,
     "sig": "album:3993cf7ecf58204f6e0864a9d0103a2c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_842772027c.jpg"
-    ],
-    "caption": "⭕️ بهره مندی اهالی روستای قره گزلوی شهرستان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n۵۵ نفر از شهروندان روستای قره گزلو بیضا از خدمات رایگان سلامت بهره‌مند شدند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #بیضا #استان_فارس #اخبار_شیراز #هواشناسی #سلامت",
-    "time": 1797869762.7336998,
-    "vip": false,
-    "sig": "photo:842772027c372af1de1ac500ef148c03"
   }
 ]
