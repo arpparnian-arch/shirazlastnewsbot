@@ -151,6 +151,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_9b1a416a6d.jpg"
+    ],
+    "caption": "",
+    "time": 1798006893.312586,
+    "vip": false,
+    "sig": "story_photo:9b1a416a6d45aea8a231964ad08d1d73"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_847442ae82.jpg"
     ],
     "caption": "",
@@ -789,46 +799,6 @@
     "sig": "story_video:ef47590a0b93e11c590387f315ce9012"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b06c444f2b.jpg"
-    ],
-    "caption": "",
-    "time": 1797875800.7392666,
-    "vip": false,
-    "sig": "story_photo:b06c444f2b5f70e802f6d4d464ff5d96"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_2a2ba232be.jpg"
-    ],
-    "caption": "",
-    "time": 1797875433.6554878,
-    "vip": false,
-    "sig": "story_photo:2a2ba232beb9b952b812abf5dc3161f9"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_eb86348a1c.jpg"
-    ],
-    "caption": "",
-    "time": 1797875068.2411287,
-    "vip": false,
-    "sig": "story_photo:eb86348a1c27e6e6833b6d00337e6b17"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_22acc717f7.jpg"
-    ],
-    "caption": "",
-    "time": 1797874704.0778096,
-    "vip": false,
-    "sig": "story_photo:22acc717f759dd20e88e4df63eb12651"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_2f841da429_0.jpg",
@@ -1078,15 +1048,5 @@
     "time": 1797883383.022813,
     "vip": false,
     "sig": "photo:7efffe569685f2f99a6ea4406f35cefe"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_9945c40ca0.jpg"
-    ],
-    "caption": "⭕️ یاد شهدا در بلندترین شب سال فراموش‌شدنی نیست؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز - استاندار فارس در پیام شب یلدا، ضمن گرامیداشت یاد شهدای وطن، بر تکریم خانواده‌های آنان تأکید کرد و گفت: این آیین کهن فرصتی برای تقویت صله‌رحم و همدلی خانوادگی است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797874706.2811627,
-    "vip": false,
-    "sig": "photo:9945c40ca08ad4dfbd0fae609ac8fb63"
   }
 ]
