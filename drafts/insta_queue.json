@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_dc5e23d78d.jpg"
+    ],
+    "caption": "",
+    "time": 1798055451.1971714,
+    "vip": false,
+    "sig": "story_photo:dc5e23d78d7bda5201bf6ee5b33fa845"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9afafaf4e0.jpg"
     ],
     "caption": "",
@@ -1359,26 +1369,6 @@
     "sig": "story_video:d16d4ec1946b836c9cf0f85b5eeabea5"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_97a9fde246.jpg"
-    ],
-    "caption": "",
-    "time": 1797925833.64792,
-    "vip": false,
-    "sig": "story_photo:97a9fde246cdc648a339960cc80d951c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0bf9f1dc00.jpg"
-    ],
-    "caption": "",
-    "time": 1797925092.0116642,
-    "vip": false,
-    "sig": "story_photo:0bf9f1dc00ab1d33fb251b7a53f0f6d3"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_3fd6064aea_0.jpg",
@@ -1786,15 +1776,5 @@
     "time": 1797926961.5794308,
     "vip": false,
     "sig": "photo:e3347f79abed97cf75b2ce510d1810fd"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_e35f5463ba.jpg"
-    ],
-    "caption": "⭕️ درخشش سه‌گانه هنرجوی محیط‌بانی فارس در جشنواره؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- مدیرکل حفاظت محیط‌زیست فارس از موفقیت هنرجوی هنرستان محیط‌بانی استان در دومین جشنواره ملی خورشید هشتم خبر داد که با کسب سه لوح تقدیر در بخش‌های فیلم، پادکست و خاطره‌نویسی همراه بود.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797925094.4176092,
-    "vip": false,
-    "sig": "photo:e35f5463bacc50a6c57ddd43732a9475"
   }
 ]
