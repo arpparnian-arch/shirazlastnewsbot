@@ -139,14 +139,14 @@
     "sig": "reel:889229eea8e658ce647a0a5ae1542a3f"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_ef47590a0b.mp4"
+      "drafts/ready_story_photo_9b563e9c22.jpg"
     ],
-    "caption": "⭕️ ۱۵۰ کیلومتر راه آمدیم تا به دنیا؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nبر اساس گزارش‌های منتشرشده، ۱۵۰ کیلومتر راه آمدیم تا به دنیا نشان دهیم چه کسانی هستیم و جزئیات تکمیلی این خبر اعلام شد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797878339.5255053,
+    "caption": "",
+    "time": 1798008307.1671534,
     "vip": false,
-    "sig": "reel:ef47590a0b93e11c590387f315ce9012"
+    "sig": "story_photo:9b563e9c22b5295d42b0aeed7b2547c8"
   },
   {
     "type": "story_photo",
@@ -787,16 +787,6 @@
     "time": 1797883380.63014,
     "vip": false,
     "sig": "story_photo:7452f7af21b96a02bd9e1205b06f8b16"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_ef47590a0b.mp4"
-    ],
-    "caption": "",
-    "time": 1797878342.834673,
-    "vip": false,
-    "sig": "story_video:ef47590a0b93e11c590387f315ce9012"
   },
   {
     "type": "photo",
