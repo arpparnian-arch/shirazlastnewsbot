@@ -1,5 +1,3 @@
-id:5999230
-irib-news.ir/fa/news/5998854/تقدیر-از-خدمات-رانندگان-و-راهداران-به-مردم
 id:5998854
 irib-news.ir/fa/news/5999238/شیراز-مهیای-میلاد-مولا-و-جشن-روز-پدر
 id:5999238
@@ -1198,3 +1196,5 @@ mehrnews.com/news/7051214/%d8%ba%d9%81%d9%84%d8%aa-%d8%a7%d8%b2-%d9%85%d9%81%d8%
 id:7051214
 id:7051213
 mehrnews.com/news/7051213/%d8%a2%db%8c%d8%aa-%d8%a7%d9%84%d9%84%d9%87-%d8%af%da%98%da%a9%d8%a7%d9%85-%d8%ae%d9%88%d9%86-%d8%b4%d9%87%d8%af%d8%a7-%d9%be%d8%b4%d8%aa%d9%88%d8%a7%d9%86%d9%87-%d8%b9%d8%b2%d8%aa-%d9%88-%d8%a7%d9%82%d8%aa%d8%af%d8%a7%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%a7%d8%b3%d8%aa
+id:7051197
+mehrnews.com/news/7051197/%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1-%da%af%d8%a7%d8%b2-%d8%af%d8%b1-%d9%86%db%8c-%d8%b1%db%8c%d8%b2-%db%b5-%d8%b9%d8%b6%d9%88-%db%8c%da%a9-%d8%ae%d8%a7%d9%86%d9%88%d8%a7%d8%af%d9%87-%d8%b1%d8%a7-%d9%85%d8%b5%d8%af%d9%88%d9%85-%da%a9%d8%b1%d8%af

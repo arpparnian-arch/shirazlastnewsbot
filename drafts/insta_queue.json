@@ -151,6 +151,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_ca6d70160a.jpg"
+    ],
+    "caption": "",
+    "time": 1797997839.223146,
+    "vip": false,
+    "sig": "story_photo:ca6d70160ab12fb5d47a6d66781d0a77"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_e3b6fc9733.jpg"
     ],
     "caption": "",
@@ -819,16 +829,6 @@
     "sig": "story_photo:782b25a89a314ca91a77a3ceb677fd4f"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1e6d51632a.jpg"
-    ],
-    "caption": "",
-    "time": 1797867881.2412257,
-    "vip": false,
-    "sig": "story_photo:1e6d51632a4b425ac901261324e94ddf"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_eae234a1ea.jpg"
@@ -1087,15 +1087,5 @@
     "time": 1797869762.7336998,
     "vip": false,
     "sig": "photo:842772027c372af1de1ac500ef148c03"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_bd9b7a6b77.jpg"
-    ],
-    "caption": "⭕️ برگزاری یلدای شهدایی در حرم مطهر شاهچراغ؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nیلدای شهدایی با حضور خانواده‌های شهدای رمضان در حرم مطهر احمد بن موسی شاهچراغ علیه السلام برگزار شد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1797867883.1265254,
-    "vip": false,
-    "sig": "photo:bd9b7a6b777f20f4dc0cf1148d935dd5"
   }
 ]
