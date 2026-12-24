@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_e386a4bce8.jpg"
+    ],
+    "caption": "",
+    "time": 1798099453.5925913,
+    "vip": false,
+    "sig": "story_photo:e386a4bce8cfee21eba4aa9a266a57b4"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_739af9a8b2.jpg"
     ],
     "caption": "",
@@ -1029,26 +1039,6 @@
     "sig": "story_photo:594c9999cede42ada5cceef46dd1897f"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8345ea0ade.jpg"
-    ],
-    "caption": "",
-    "time": 1797969810.941004,
-    "vip": false,
-    "sig": "story_photo:8345ea0adeb43bc99f0465a9f856b9e3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_951a050c0e.jpg"
-    ],
-    "caption": "",
-    "time": 1797969458.16231,
-    "vip": false,
-    "sig": "story_photo:951a050c0ed31de63b38cd5c0cb5f82d"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_6650c34ef5.jpg"
@@ -1372,15 +1362,5 @@
     "time": 1797997115.7959027,
     "vip": false,
     "sig": "photo:eae234a1ead4332f66d80b7fb5ea2c1c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_ecd1918cc2.jpg"
-    ],
-    "caption": "⭕️ ردپای سلطنت‌طلبان در آتش‌زدن موکب‌های شیراز کشف؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- دادستان عمومی و انقلاب مرکز فارس از دستگیری عامل آتش‌زدن عمدی موکب‌ها و نمادهای انقلابی در شیراز خبر داد و گفت: این فرد با هدایت عناصر سلطنت‌طلب خارج از کشور فعالیت می‌کرد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1797969460.3149061,
-    "vip": false,
-    "sig": "photo:ecd1918cc29517450dbbf8e09e73a7fe"
   }
 ]
