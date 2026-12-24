@@ -1,5 +1,5 @@
-story_video:9eaa68bab67d34ee0a17edbaf225ed0c
 album:c12137a68ccf464c9187e4c6cdcd5e1d
+story_photo:d8a331caa7ea2527edc376ea1590df51
 story_video:6b074a95124b0667b59b4dec9594a89d
 album:b453db3ddbadb4375b1af9d6549c63b4
 story_photo:058429fd080175bc16d10488fc5f9534
