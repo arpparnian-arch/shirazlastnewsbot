@@ -219,14 +219,14 @@
     "sig": "reel:100b00197966d73a1d82441a49c9d3d6"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_5dc3636ca8.mp4"
+      "drafts/ready_story_photo_076130c80f.jpg"
     ],
-    "caption": "⭕️ کشتی ای که درست مانند تایتانیک غرق؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nیک کشتی ماهیگیری در نزدیکی کره جنوبی، درست مانند تایتانیک، در اثر برخورد با یک کشتی دیگر غرق شد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798002254.6779373,
+    "caption": "",
+    "time": 1798132148.5915954,
     "vip": false,
-    "sig": "reel:5dc3636ca816b0919bb1d61011d824b2"
+    "sig": "story_photo:076130c80fdce70afc67616f29e76185"
   },
   {
     "type": "story_video",
@@ -1487,16 +1487,6 @@
     "time": 1798002948.2690535,
     "vip": false,
     "sig": "story_photo:a079dbe4698462a82b1131be8e22f59d"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_5dc3636ca8.mp4"
-    ],
-    "caption": "",
-    "time": 1798002257.9891272,
-    "vip": false,
-    "sig": "story_video:5dc3636ca816b0919bb1d61011d824b2"
   },
   {
     "type": "photo",
