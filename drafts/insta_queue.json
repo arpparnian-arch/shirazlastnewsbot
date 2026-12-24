@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_92066ff4e1.jpg"
+    ],
+    "caption": "",
+    "time": 1798133893.7613163,
+    "vip": false,
+    "sig": "story_photo:92066ff4e11b168bc62ad27110f22d95"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_076130c80f.jpg"
     ],
     "caption": "",
@@ -1459,36 +1469,6 @@
     "sig": "story_photo:9b1a416a6d45aea8a231964ad08d1d73"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_847442ae82.jpg"
-    ],
-    "caption": "",
-    "time": 1798003691.6779304,
-    "vip": false,
-    "sig": "story_photo:847442ae826370339e85f1e46b01daab"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_46b4e4db2a.jpg"
-    ],
-    "caption": "",
-    "time": 1798003322.4129322,
-    "vip": false,
-    "sig": "story_photo:46b4e4db2a58f535c8f978ec3be0d057"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_a079dbe469.jpg"
-    ],
-    "caption": "",
-    "time": 1798002948.2690535,
-    "vip": false,
-    "sig": "story_photo:a079dbe4698462a82b1131be8e22f59d"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_f995a3efc9_0.jpg",
@@ -1951,16 +1931,5 @@
     "time": 1798006896.2417789,
     "vip": false,
     "sig": "photo:a8f6beae1a926a1b9ad558f8042b72b4"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_2f841da429_0.jpg",
-      "drafts/ready_album_2f841da429_1.jpg"
-    ],
-    "caption": "⭕️ مهار آتش سوزی انبار کارتن و ظروف؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nآتش سوزی انبار کارتن و ظروف پلاستیکی در منطقه محمدآباد شهرستان جهرم مهار شد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #جهرم #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798002950.2732933,
-    "vip": false,
-    "sig": "album:2f841da429431baacaecd458092e0c06"
   }
 ]
