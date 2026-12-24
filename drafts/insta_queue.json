@@ -159,6 +159,16 @@
     "sig": "reel:5dc3636ca816b0919bb1d61011d824b2"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_544d618443.jpg"
+    ],
+    "caption": "",
+    "time": 1798095048.353516,
+    "vip": false,
+    "sig": "story_photo:544d618443619a8bd8e9f25526cf2cc6"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_84421234c5.mp4"
@@ -989,26 +999,6 @@
     "sig": "story_photo:2e596a6411c403db35610327092393a9"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9054914016.jpg"
-    ],
-    "caption": "",
-    "time": 1797965210.7696998,
-    "vip": false,
-    "sig": "story_photo:90549140165d2a86f3590bc57cb89d5b"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_3b19740f3f.jpg"
-    ],
-    "caption": "",
-    "time": 1797964767.1685686,
-    "vip": false,
-    "sig": "story_photo:3b19740f3f12e83bbf088615930e5ffc"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_1692f908c8.jpg"
@@ -1321,16 +1311,5 @@
     "time": 1797966631.0558968,
     "vip": false,
     "sig": "album:e7f321f95c8a6df929334bb3fd5e9ce3"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_7b3cee91b0_0.jpg",
-      "drafts/ready_album_7b3cee91b0_1.jpg"
-    ],
-    "caption": "⭕️ تهیه و توزیع ۳۳۰ بسته یلدانه؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس جمعیت هلال احمر شهرستان قیروکارزین از توزیع ۳۳۰ بسته یلدانه توسط خانه هلال کریمه اهل‌بیت شهر کارزین شهرستان قیر و کارزین خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #قیر_و_کارزین #استان_فارس #اخبار_شیراز #دلار",
-    "time": 1797964769.6055605,
-    "vip": false,
-    "sig": "album:7b3cee91b0a7f75f7fd797b78deeffcb"
   }
 ]
