@@ -149,14 +149,14 @@
     "sig": "reel:8ccc1fee2b4049ed4c176b70754ac4a0"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_f1250fb382.mp4"
+      "drafts/ready_story_photo_9791e64a87.jpg"
     ],
-    "caption": "⭕️ رویاپردازی یک پلتفرم تازه با رضا عطاران؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nگزارش‌ها از تلاش یک پلتفرم تازه‌تأسیس برای ساخت سریال «جک‌پات» با بازی نوید محمدزاده و رضا عطاران در نقش دو برادر حکایت دارد؛ سوگل خلیق نیز برای ایفای نقش اول زن این مجموعه مطرح شده است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1797953967.3190453,
+    "caption": "",
+    "time": 1798087091.7286026,
     "vip": false,
-    "sig": "reel:f1250fb38283862e3c58833160155148"
+    "sig": "story_photo:9791e64a871ec8eead5b60326a3fede0"
   },
   {
     "type": "story_photo",
@@ -989,66 +989,6 @@
     "sig": "story_photo:c1814d0fa2427e046ad18dd5c3c47b5c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_62ce0913a6.jpg"
-    ],
-    "caption": "",
-    "time": 1797956847.28342,
-    "vip": false,
-    "sig": "story_photo:62ce0913a6f05da07354a51a470241b3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d91e5ea634.jpg"
-    ],
-    "caption": "",
-    "time": 1797955365.6353397,
-    "vip": false,
-    "sig": "story_photo:d91e5ea634d9ec2bd78df1e6fcd283bf"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7df154bb48.jpg"
-    ],
-    "caption": "",
-    "time": 1797954997.3044763,
-    "vip": false,
-    "sig": "story_photo:7df154bb484b05ef264daa14a315e6f7"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5886ef5f16.jpg"
-    ],
-    "caption": "",
-    "time": 1797954631.2208796,
-    "vip": false,
-    "sig": "story_photo:5886ef5f162c1d66ab80e8e781b735ba"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e886b134cd.jpg"
-    ],
-    "caption": "",
-    "time": 1797954264.3841424,
-    "vip": false,
-    "sig": "story_photo:e886b134cdee437f9cb1afbee1a9202b"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_f1250fb382.mp4"
-    ],
-    "caption": "",
-    "time": 1797953973.8658898,
-    "vip": false,
-    "sig": "story_video:f1250fb38283862e3c58833160155148"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_ee046cd18b.jpg"
@@ -1362,25 +1302,5 @@
     "time": 1797958606.6519604,
     "vip": false,
     "sig": "album:e01b3c0ee9cf34b8f5b0c26d3a495556"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_74bed7f050.jpg"
-    ],
-    "caption": "⭕️ ارائه خدمات پزشکی به ساکنان شش روستای؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nپزشکان در اردوی جهادی پزشکی به بیش از ۱۷۰ نفر خدمات درمانی و دارویی رایگان ارائه دادند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #بیضا #استان_فارس #اخبار_شیراز #هواشناسی #سلامت",
-    "time": 1797956850.08086,
-    "vip": false,
-    "sig": "photo:74bed7f0508005cacd4fa66cc65128d3"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_4a096c14a0.jpg"
-    ],
-    "caption": "⭕️ ۲ قهرمان جهانی فارس سفیر گردشگری استان شدند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nدو قهرمان جهانی رشته‌های تیراندازی و پاراگلایدر فارس به‌عنوان سفیر گردشگری استان معرفی شدند؛ اقدامی که به گفته معاون هماهنگی امور گردشگری و زیارت استانداری فارس، می‌تواند از ظرفیت ارتباطات ملی و بین‌المللی ورزشکاران برای معرفی جاذبه‌های تاریخی، فرهنگی و طبیعی فارس و افزایش تقاضای سفر به این استان استفاده کند.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #گردشگری",
-    "time": 1797954266.176045,
-    "vip": false,
-    "sig": "photo:4a096c14a0d5592f2d750e4aee794e88"
   }
 ]
