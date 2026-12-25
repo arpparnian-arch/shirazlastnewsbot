@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_469debd40a.jpg"
+    ],
+    "caption": "",
+    "time": 1798173491.7201042,
+    "vip": false,
+    "sig": "story_photo:469debd40a3d54652223e3ce92b15947"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_664416e7c9.jpg"
     ],
     "caption": "",
@@ -939,36 +949,6 @@
     "sig": "story_photo:04f900fa0c647471d3fe4f7aaf5ca5bb"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_500a483fcc.jpg"
-    ],
-    "caption": "",
-    "time": 1798042902.2931058,
-    "vip": false,
-    "sig": "story_photo:500a483fcc1f4b3be9113139bef68837"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4e64010a57.jpg"
-    ],
-    "caption": "",
-    "time": 1798042525.6255815,
-    "vip": false,
-    "sig": "story_photo:4e64010a5734ad5e403008706960ebc3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4dd187ea72.jpg"
-    ],
-    "caption": "",
-    "time": 1798042159.7268085,
-    "vip": false,
-    "sig": "story_photo:4dd187ea72167aacb2c8176121d34992"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_c13833f75f.jpg"
@@ -1316,15 +1296,5 @@
     "time": 1798044292.253412,
     "vip": false,
     "sig": "album:d11eacee8137e3941c053db360b2bb4e"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_319d5adec0.jpg"
-    ],
-    "caption": "⭕️ پایان حبس ۱۳ بدهکار مالی در استهبان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nآیین آزادسازی ۱۳ محکوم مالی استهبان با گذشت ۶۰ میلیارد تومانی شکات برگزار شد؛ مراسمی که با افتتاح شعبه بیت‌الاحزان و توزیع بسته‌های معیشتی میان خانواده‌ها همراه بود.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استهبان #استان_فارس #اخبار_شیراز #اقتصاد",
-    "time": 1798042904.3071465,
-    "vip": false,
-    "sig": "photo:319d5adec0561434ecae344cc25f27a0"
   }
 ]
