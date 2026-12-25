@@ -219,14 +219,14 @@
     "sig": "reel:84421234c54beb78fc702df46a74cb99"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_c3bc5c8767.mp4"
+      "drafts/ready_story_photo_9018480c2b.jpg"
     ],
-    "caption": "⭕️ وضعیت آب و هوای کشور ۱۴۰۵؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nسازمان هواشناسی از افزایش تدریجی آلاینده‌های جوی در شهر‌های صنعتی و بارش پراکنده در استان‌های شمالی کشور خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#هواشناسی #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798091467.5956626,
+    "caption": "",
+    "time": 1798222180.0690715,
     "vip": false,
-    "sig": "reel:c3bc5c876729b98cd481104aa6b7bd87"
+    "sig": "story_photo:9018480c2b7cf5e26d7de9db25b30381"
   },
   {
     "type": "story_photo",
@@ -1339,36 +1339,6 @@
     "sig": "story_photo:1ccefa95820d8b5a5933a89484169e29"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_2b44959182.jpg"
-    ],
-    "caption": "",
-    "time": 1798092154.634923,
-    "vip": false,
-    "sig": "story_photo:2b44959182d9b04ade8bdc09abcf29f3"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_c3bc5c8767.mp4"
-    ],
-    "caption": "",
-    "time": 1798091471.4422927,
-    "vip": false,
-    "sig": "story_video:c3bc5c876729b98cd481104aa6b7bd87"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ae442ece6f.jpg"
-    ],
-    "caption": "",
-    "time": 1798090738.5272913,
-    "vip": false,
-    "sig": "story_photo:ae442ece6fe3e22805accc70dc795491"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_26cbb2e73c_0.jpg",
@@ -1809,15 +1779,5 @@
     "time": 1798095050.372744,
     "vip": false,
     "sig": "album:7b94b62ee84621d83a61699e7fc3f21f"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_1692f908c8.jpg"
-    ],
-    "caption": "⭕️ چالش فجر و شمس‌آذر؛ رجب‌زاده در جستجوی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتیم فوتبال فجر شهید سپاسی شیراز در آخرین دیدار نیم‌فصل نخست رقابت‌های لیگ برتر فوتبال کشور، امروز پنجشنبه در ورزشگاه پارس شیراز میزبان شمس‌آذر قزوین است .\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #خبر_شیراز",
-    "time": 1798092156.3135073,
-    "vip": false,
-    "sig": "photo:1692f908c83be282c5ce004e36ceed24"
   }
 ]
