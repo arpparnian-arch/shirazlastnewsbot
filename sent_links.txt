@@ -1,5 +1,3 @@
-ilna.ir/fa/tiny/news-1883379
-mehrnews.com/news/7051464/%d8%b9%db%8c%d8%a7%d8%af%d8%aa-%d9%85%d8%af%db%8c%d8%b1%d8%b9%d8%a7%d9%85%d9%84-%d9%88-%d8%b3%d8%b1%d9%85%d8%b1%d8%a8%db%8c-%d9%81%d8%ac%d8%b1-%d8%b3%d9%be%d8%a7%d8%b3%db%8c-%d8%a7%d8%b2-%d8%ba%d9%84%d8%a7%d9%85%d8%ad%d8%b3%db%8c%d9%86-%d9%be%db%8c%d8%b1%d9%88%d8%a7%d9%86%db%8c
 id:7051464
 id:1097154
 id:1097170
@@ -1198,3 +1196,5 @@ tasnimnews.ir/fa/news/1405/10/04/3780857/%d8%b3%db%8c%d8%b5%d8%af%d9%85%db%8c%d9
 id:3780857
 isna.ir/news/1405100401739/%d9%86%d8%b3%d8%a7%d8%ac%db%8c-%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86%d8%a7%d9%86%d8%b4-%d8%af%d8%b1-%d8%aa%db%8c%d9%85-%d9%85%d9%84%db%8c-%d8%a7%d9%85%db%8c%d8%af-%d9%85%d8%ae%d8%a7%d9%84%d9%81%d8%aa-%da%a9%d8%b1%d8%af
 id:140510040173
+yjc.ir/fa/news/9162019/بدرقه-دو-چهره-نامدار-ادب-و-هنر-فارس-آیین-وداع-با-عبدالعلی-دستغیب-و-محمدعلی-پرواز-در-شیراز
+id:9162019
