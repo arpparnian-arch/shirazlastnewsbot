@@ -229,6 +229,16 @@
     "sig": "reel:c3bc5c876729b98cd481104aa6b7bd87"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_3c85583cba.jpg"
+    ],
+    "caption": "",
+    "time": 1798219304.0867279,
+    "vip": false,
+    "sig": "story_photo:3c85583cba42c9e19a3978f0cf28ca34"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_0423c529be.mp4"
@@ -1359,16 +1369,6 @@
     "sig": "story_photo:ae442ece6fe3e22805accc70dc795491"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6a649b21a5.jpg"
-    ],
-    "caption": "",
-    "time": 1798089042.4344187,
-    "vip": false,
-    "sig": "story_photo:6a649b21a5643540413be8617e98aca6"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_66c3b5e9c3.jpg"
@@ -1808,16 +1808,5 @@
     "time": 1798092156.3135073,
     "vip": false,
     "sig": "photo:1692f908c83be282c5ce004e36ceed24"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_a893e0efcd_0.jpg",
-      "drafts/ready_album_a893e0efcd_1.jpg"
-    ],
-    "caption": "⭕️ کارتونیست شیرازی برنده جایزه ویژه جشنواره بین‌المللی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- کاریکاتوریست شیرازی از دریافت جایزه ویژه انجمن نویسندگان، شاعران و هنرمندان سینوپ ترکیه در پنجمین جشنواره بین‌المللی کارتون دیوگنس با رقابت هنرمندانی از ۴۹ کشور خبر داد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798089044.9106948,
-    "vip": false,
-    "sig": "album:a893e0efcd5700643da62487d9a1d94e"
   }
 ]
