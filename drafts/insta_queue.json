@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_aa74fc4d05.jpg"
+    ],
+    "caption": "",
+    "time": 1798228668.5033307,
+    "vip": false,
+    "sig": "story_photo:aa74fc4d0589070aa907357eaed545cc"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_769546b4b0.jpg"
     ],
     "caption": "",
@@ -1259,26 +1269,6 @@
     "sig": "story_photo:e386a4bce8cfee21eba4aa9a266a57b4"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_739af9a8b2.jpg"
-    ],
-    "caption": "",
-    "time": 1798099038.732622,
-    "vip": false,
-    "sig": "story_photo:739af9a8b2ed1c8b27e6e16782380db1"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0ef6036b3f.jpg"
-    ],
-    "caption": "",
-    "time": 1798098285.0997207,
-    "vip": false,
-    "sig": "story_photo:0ef6036b3f2c608df89116f3ff396d87"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_381010253e_0.jpg",
@@ -1708,15 +1698,5 @@
     "time": 1798100859.1664996,
     "vip": false,
     "sig": "photo:072a538c96a9b901ac2ecba6ab8b3cb4"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_6650c34ef5.jpg"
-    ],
-    "caption": "⭕️ وزارت امور خارجه برای معرفی پیشینه تمدنی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنماینده ولی‌فقیه در استان فارس و امام جمعه شیراز با پیشنهاد تدوین بسته فرهنگی مشترک میان وزارت امور خارجه، شهرداری و مسئولان محلی برای معرفی ظرفیت‌های تاریخی و تمدنی فارس به هیئت‌ها و سفرای خارجی، تأکید کرد: باید از ظرفیت‌های تاریخی، علمی و فرهنگی ایران برای تبیین هویت دینی و ملی کشور در عرصه بین‌المللی استفاده کرد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #مدیریت_شهری #خبر_شیراز",
-    "time": 1798099040.7013118,
-    "vip": false,
-    "sig": "photo:6650c34ef56c4c0675e9a40470bfbf99"
   }
 ]
