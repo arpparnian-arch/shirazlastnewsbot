@@ -159,14 +159,14 @@
     "sig": "reel:c3bc5c876729b98cd481104aa6b7bd87"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_9fa62b6955.mp4"
+      "drafts/ready_story_photo_cab4c467c9.jpg"
     ],
-    "caption": "⭕️ اجتماعات شبانه دفاع از وطن و هدیه؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nیک هدیه خاص خستگیِ تنِ مردان خیابان را درآورد. فرمانده، لبخند را به لبِ مردانی نشاند که شب‌ها در سرما از خاک وطن پاسداری می‌کنند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798051297.6196315,
+    "caption": "",
+    "time": 1798181043.1484349,
     "vip": false,
-    "sig": "reel:9fa62b6955137f625606adaf8de7841e"
+    "sig": "story_photo:cab4c467c9bbb2e5e6aec39dcc4559b8"
   },
   {
     "type": "story_video",
@@ -957,16 +957,6 @@
     "time": 1798051506.8082933,
     "vip": false,
     "sig": "story_photo:9afafaf4e0bac71afa0aa2e58d8bfd29"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_9fa62b6955.mp4"
-    ],
-    "caption": "",
-    "time": 1798051302.2211328,
-    "vip": false,
-    "sig": "story_video:9fa62b6955137f625606adaf8de7841e"
   },
   {
     "type": "photo",
