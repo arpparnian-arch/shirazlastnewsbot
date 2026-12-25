@@ -1,7 +1,3 @@
-irib-news.ir/fa/news/6001069/توزیع-200-بسته-معیشتی-به-همت-خانه-های-هلال-در-شهرستان-فسا
-id:6001069
-id:86357334
-irna.ir/news/86357334/%d8%a8%d8%af%d8%b1%d9%82%d9%87-%d8%aa%d8%a7-%d8%a8%d9%87%d8%b4%d8%aa
 id:1097059
 hamshahrionline.ir/news/1097059/%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%85-%d8%aa%d8%b1%d9%88%d8%b1-%d8%a8%d8%b2%d8%af%d9%84%d8%a7%d9%86%d9%87-%d8%af%d8%a7%d9%86%d8%b4%d9%85%d9%86%d8%af%d8%a7%d9%86-%d9%88-%d9%85%d8%ac%d8%a7%d9%87%d8%af%d8%a7%d9%86-%da%af%d8%b1%d9%81%d8%aa%d9%87-%d8%b4%d9%88%d8%af
 id:6001217
@@ -1198,3 +1194,7 @@ mehrnews.com/news/7053105/%d8%a7%d8%b9%d8%aa%da%a9%d8%a7%d9%81-%d8%af%d8%ae%d8%a
 id:7053105
 irib-news.ir/fa/news/6002942/بسته-خبری-گیجگاه-1405-10-04
 id:6002942
+id:6002950
+mehrnews.com/news/7053270/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%b1%d9%82%db%8c%d8%a8-%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d8%b4%d8%af-%d8%af%d8%b1%d8%ae%d9%88%d8%a7%d8%b3%d8%aa-%d8%b1%d8%b3%d9%85%db%8c-%d8%a8%d8%b1%d8%a7%db%8c-%d8%ac%d8%b0%d8%a8-%d8%b3%d8%b1%d8%af%d8%a7%d8%b1-%d8%a2%d8%b2%d9%85%d9%88%d9%86
+irib-news.ir/fa/news/6002950/بدون-تعارف-با-قهرمانان-شهر-موشکی-که-رویای-دشمن-را-بر-باد-دادند
+id:7053270
