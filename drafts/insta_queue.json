@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_6af00bb73f.jpg"
+    ],
+    "caption": "",
+    "time": 1798181418.5543966,
+    "vip": false,
+    "sig": "story_photo:6af00bb73f9d9f2142d19fb595229a5a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_cab4c467c9.jpg"
     ],
     "caption": "",
@@ -949,16 +959,6 @@
     "sig": "story_photo:dc5e23d78d7bda5201bf6ee5b33fa845"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9afafaf4e0.jpg"
-    ],
-    "caption": "",
-    "time": 1798051506.8082933,
-    "vip": false,
-    "sig": "story_photo:9afafaf4e0bac71afa0aa2e58d8bfd29"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_a25c42e996_0.jpg",
@@ -1294,16 +1294,5 @@
     "time": 1798055453.0161557,
     "vip": false,
     "sig": "photo:2a24ed9f50939509e8967c50f7384abd"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_3fd6064aea_0.jpg",
-      "drafts/ready_album_3fd6064aea_1.jpg"
-    ],
-    "caption": "⭕️ اتصال رینگ مخازن آب شیراز به شرق رسید؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرعامل شرکت آب و فاضلاب شیراز از آغاز اجرای ۶ کیلومتر خط انتقال آب در شرق شیراز خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798051508.9822729,
-    "vip": false,
-    "sig": "album:3fd6064aea2a765d0523f4136dc0e621"
   }
 ]
