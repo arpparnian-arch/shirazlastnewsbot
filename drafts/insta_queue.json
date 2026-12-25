@@ -209,14 +209,14 @@
     "sig": "reel:b07986b9ebd403e4a5a49e0f2b3817e8"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_84421234c5.mp4"
+      "drafts/ready_story_photo_6a8d9cfccd.jpg"
     ],
-    "caption": "⭕️ فیلم‌های سینمایی روز پنجشنبه؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشبکه‌های مختلف سیما امروز پنجشنبه با مجموعه‌ای از فیلم‌های سینمایی میهمان خانه‌های شما هستند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798094357.2618506,
+    "caption": "",
+    "time": 1798226954.1945825,
     "vip": false,
-    "sig": "reel:84421234c54beb78fc702df46a74cb99"
+    "sig": "story_photo:6a8d9cfccdf812f0c819526c2614dcdb"
   },
   {
     "type": "story_photo",
@@ -1279,66 +1279,6 @@
     "sig": "story_photo:ed24f22c9a0cfe1cbf85f961baf43ed6"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8e23747dbc.jpg"
-    ],
-    "caption": "",
-    "time": 1798097266.9604545,
-    "vip": false,
-    "sig": "story_photo:8e23747dbc9f6ea3cc8d8a23da971941"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0f071ce026.jpg"
-    ],
-    "caption": "",
-    "time": 1798096919.464615,
-    "vip": false,
-    "sig": "story_photo:0f071ce02684ff076099321b73702087"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_2201a118d3.jpg"
-    ],
-    "caption": "",
-    "time": 1798096554.1140406,
-    "vip": false,
-    "sig": "story_photo:2201a118d324af3888d0544e04751de3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_544d618443.jpg"
-    ],
-    "caption": "",
-    "time": 1798095048.353516,
-    "vip": false,
-    "sig": "story_photo:544d618443619a8bd8e9f25526cf2cc6"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_84421234c5.mp4"
-    ],
-    "caption": "",
-    "time": 1798094361.118868,
-    "vip": false,
-    "sig": "story_video:84421234c54beb78fc702df46a74cb99"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1ccefa9582.jpg"
-    ],
-    "caption": "",
-    "time": 1798093628.5656378,
-    "vip": false,
-    "sig": "story_photo:1ccefa95820d8b5a5933a89484169e29"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_4872136885.jpg"
@@ -1767,27 +1707,5 @@
     "time": 1798099040.7013118,
     "vip": false,
     "sig": "photo:6650c34ef56c4c0675e9a40470bfbf99"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_b453db3ddb_0.jpg",
-      "drafts/ready_album_b453db3ddb_1.jpg"
-    ],
-    "caption": "⭕️ عظمت ایران را باید در تاریخ تمدنی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسخنگوی وزارت امور خارجه در بازدید از تخت جمشید و نقش رستم تأکید کرد که عظمت ایران را باید در میراثی جست‌وجو کرد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #گردشگری #خبر_شیراز",
-    "time": 1798096921.4220974,
-    "vip": false,
-    "sig": "album:b453db3ddbadb4375b1af9d6549c63b4"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_7b94b62ee8_0.jpg",
-      "drafts/ready_album_7b94b62ee8_1.jpg"
-    ],
-    "caption": "⭕️ آغاز اجرای ۶ کیلومتر خط انتقال آب؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرعامل شرکت آب و فاضلاب شیراز، از آغاز عملیات اجرایی ۶ کیلومتر خط انتقال آب رینگ بین مخازن با هدف تقویت شبکه آبرسانی و تأمین پایدار آب شرب در مناطق شرقی این کلان‌شهر خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798095050.372744,
-    "vip": false,
-    "sig": "album:7b94b62ee84621d83a61699e7fc3f21f"
   }
 ]
