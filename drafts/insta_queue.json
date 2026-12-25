@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_29957beadb.jpg"
+    ],
+    "caption": "",
+    "time": 1798171377.8980038,
+    "vip": false,
+    "sig": "story_photo:29957beadba14a01f931a7d03cc7736a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9eddefb100.jpg"
     ],
     "caption": "",
@@ -959,26 +969,6 @@
     "sig": "story_photo:b92ab99ed9963fd483c6ed85af8fdd32"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e7add1538b.jpg"
-    ],
-    "caption": "",
-    "time": 1798041427.7684872,
-    "vip": false,
-    "sig": "story_photo:e7add1538bf7f0f65521c52e225503fd"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_59b1e8f0fb.jpg"
-    ],
-    "caption": "",
-    "time": 1798041060.9926405,
-    "vip": false,
-    "sig": "story_photo:59b1e8f0fb2a466da301714f03d2150a"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_8899496423.jpg"
@@ -1326,15 +1316,5 @@
     "time": 1798042904.3071465,
     "vip": false,
     "sig": "photo:319d5adec0561434ecae344cc25f27a0"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_33c11002b2.jpg"
-    ],
-    "caption": "⭕️ نمایشگاه پرواز پروانه‌ها فرصتی برای بازتاب جهانی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس سازمان فرهنگی، اجتماعی و ورزشی شهرداری شیراز گفت: مشارکت هنرمندان و کارتونیست‌های ۳۷ کشور جهان در نمایشگاه «پرواز پروانه‌ها» ظرفیت ارزشمندی برای بازتاب بین‌المللی جنایت رخ‌داده در مدرسه میناب و تقویت دیپلماسی رسانه‌ای کشور فراهم کرده است.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #دلار #مدیریت_شهری #فوتبال",
-    "time": 1798041063.120145,
-    "vip": false,
-    "sig": "photo:33c11002b2674a06b518c7a8cb50d95a"
   }
 ]
