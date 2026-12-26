@@ -209,6 +209,16 @@
     "sig": "reel:280145569c2f9a5b1774fc15a2e46c76"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_c541426405.jpg"
+    ],
+    "caption": "",
+    "time": 1798303115.17305,
+    "vip": false,
+    "sig": "story_photo:c54142640536121da8cca2ba5ecb9b06"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_a15a49ff2e.mp4"
@@ -1309,46 +1319,6 @@
     "sig": "story_video:280145569c2f9a5b1774fc15a2e46c76"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_469debd40a.jpg"
-    ],
-    "caption": "",
-    "time": 1798173491.7201042,
-    "vip": false,
-    "sig": "story_photo:469debd40a3d54652223e3ce92b15947"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_664416e7c9.jpg"
-    ],
-    "caption": "",
-    "time": 1798171752.189539,
-    "vip": false,
-    "sig": "story_photo:664416e7c98e75b5fd7ca145b7a0328c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_29957beadb.jpg"
-    ],
-    "caption": "",
-    "time": 1798171377.8980038,
-    "vip": false,
-    "sig": "story_photo:29957beadba14a01f931a7d03cc7736a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9eddefb100.jpg"
-    ],
-    "caption": "",
-    "time": 1798170628.7748358,
-    "vip": false,
-    "sig": "story_photo:9eddefb100734f5fe1b6bd225a7a64fb"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_34ebb72ba2_0.jpg",
@@ -1725,15 +1695,5 @@
     "time": 1798177479.0072577,
     "vip": false,
     "sig": "photo:20a0a741d2327ab1679a8e25e7ddb6bc"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_c13833f75f.jpg"
-    ],
-    "caption": "⭕️ نمایشگاه بین‌المللی کارتون «پرواز پروانه‌ها» در شیراز؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنمایشگاه بین‌المللی کارتون «پرواز پروانه‌ها» با محوریت گرامیداشت 168 کودک شهید میناب در شیراز افتتاح شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798171754.0423114,
-    "vip": false,
-    "sig": "photo:c13833f75fea582ab89710d415594de8"
   }
 ]
