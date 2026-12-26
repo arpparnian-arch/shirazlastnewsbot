@@ -151,6 +151,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_9cc4a3c725.jpg"
+    ],
+    "caption": "",
+    "time": 1798268579.0913007,
+    "vip": false,
+    "sig": "story_photo:9cc4a3c725d6628da731f2376d5d5d2d"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_6f287d18b3.jpg"
     ],
     "caption": "",
@@ -819,26 +829,6 @@
     "sig": "story_photo:31cbbf9b47a72a01719db692259c0d7e"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_fc99a09fd7.jpg"
-    ],
-    "caption": "",
-    "time": 1798138612.975989,
-    "vip": false,
-    "sig": "story_photo:fc99a09fd77c4fa6d0edfcb7d16f56fb"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_beff3551c5.jpg"
-    ],
-    "caption": "",
-    "time": 1798138244.4173305,
-    "vip": false,
-    "sig": "story_photo:beff3551c50f377e16ed3e06a2de2460"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_c2c99db9b1_0.jpg",
@@ -1119,16 +1109,5 @@
     "time": 1798144064.620122,
     "vip": false,
     "sig": "photo:a7995900f9dbc3887cc8cf737e43b5e3"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_dffd0684a1_0.jpg",
-      "drafts/ready_album_dffd0684a1_1.jpg"
-    ],
-    "caption": "⭕️ سخنگوی وزارت خارجه از حافظیه و سعدیه بازدید؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسخنگوی وزارت امور خارجه در ادامه سفر خود به استان فارس عصر پنجشنبه از مجموعه‌های تاریخی و فرهنگی حافظیه و سعدیه بازدید کرد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #گردشگری #خبر_شیراز",
-    "time": 1798138246.194255,
-    "vip": false,
-    "sig": "album:dffd0684a1849f41e61891909a5ce5d7"
   }
 ]
