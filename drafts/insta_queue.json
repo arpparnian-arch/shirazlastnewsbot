@@ -149,14 +149,14 @@
     "sig": "reel:4725323b8a022d340a4a96e3c8482ed8"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_f85947e0f3.mp4"
+      "drafts/ready_story_photo_1feeb34b4f.jpg"
     ],
-    "caption": "⭕️ بخشی از پیکر کودک تهرانی روی درخت؛ اما جزئیات تکان‌دهنده ماجرا نشان می‌دهد که... (جزئیات در کپشن 👇)\n\nیکی از نیروهای اورژانس تهران روایتی هولناک از جنایتی که دشمن در طول جنگ 40 روز انجام داده بود را مطرح کرد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#تهران #حوادث #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798131828.2289193,
+    "caption": "",
+    "time": 1798261767.116601,
     "vip": false,
-    "sig": "reel:f85947e0f3e685f15abbd556c720a31e"
+    "sig": "story_photo:1feeb34b4fdfa2ba1ad0988e5d5d497e"
   },
   {
     "type": "story_video",
@@ -789,26 +789,6 @@
     "sig": "story_photo:92066ff4e11b168bc62ad27110f22d95"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_076130c80f.jpg"
-    ],
-    "caption": "",
-    "time": 1798132148.5915954,
-    "vip": false,
-    "sig": "story_photo:076130c80fdce70afc67616f29e76185"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_f85947e0f3.mp4"
-    ],
-    "caption": "",
-    "time": 1798131831.7802293,
-    "vip": false,
-    "sig": "story_video:f85947e0f3e685f15abbd556c720a31e"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_fb40973c8f_0.jpg",
@@ -1088,16 +1068,5 @@
     "time": 1798133895.804541,
     "vip": false,
     "sig": "photo:13e7b64357416e53d0e6ee3a8c0a21f8"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_f995a3efc9_0.jpg",
-      "drafts/ready_album_f995a3efc9_1.jpg"
-    ],
-    "caption": "⭕️ مرکز رسانه «سحاب» در شیراز افتتاح؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- مرکز رسانه سحاب استان فارس با حضور معاون فرهنگی و راهبری استانی سازمان تبلیغات اسلامی فارس در شیراز افتتاح شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798132150.650675,
-    "vip": false,
-    "sig": "album:f995a3efc9cfc7856718c14a334378ba"
   }
 ]
