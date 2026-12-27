@@ -219,6 +219,16 @@
     "sig": "reel:96d26444c1bb623ffa9cbaa751d3c1e3"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_375894b752.jpg"
+    ],
+    "caption": "",
+    "time": 1798391740.2632573,
+    "vip": false,
+    "sig": "story_photo:375894b7527bc3caf4ffb1b34422fcdc"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_b4b30637b1.mp4"
@@ -1659,16 +1669,6 @@
     "sig": "story_photo:f35006c20c9e36fbf4988f105710b627"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1feeb34b4f.jpg"
-    ],
-    "caption": "",
-    "time": 1798261767.116601,
-    "vip": false,
-    "sig": "story_photo:1feeb34b4fdfa2ba1ad0988e5d5d497e"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_19351f9dfc_0.jpg",
@@ -2109,16 +2109,5 @@
     "time": 1798265317.567832,
     "vip": false,
     "sig": "photo:7b1b126c71b9a016e36af4de72c3d786"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_305d4acec2_0.jpg",
-      "drafts/ready_album_305d4acec2_1.jpg"
-    ],
-    "caption": "⭕️ قدردانی مدیرکل تبلیغات اسلامی فارس از خادمان؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nشیراز-مدیرکل تبلیغات اسلامی فارس در پیامی با قدردانی از تلاش عوامل اجرایی، فرهنگی و قرآنی اعتکاف ۱۴۰۵، برگزاری شایسته این مراسم معنوی را حاصل همدلی و حضور میدانی فعالان این عرصه دانست.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1798261768.8128572,
-    "vip": false,
-    "sig": "album:305d4acec2131d277251f5ac4a0e49f0"
   }
 ]
