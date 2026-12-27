@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_df0c188ea5.jpg"
+    ],
+    "caption": "",
+    "time": 1798357814.5650878,
+    "vip": false,
+    "sig": "story_photo:df0c188ea5de5413008d640b292e03a7"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_dea6bf33f4.jpg"
     ],
     "caption": "",
@@ -1059,26 +1069,6 @@
     "sig": "story_photo:aa74fc4d0589070aa907357eaed545cc"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_769546b4b0.jpg"
-    ],
-    "caption": "",
-    "time": 1798227554.3078551,
-    "vip": false,
-    "sig": "story_photo:769546b4b0f8b4172e92cebfcccb6bac"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6a8d9cfccd.jpg"
-    ],
-    "caption": "",
-    "time": 1798226954.1945825,
-    "vip": false,
-    "sig": "story_photo:6a8d9cfccdf812f0c819526c2614dcdb"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_d33e901a3e_0.jpg",
@@ -1383,16 +1373,5 @@
     "time": 1798228670.0748506,
     "vip": false,
     "sig": "photo:b7139a318a3fdd8e6d7bc5f12e1b0316"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_381010253e_0.jpg",
-      "drafts/ready_album_381010253e_1.jpg"
-    ],
-    "caption": "⭕️ زلزله ۳.۷ ریشتری دوبرجی داراب را لرزاند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nداراب- زمین لرزه‌ای به بزرگی ۳.۷ ریشتر حوالی شهر دوبرجی از بخش فورگ شهرستان داراب را لرزاند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #داراب #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798226956.1567893,
-    "vip": false,
-    "sig": "album:381010253ec4e1bf35db16c13caae5b6"
   }
 ]
