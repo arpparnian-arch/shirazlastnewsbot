@@ -151,6 +151,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_77c0cffa79.jpg"
+    ],
+    "caption": "",
+    "time": 1798352083.582356,
+    "vip": false,
+    "sig": "story_photo:77c0cffa791c8b3c2b7b618a6ad44680"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_164ddead70.jpg"
     ],
     "caption": "",
@@ -1009,16 +1019,6 @@
     "sig": "story_photo:6a8d9cfccdf812f0c819526c2614dcdb"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9018480c2b.jpg"
-    ],
-    "caption": "",
-    "time": 1798222180.0690715,
-    "vip": false,
-    "sig": "story_photo:9018480c2b7cf5e26d7de9db25b30381"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_4789b32807.jpg"
@@ -1312,15 +1312,5 @@
     "time": 1798226956.1567893,
     "vip": false,
     "sig": "album:381010253ec4e1bf35db16c13caae5b6"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_4872136885.jpg"
-    ],
-    "caption": "⭕️ اعتکاف دختران نوجوان جهرم؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nجهرم- دختران نوجوان جهرمی با حضور در مراسم اعتکاف مساجد این شهر، ۳ روز با خدای خود راز و نیاز کردند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #جهرم #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798222182.6467066,
-    "vip": false,
-    "sig": "photo:48721368851b7e1a3cfdd6eca35f02c1"
   }
 ]
