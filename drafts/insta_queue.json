@@ -149,14 +149,14 @@
     "sig": "reel:827ff3da05f91317feab74f2c22967b4"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_0423c529be.mp4"
+      "drafts/ready_story_photo_d9a81f6d89.jpg"
     ],
-    "caption": "⭕️ تولد ٦٠ نوزاد سالم از مادران HIV؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n٦٠ نوزاد سالم از مادران مبتلا به HIV در ایران متولد شده اند که خبر یسیار خوبی در این زمینه است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798218237.4669888,
+    "caption": "",
+    "time": 1798348896.191833,
     "vip": false,
-    "sig": "reel:0423c529be87ebbd3f5d425c40321c1c"
+    "sig": "story_photo:d9a81f6d892c3023eac41b1cefa53607"
   },
   {
     "type": "story_video",
@@ -987,16 +987,6 @@
     "time": 1798219304.0867279,
     "vip": false,
     "sig": "story_photo:3c85583cba42c9e19a3978f0cf28ca34"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_0423c529be.mp4"
-    ],
-    "caption": "",
-    "time": 1798218240.7907615,
-    "vip": false,
-    "sig": "story_video:0423c529be87ebbd3f5d425c40321c1c"
   },
   {
     "type": "album",
