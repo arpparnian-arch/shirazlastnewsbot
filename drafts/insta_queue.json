@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_4ce9335264.jpg"
+    ],
+    "caption": "",
+    "time": 1798395335.322709,
+    "vip": false,
+    "sig": "story_photo:4ce93352648e2649468f4c45793859a4"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_60421d497e.jpg"
     ],
     "caption": "",
@@ -1659,26 +1669,6 @@
     "sig": "story_photo:df5cd3cd83000977c35c524c19976ba3"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9f895777fe.jpg"
-    ],
-    "caption": "",
-    "time": 1798265679.5859823,
-    "vip": false,
-    "sig": "story_photo:9f895777fec4c23e1118e803434f79ab"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_707d7a27b6.jpg"
-    ],
-    "caption": "",
-    "time": 1798265315.7978766,
-    "vip": false,
-    "sig": "story_photo:707d7a27b6c23d3c3ce32896d1576fe2"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_ceb1c58f7a.jpg"
@@ -2130,15 +2120,5 @@
     "time": 1798267458.0252361,
     "vip": false,
     "sig": "album:c2c99db9b1af1dd05a5a6c614fc663c8"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_7b1b126c71.jpg"
-    ],
-    "caption": "⭕️ از دسته‌روی هیئات مذهبی شیراز تا حرکت؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nهمزمان با ۱۷ رجب، سالروز بزرگداشت شهادت حضرت احمدبن موسی شاهچراغ(ع)، برنامه‌های مختلف عزاداری در شیراز برگزار می‌شود که از جمله آن‌ها می‌توان به دسته‌روی هیئات مذهبی، حرکت کاروان‌های پیاده از ۲۱ نقطه استان فارس با حضور بیش از سه هزار زائر به سمت حرم مطهر و برگزاری آیین‌های سوگواری و مذهبی اشاره کرد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798265317.567832,
-    "vip": false,
-    "sig": "photo:7b1b126c71b9a016e36af4de72c3d786"
   }
 ]
