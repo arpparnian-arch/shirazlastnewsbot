@@ -151,6 +151,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_858bc4ae04.jpg"
+    ],
+    "caption": "",
+    "time": 1798346301.6766472,
+    "vip": false,
+    "sig": "story_photo:858bc4ae0464bd033b333093aa9ef022"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_8b585418c9.jpg"
     ],
     "caption": "",
@@ -959,16 +969,6 @@
     "sig": "story_video:0423c529be87ebbd3f5d425c40321c1c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_8614e1e887.jpg"
-    ],
-    "caption": "",
-    "time": 1798216050.9809315,
-    "vip": false,
-    "sig": "story_photo:8614e1e887aaf1655108be02d74e59ca"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_7478cbc3ed.jpg"
@@ -1251,15 +1251,5 @@
     "time": 1798219306.051684,
     "vip": false,
     "sig": "album:26cbb2e73c9adc8116f0e82709244d15"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_66c3b5e9c3.jpg"
-    ],
-    "caption": "⭕️ آموزه‌های حضرت مسیح (ع)، دعوتی همیشگی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاستاندار فارس، به مناسبت میلاد خجسته حضرت عیسی مسیح (ع) و آغاز سال نو میلادی، با صدور پیامی ضمن تبریک به هم‌میهنان مسیحی به‌ویژه هم‌استانی‌های ارجمند مسیحی در فارس، تاکید کرد: آموزه‌های جاودانه آن حضرت، دعوتی همیشگی به صلح، نوع‌دوستی، عدالت، بخشایش و کرامت انسانی است.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798216052.8124971,
-    "vip": false,
-    "sig": "photo:66c3b5e9c33d43aaf27ecd92601639d0"
   }
 ]
