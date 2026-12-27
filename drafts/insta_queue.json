@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_fdc77a044e.jpg"
+    ],
+    "caption": "",
+    "time": 1798389868.0819902,
+    "vip": false,
+    "sig": "story_photo:fdc77a044e4683aa8609613335a792f3"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_5b48985138.jpg"
     ],
     "caption": "",
@@ -1649,16 +1659,6 @@
     "sig": "story_photo:4363c71e2fa9f08fc46610ff43f439be"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b5e4669e11.jpg"
-    ],
-    "caption": "",
-    "time": 1798259900.820174,
-    "vip": false,
-    "sig": "story_photo:b5e4669e11da16824e928d14b2e11fa7"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_9db360342f.jpg"
@@ -2099,16 +2099,5 @@
     "time": 1798261768.8128572,
     "vip": false,
     "sig": "album:305d4acec2131d277251f5ac4a0e49f0"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_fb40973c8f_0.jpg",
-      "drafts/ready_album_fb40973c8f_1.jpg"
-    ],
-    "caption": "⭕️ افزایش یک‌سومی ظرفیت صندلی‌های سینما در فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nظرفیت صندلی‌های سینما در استان فارس از هشت‌هزار و ۲۸۴ صندلی در سال ۱۴۰۲ به ۱۱ هزار و ۲۵۶ صندلی رسیده است، افزایشی نزدیک به سه‌هزار صندلی که در کنار افتتاح سالن‌های جدید در شهرستان‌ها و توسعه پردیس‌های سینمایی شیراز از گسترش زیرساخت‌های سینمایی استان در سال‌های اخیر حکایت دارد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798259903.1712663,
-    "vip": false,
-    "sig": "album:fb40973c8fe35a64ca9639f56684f86d"
   }
 ]
