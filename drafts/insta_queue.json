@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_13d6f448a8.jpg"
+    ],
+    "caption": "",
+    "time": 1798487833.55302,
+    "vip": false,
+    "sig": "story_photo:13d6f448a878b05b4b3ed8657ef61d5d"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_975d90e16c.jpg"
     ],
     "caption": "",
@@ -1639,36 +1649,6 @@
     "sig": "story_video:f830f555639341eaec5b8574edfdb693"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_df0c188ea5.jpg"
-    ],
-    "caption": "",
-    "time": 1798357814.5650878,
-    "vip": false,
-    "sig": "story_photo:df0c188ea5de5413008d640b292e03a7"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_dea6bf33f4.jpg"
-    ],
-    "caption": "",
-    "time": 1798356462.754764,
-    "vip": false,
-    "sig": "story_photo:dea6bf33f4482ce04686a252949c4599"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ff6c636aca.jpg"
-    ],
-    "caption": "",
-    "time": 1798355718.1376514,
-    "vip": false,
-    "sig": "story_photo:ff6c636aca15857121b9c9d738713bc0"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ced63ac6fb_0.jpg",
@@ -2107,16 +2087,5 @@
     "time": 1798358909.089857,
     "vip": false,
     "sig": "photo:1fe9848f0ed494f837be8bf496015557"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_d33e901a3e_0.jpg",
-      "drafts/ready_album_d33e901a3e_1.jpg"
-    ],
-    "caption": "⭕️ از تفاهم‌نامه‌های ۲۸۰ همتی تا تشکیل کمیته؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون هماهنگی امور اقتصادی استانداری فارس از آماده‌سازی تفاهم‌نامه‌های سرمایه‌گذاری به ارزش ۲۸۰ هزار میلیارد تومان در جریان سفر اخیر رئیس‌جمهور به استان خبر داد و اعلام کرد که پس از این سفر، کمیته حمایت از سرمایه‌گذاری و کمیته تأمین مالی طرح‌ها با هدف تسهیل فعالیت سرمایه‌گذاران و تأمین منابع مورد نیاز پروژه‌ها تشکیل شده است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #دلار #اقتصاد",
-    "time": 1798356464.772822,
-    "vip": false,
-    "sig": "album:d33e901a3ee1df9e7716f0dd00ac9a43"
   }
 ]
