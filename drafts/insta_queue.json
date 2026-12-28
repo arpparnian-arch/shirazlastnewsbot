@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_0f5560c6c6.jpg"
+    ],
+    "caption": "",
+    "time": 1798439262.8224359,
+    "vip": false,
+    "sig": "story_photo:0f5560c6c66b548beb55eeccd5539451"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_835656e332.jpg"
     ],
     "caption": "",
@@ -1089,26 +1099,6 @@
     "sig": "story_video:fccfe21da3105e279b9f6611664c8082"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e7f9922e47.jpg"
-    ],
-    "caption": "",
-    "time": 1798309295.1940908,
-    "vip": false,
-    "sig": "story_photo:e7f9922e4740555a702106a95e8dd039"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ccb1c54901.jpg"
-    ],
-    "caption": "",
-    "time": 1798308926.7725892,
-    "vip": false,
-    "sig": "story_photo:ccb1c54901ce53eb0757ffe7abb7d6da"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_6a03699187.jpg"
@@ -1433,15 +1423,5 @@
     "time": 1798311055.6539426,
     "vip": false,
     "sig": "album:e77f59b3bd4ee8809f362c5fe1a9f2be"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_4127098b87.jpg"
-    ],
-    "caption": "⭕️ از کشف محموله‌های قاچاق تا بلع مواد مخدر؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتوقیف محموله‌های قاچاق و کشف مواد مخدر از معده قاچاقچیان، از جمله اقداماتی است که پلیس فارس طی عملیات‌هایی در استان انجام داد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1798308928.393336,
-    "vip": false,
-    "sig": "photo:4127098b8773e915a9a6ffb861a1434e"
   }
 ]
