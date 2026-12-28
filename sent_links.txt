@@ -1,6 +1,3 @@
-hamshahrionline.ir/news/1097596/%d8%a7%d8%b3%d8%aa%d9%82%d8%a8%d8%a7%d9%84-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c%d8%a7%d9%86-%d8%ae%d8%a7%d8%b1%d8%ac-%d8%a7%d8%b2-%da%a9%d8%b4%d9%88%d8%b1-%d8%a8%d8%b1%d8%a7%db%8c-%d8%b3%d9%81%d8%b1-%d8%ad%d8%ac-%d8%a8%d8%a7-%da%a9%d8%a7%d8%b1%d9%88%d8%a7%d9%86-%d9%87%d8%a7%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86%db%8c
-id:86358914
-hamshahrionline.ir/news/1097599/%d9%81%db%8c%d8%b4%db%8c%d9%86%da%af-%d8%a7%d8%b2-%d8%b7%d8%b1%db%8c%d9%82-%d8%af%db%8c%d9%be-%d9%81%db%8c%da%a9
 irna.ir/news/86358914/%d9%85%d8%b9%d8%a7%d9%88%d9%86-%d9%88%d8%b2%db%8c%d8%b1-%d9%81%d8%b1%d9%87%d9%86%da%af-%d8%af%d8%b1-%d8%ad%d9%88%d8%b2%d9%87-%d9%87%d9%86%d8%b1-%d9%81%d8%b1%d8%b3%d9%88%d8%af%da%af%db%8c-%d9%86%d8%af%d8%a7%d8%b1%db%8c%d9%85
 id:1097599
 id:1097591
@@ -1198,3 +1195,6 @@ mehrnews.com/news/7055809/%da%86%da%a9-%d8%aa%d8%b6%d9%85%db%8c%d9%86-%d8%b4%d8%
 ilna.ir/fa/tiny/news-1885104
 id:6005041
 irib-news.ir/fa/news/6005041/آزادسازی-انگشت-شهروند-از-میان-قطعات-پکیج-در-شیراز
+yjc.ir/fa/news/9163036/چراغ-سبز-مالیاتی-به-بازار-کسب‌وکارها-با-بدهی-زیر-۵۰-میلیون-تومان-تعطیل-نمی‌شوند
+ilna.ir/fa/tiny/news-1885377
+id:9163036
