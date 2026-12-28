@@ -219,14 +219,14 @@
     "sig": "reel:c9bb73196ff1659841a4f2f5b67f7c1f"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_980ac11908.mp4"
+      "drafts/ready_story_photo_0f369a1efd.jpg"
     ],
-    "caption": "⭕️ ثبت یک رکورد تاریخی؛ سیصدمین شب میدانداری؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nبر اساس گزارش‌های منتشرشده، ثبت یک رکورد تاریخی؛ سیصدمین شب میدانداری در سرمای زیر صفر و جزئیات تکمیلی این خبر اعلام شد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798347831.0998049,
+    "caption": "",
+    "time": 1798482464.8107035,
     "vip": false,
-    "sig": "reel:980ac11908b4c0064daa91c78806adda"
+    "sig": "story_photo:0f369a1efdb9161d2c54adcec4567381"
   },
   {
     "type": "story_video",
@@ -1639,86 +1639,6 @@
     "sig": "story_video:c9bb73196ff1659841a4f2f5b67f7c1f"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6ef3c535d3.jpg"
-    ],
-    "caption": "",
-    "time": 1798352450.5352654,
-    "vip": false,
-    "sig": "story_photo:6ef3c535d3ce99658e280c47a74b9d59"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_77c0cffa79.jpg"
-    ],
-    "caption": "",
-    "time": 1798352083.582356,
-    "vip": false,
-    "sig": "story_photo:77c0cffa791c8b3c2b7b618a6ad44680"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_164ddead70.jpg"
-    ],
-    "caption": "",
-    "time": 1798351720.2846224,
-    "vip": false,
-    "sig": "story_photo:164ddead700977c795991b5adb36c6bc"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1ae5e8cbd4.jpg"
-    ],
-    "caption": "",
-    "time": 1798351356.4075472,
-    "vip": false,
-    "sig": "story_photo:1ae5e8cbd4feadaf127151b1c85cb28e"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9479ee46fb.jpg"
-    ],
-    "caption": "",
-    "time": 1798350990.630017,
-    "vip": false,
-    "sig": "story_photo:9479ee46fbf91005849ea00aeb423733"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e21048b318.jpg"
-    ],
-    "caption": "",
-    "time": 1798350630.178463,
-    "vip": false,
-    "sig": "story_photo:e21048b318481afa234d3130a37c1440"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d9a81f6d89.jpg"
-    ],
-    "caption": "",
-    "time": 1798348896.191833,
-    "vip": false,
-    "sig": "story_photo:d9a81f6d892c3023eac41b1cefa53607"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_980ac11908.mp4"
-    ],
-    "caption": "",
-    "time": 1798347834.328375,
-    "vip": false,
-    "sig": "story_video:980ac11908b4c0064daa91c78806adda"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_1e4d9fd07a_0.jpg",
@@ -2158,26 +2078,5 @@
     "time": 1798354237.9504647,
     "vip": false,
     "sig": "album:7783e68aabea42acc6d7e557bfc9586c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_4789b32807.jpg"
-    ],
-    "caption": "⭕️ از وفاداری به ولایت تا جاودانگی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاز وفاداری به ولایت تا جاودانگی در قلب مردم، روایت زندگی و جایگاه حضرت احمدبن موسی الکاظم(ع)، ملقب به شاهچراغ(ع)، است؛ شخصیتی از خاندان امامت که نام و یادش قرن‌هاست در قلب مردم فارس جای دارد و همزمان با سالروز بزرگداشت شهادتش، هزاران زائر از ۲۱ نقطه استان در قالب کاروان‌های پیاده و هیئات مذهبی، برای تجدید عهد با سیره و آرمان‌های آن حضرت در حرم مطهرش گرد هم می‌آیند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798350992.3500252,
-    "vip": false,
-    "sig": "photo:4789b3280731853aa60f64519530133e"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5a07def791_0.jpg",
-      "drafts/ready_album_5a07def791_1.jpg"
-    ],
-    "caption": "⭕️ گوجه و پیاز به کالای لوکس تبدیل شدند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاین روزها خرید چند قلم میوه و صیفی‌جات در بازار شیراز به حساب‌وکتابی دشوار برای خانوارها تبدیل شده است؛ تا جایی که گرانی به ساده‌ترین خوراکی‌های سفره ایرانی‌ها نیز رسیده و تهیه یک کاسه سالاد شیرازی برای یک خانواده چهار نفره، با احتساب مقادیر متعارف گوجه‌فرنگی، خیار و پیاز، می‌تواند بین ۲۵۰ تا ۳۸۰ هزار تومان هزینه داشته باشد.\n\n💬 فکر می‌کنید با این وضعیت، قیمت‌ها در روزهای آینده افزایشی می‌شه یا کاهشی؟ به نظرتون الان وقت خریده یا صبر؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #خبر_شیراز",
-    "time": 1798348898.5017335,
-    "vip": false,
-    "sig": "album:5a07def7910b44a54720aa903f56d0b4"
   }
 ]
