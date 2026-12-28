@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_f859916844.jpg"
+    ],
+    "caption": "",
+    "time": 1798483848.8621368,
+    "vip": false,
+    "sig": "story_photo:f859916844b16ee85c2e6feb75757431"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_f036dc112c.jpg"
     ],
     "caption": "",
@@ -1639,16 +1649,6 @@
     "sig": "story_photo:ff6c636aca15857121b9c9d738713bc0"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_abf81124d2.jpg"
-    ],
-    "caption": "",
-    "time": 1798354235.8901768,
-    "vip": false,
-    "sig": "story_photo:abf81124d2c2fed3dee4a5b77c257a47"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_74b97d27f8.jpg"
@@ -2087,16 +2087,5 @@
     "time": 1798356464.772822,
     "vip": false,
     "sig": "album:d33e901a3ee1df9e7716f0dd00ac9a43"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_7783e68aab_0.jpg",
-      "drafts/ready_album_7783e68aab_1.jpg"
-    ],
-    "caption": "⭕️ توزیع ۲۴ پنل خورشیدی و ۲۵۰ مخزن؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nطی مراسمی، ۲۴ دستگاه پنل خورشیدی و ۲۵۰ مخزن هزار لیتری پلی‌اتیلن با هدف بهبود زیرساخت‌های آب و انرژی و ارتقای شرایط زندگی خانوارهای عشایری شهرستان فیروزآباد توزیع شد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #فیروزآباد #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798354237.9504647,
-    "vip": false,
-    "sig": "album:7783e68aabea42acc6d7e557bfc9586c"
   }
 ]
