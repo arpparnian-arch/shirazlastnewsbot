@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_07231bf4c5.jpg"
+    ],
+    "caption": "",
+    "time": 1798476262.21352,
+    "vip": false,
+    "sig": "story_photo:07231bf4c5c0b3a2b8cb9f35cc324f8a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_0e72b3c33d.jpg"
     ],
     "caption": "",
@@ -1689,16 +1699,6 @@
     "sig": "story_photo:407f05a6eed7bff7dccbba13b712647d"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_858bc4ae04.jpg"
-    ],
-    "caption": "",
-    "time": 1798346301.6766472,
-    "vip": false,
-    "sig": "story_photo:858bc4ae0464bd033b333093aa9ef022"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_39a41b952e.jpg"
@@ -2148,16 +2148,5 @@
     "time": 1798348898.5017335,
     "vip": false,
     "sig": "album:5a07def7910b44a54720aa903f56d0b4"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_239db0abff_0.jpg",
-      "drafts/ready_album_239db0abff_1.jpg"
-    ],
-    "caption": "⭕️ شاهچراغ(ع)، چراغی که برای زندگی امروز روشن؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nدر شرایطی که مردم بیش از هر زمان دیگری به آرامش، امید و مهربانی نیاز دارند، نام حضرت احمد بن موسی شاهچراغ(ع) برای بسیاری تنها یادآور گنبدی فیروزه‌ای در قلب شیراز نیست، بلکه نشانه‌ای از پناه معنوی، وفاداری، کرامت انسانی و دلگرمی در روزهای دشوار زندگی است و سالروز شهادت این امامزاده بزرگوار، فرصتی‌ است تا فراتر از مراسم و آیین‌های سوگواری اعلام شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798346303.5984237,
-    "vip": false,
-    "sig": "album:239db0abff0192694d1f6a11d8150b71"
   }
 ]
