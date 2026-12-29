@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_6bd6bcfc20.jpg"
+    ],
+    "caption": "",
+    "time": 1798525318.6048365,
+    "vip": false,
+    "sig": "story_photo:6bd6bcfc205c4a0e334029a2f88d57b0"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_5eb0f5ebff.jpg"
     ],
     "caption": "",
@@ -1009,46 +1019,6 @@
     "sig": "story_video:f90d59fa53800ce1da1b65060f498484"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4ce9335264.jpg"
-    ],
-    "caption": "",
-    "time": 1798395335.322709,
-    "vip": false,
-    "sig": "story_photo:4ce93352648e2649468f4c45793859a4"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_60421d497e.jpg"
-    ],
-    "caption": "",
-    "time": 1798393836.5781758,
-    "vip": false,
-    "sig": "story_photo:60421d497efaa0c7af9070658af13ea3"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_37ce400597.jpg"
-    ],
-    "caption": "",
-    "time": 1798393464.2750502,
-    "vip": false,
-    "sig": "story_photo:37ce400597a7a1f7bbe6f1e8879b5d1a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_98442bf818.jpg"
-    ],
-    "caption": "",
-    "time": 1798393108.0331948,
-    "vip": false,
-    "sig": "story_photo:98442bf818733997ce92f9df93a4b7e8"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_4e96a3297e_0.jpg",
@@ -1319,25 +1289,5 @@
     "time": 1798431682.8973947,
     "vip": false,
     "sig": "photo:ea31575c7a9d6ef043a4f637999c6a6e"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_5d18773ce2.jpg"
-    ],
-    "caption": "⭕️ جهش ارتباطی جنوب فارس؛ افزایش پروازهای جهرم؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس کمیسیون عمران مجلس با اعلام افزایش تعداد پروازهای فرودگاه جهرم به تهران از ۱۲ دی‌ماه، تقویت زیرساخت‌های هوایی را پیش‌شرط جذب سرمایه‌گذار و شکوفایی ظرفیت‌های کشاورزی و صنعتی جهرم و خفر دانست.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #جهرم #استان_فارس #اخبار_شیراز #مدیریت_شهری #سیاست",
-    "time": 1798395337.0366895,
-    "vip": false,
-    "sig": "photo:5d18773ce24805dfe26b92df52748add"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_ceb1c58f7a.jpg"
-    ],
-    "caption": "⭕️ گره زیرساخت‌های صنعتی فتح‌آباد و انجیره؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرفع موانع زیرساختی و تسریع در تأمین خدمات موردنیاز واحدهای تولیدی، محور نشست بررسی مشکلات شهرک صنعتی فتح‌آباد و ناحیه صنعتی انجیره مرودشت بود.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #مرودشت #استان_فارس #اخبار_شیراز #هواشناسی",
-    "time": 1798393110.2554522,
-    "vip": false,
-    "sig": "photo:ceb1c58f7a24cd03710aab70889374cc"
   }
 ]
