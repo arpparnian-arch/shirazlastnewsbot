@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_678a14bd46.jpg"
+    ],
+    "caption": "",
+    "time": 1798565894.9916553,
+    "vip": false,
+    "sig": "story_photo:678a14bd4650f7071f1d19131fa7927d"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_93ae4ba106.jpg"
     ],
     "caption": "",
@@ -1679,16 +1689,6 @@
     "sig": "story_photo:835656e33264919a5cba4705be4e10c5"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_1974e516cb.jpg"
-    ],
-    "caption": "",
-    "time": 1798434906.5221605,
-    "vip": false,
-    "sig": "story_photo:1974e516cb57af2c22cfc1f760c286c7"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_4570fdbee1_0.jpg",
@@ -2129,16 +2129,5 @@
     "time": 1798438515.4722028,
     "vip": false,
     "sig": "photo:6a03699187318b7fc5c8025283131ea8"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5c420126d7_0.jpg",
-      "drafts/ready_album_5c420126d7_1.jpg"
-    ],
-    "caption": "⭕️ ۳۷۰۰ نیروگاه خورشیدی خانگی، تجاری و کشاورزی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمجری توسعه نیروگاه‌های خورشیدی شرکت توزیع نیروی برق فارس از افزایش ظرفیت نیروگاه‌های خورشیدی فعال در محدوده فعالیت این شرکت به حدود ۱۳۷ مگاوات خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798434908.136325,
-    "vip": false,
-    "sig": "album:5c420126d7683a9665dc24b9618a2b16"
   }
 ]
