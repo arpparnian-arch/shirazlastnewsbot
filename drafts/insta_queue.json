@@ -209,14 +209,14 @@
     "sig": "reel:dc0fb0c7fb02a87b943322e06f7cecaa"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_43f6354438.mp4"
+      "drafts/ready_story_photo_c06c8c13b4.jpg"
     ],
-    "caption": "⭕️ اجتماعات شبانه؛ تجلی اقتدار و همدلی ایرانیان؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nدر سیصد و دومین قرار شبانه مردم بر ادامه حضور در میادین و خیابان‌ها حتی در سخت‌ترین شرایط جنگی تاکید کردند و این حضور حماسی را نمادی از قدرت اتحاد و همدلی ایرانیان برشمردند.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798445075.189375,
+    "caption": "",
+    "time": 1798576169.8912947,
     "vip": false,
-    "sig": "reel:43f6354438c55e01efd5312f2481c71c"
+    "sig": "story_photo:c06c8c13b4c7fe33702b2017ddd2a621"
   },
   {
     "type": "story_photo",
@@ -1659,46 +1659,6 @@
     "sig": "story_photo:1b8f2ba283f3361f8bb6fef7f856f5a9"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_00d284338d.jpg"
-    ],
-    "caption": "",
-    "time": 1798446133.2142339,
-    "vip": false,
-    "sig": "story_photo:00d284338d90e2fe5ba436f55b4b3e4f"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_de98ab5e04.jpg"
-    ],
-    "caption": "",
-    "time": 1798445757.0893567,
-    "vip": false,
-    "sig": "story_photo:de98ab5e0436aa6c91f5b776114d165c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_61abb3c507.jpg"
-    ],
-    "caption": "",
-    "time": 1798445383.0590122,
-    "vip": false,
-    "sig": "story_photo:61abb3c5078c813443f48b4242c694c6"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_43f6354438.mp4"
-    ],
-    "caption": "",
-    "time": 1798445078.5995412,
-    "vip": false,
-    "sig": "story_video:43f6354438c55e01efd5312f2481c71c"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_8e459d4a36.jpg"
@@ -2139,15 +2099,5 @@
     "time": 1798448589.0905478,
     "vip": false,
     "sig": "album:2c2b02ee5aa2e488f4f98fffc5a127ae"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_d68eb091c8.jpg"
-    ],
-    "caption": "⭕️ هندبالیست های کازرونی ، فردا هفتم دی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتیم استقلال کازرون فردا و در هفته یازدهم مسابقات هندبال لیگ برتر باشگاه‌های کشور ، میهمان تیم مقاومت شهرداری تبریز خواهد بود.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #کازرون #استان_فارس #اخبار_شیراز #مدیریت_شهری #استقلال",
-    "time": 1798445385.042054,
-    "vip": false,
-    "sig": "photo:d68eb091c8d837eee3930963041e2d27"
   }
 ]
