@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_5eb0f5ebff.jpg"
+    ],
+    "caption": "",
+    "time": 1798521597.5426369,
+    "vip": false,
+    "sig": "story_photo:5eb0f5ebff2d22acaa994bc939e2ad42"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_42b50c1eb3.jpg"
     ],
     "caption": "",
@@ -1039,16 +1049,6 @@
     "sig": "story_photo:98442bf818733997ce92f9df93a4b7e8"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_375894b752.jpg"
-    ],
-    "caption": "",
-    "time": 1798391740.2632573,
-    "vip": false,
-    "sig": "story_photo:375894b7527bc3caf4ffb1b34422fcdc"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_4e96a3297e_0.jpg",
@@ -1339,16 +1339,5 @@
     "time": 1798393110.2554522,
     "vip": false,
     "sig": "photo:ceb1c58f7a24cd03710aab70889374cc"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_c1fb0117a4_0.jpg",
-      "drafts/ready_album_c1fb0117a4_1.jpg"
-    ],
-    "caption": "⭕️ حضور آگاهانه مردم ضامن اقتدار نظام؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتولیت حرم شاهچراغ (ع) حضور همیشگی و بصیرت‌آفرین آحاد مردم در صحنه را اصلی‌ترین پشتوانه استواری نظام اسلامی خواند.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798391741.9958858,
-    "vip": false,
-    "sig": "album:c1fb0117a420b27e7892d1778744b3b6"
   }
 ]
