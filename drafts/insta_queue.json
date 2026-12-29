@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_7434dbce5c.jpg"
+    ],
+    "caption": "",
+    "time": 1798573890.0241714,
+    "vip": false,
+    "sig": "story_photo:7434dbce5c6ae3fb08cc56a2cd8b46c1"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_613bcb85b6.jpg"
     ],
     "caption": "",
@@ -1669,36 +1679,6 @@
     "sig": "story_video:43f6354438c55e01efd5312f2481c71c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_9baf217f27.jpg"
-    ],
-    "caption": "",
-    "time": 1798443862.8691778,
-    "vip": false,
-    "sig": "story_photo:9baf217f27b8005e2a56df400bc5ed9c"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_be3e02ed27.jpg"
-    ],
-    "caption": "",
-    "time": 1798443491.2673101,
-    "vip": false,
-    "sig": "story_photo:be3e02ed2780b96bccd778c1b0a2a20d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_4d32552230.jpg"
-    ],
-    "caption": "",
-    "time": 1798442544.1917443,
-    "vip": false,
-    "sig": "story_photo:4d3255223098ef47eed30399126cf988"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_b1d2af0e0f_0.jpg",
@@ -2139,16 +2119,5 @@
     "time": 1798445385.042054,
     "vip": false,
     "sig": "photo:d68eb091c8d837eee3930963041e2d27"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_63069c0f73_0.jpg",
-      "drafts/ready_album_63069c0f73_1.jpg"
-    ],
-    "caption": "⭕️ برگزاری جشنواره جوان سرباز وزارت دفاع در شیراز؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنوزدهمین جشنواره حضرت علی‌اکبر ، جشنواره جوان سرباز وزارت دفاع و پشتیبانی نیرو‌های مسلح، با حضور جمعی از معاونان و مسئولان این وزارتخانه، در شیراز برگزار شد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798442546.2088234,
-    "vip": false,
-    "sig": "album:63069c0f73cabd6ec331846ded6d4a22"
   }
 ]
