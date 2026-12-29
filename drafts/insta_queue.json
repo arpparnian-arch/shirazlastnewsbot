@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_23e0b81e20.jpg"
+    ],
+    "caption": "",
+    "time": 1798557349.4357312,
+    "vip": false,
+    "sig": "story_photo:23e0b81e2083c08355d823e99cb918f5"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_c624b574f1.jpg"
     ],
     "caption": "",
