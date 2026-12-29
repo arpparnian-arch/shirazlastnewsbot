@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_14666ff885.jpg"
+    ],
+    "caption": "",
+    "time": 1798570612.7057164,
+    "vip": false,
+    "sig": "story_photo:14666ff8853b6ac7e8ca95dad1ccd96a"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_cedfd3fff3.jpg"
     ],
     "caption": "",
@@ -1669,16 +1679,6 @@
     "sig": "story_photo:b7250c87cf60435179d10af1bbcf8af2"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_bc3aed1767.jpg"
-    ],
-    "caption": "",
-    "time": 1798440653.1137974,
-    "vip": false,
-    "sig": "story_photo:bc3aed1767efbb090ae8f76b942bcd62"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ce8759873f_0.jpg",
@@ -2119,16 +2119,5 @@
     "time": 1798442546.2088234,
     "vip": false,
     "sig": "album:63069c0f73cabd6ec331846ded6d4a22"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_e1c40cc78c_0.jpg",
-      "drafts/ready_album_e1c40cc78c_1.jpg"
-    ],
-    "caption": "⭕️ اینترنت شیراز در محاصره خاموشی‌ها؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nکندی اینترنت، اختلال در آنتن‌دهی و قطع‌ووصلی شبکه تلفن همراه در بخش‌هایی از شیراز، همچنان از جمله مشکلاتی است که شهروندان با آن مواجه‌اند؛ مشکلاتی که با افزایش وابستگی فعالیت‌های روزمره، کسب‌وکارها و خدمات عمومی به ارتباطات اینترنتی، بیش از گذشته بر زندگی مردم تأثیر گذاشته است.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1798440655.2453725,
-    "vip": false,
-    "sig": "album:e1c40cc78c723e95f3baf344f701fdbf"
   }
 ]
