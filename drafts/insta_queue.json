@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_c933c7b3c5.jpg"
+    ],
+    "caption": "",
+    "time": 1798619913.2729805,
+    "vip": false,
+    "sig": "story_photo:c933c7b3c55fff4262fcc417c18ef7ca"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_62c71bc7ce.jpg"
     ],
     "caption": "",
@@ -1219,16 +1229,6 @@
     "sig": "story_video:18a93c5b134411dc98a632034f276064"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c425657571.jpg"
-    ],
-    "caption": "",
-    "time": 1798489320.6714885,
-    "vip": false,
-    "sig": "story_photo:c42565757140d2262f69e8cfeb570005"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_df0df0fb1f.jpg"
@@ -1545,15 +1545,5 @@
     "time": 1798520857.2153797,
     "vip": false,
     "sig": "album:4e96a3297e458132511a13677c29169e"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_be1d6d043d.jpg"
-    ],
-    "caption": "⭕️ برنامه ریزی برای کشت گندم در بیش؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیر جهاد کشاورزی ارسنجان، از برنامه‌ریزی برای کشت گندم در افزون بر ۴ هزار هکتار از اراضی این شهرستان خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #ارسنجان #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798489323.3338208,
-    "vip": false,
-    "sig": "photo:be1d6d043d69ff8a8ceb7ee5b9f94465"
   }
 ]
