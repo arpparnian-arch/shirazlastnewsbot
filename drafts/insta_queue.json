@@ -219,6 +219,16 @@
     "sig": "reel:b28e5e1065f19ee086a5096c1c2095ff"
   },
   {
+    "type": "story_photo",
+    "files": [
+      "drafts/ready_story_photo_5fe4934a1d.jpg"
+    ],
+    "caption": "",
+    "time": 1798651343.044131,
+    "vip": false,
+    "sig": "story_photo:5fe4934a1db55720f3886ec6ab6ee93e"
+  },
+  {
     "type": "story_video",
     "files": [
       "drafts/ready_story_video_65d8a31006.mp4"
@@ -1599,26 +1609,6 @@
     "sig": "story_photo:6bd6bcfc205c4a0e334029a2f88d57b0"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5eb0f5ebff.jpg"
-    ],
-    "caption": "",
-    "time": 1798521597.5426369,
-    "vip": false,
-    "sig": "story_photo:5eb0f5ebff2d22acaa994bc939e2ad42"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_42b50c1eb3.jpg"
-    ],
-    "caption": "",
-    "time": 1798520854.4764779,
-    "vip": false,
-    "sig": "story_photo:42b50c1eb390ffe4ccb802d1852df5d3"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_ec186771b2_0.jpg",
@@ -2061,16 +2051,5 @@
     "time": 1798525320.6896963,
     "vip": false,
     "sig": "photo:a641188c066609da002b33b26c94c9ad"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_4e96a3297e_0.jpg",
-      "drafts/ready_album_4e96a3297e_1.jpg"
-    ],
-    "caption": "⭕️ ظرفیت دامپروری مرودشت نیازمند حمایت تسهیلاتی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیر جهاد کشاورزی شهرستان مرودشت با اشاره به ظرفیت گسترده دامپروری این شهرستان و وجود حدود ۸۰ هزار رأس دام سنگین و ۵۰۰ هزار رأس دام سبک، تأمین تسهیلات سرمایه‌ای برای تکمیل واحدهای نیمه‌تمام و تسهیلات سرمایه در گردش برای احیای واحدهای راکد و حمایت از واحدهای فعال و نیمه‌فعال را از نیازهای مهم این بخش دانست.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #مرودشت #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798520857.2153797,
-    "vip": false,
-    "sig": "album:4e96a3297e458132511a13677c29169e"
   }
 ]
