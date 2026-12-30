@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_fa76d87c26.jpg"
+    ],
+    "caption": "",
+    "time": 1798655259.3716495,
+    "vip": false,
+    "sig": "story_photo:fa76d87c26c10cf51880c3b5e5452571"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_1109cfd77c.jpg"
     ],
     "caption": "",
@@ -1619,16 +1629,6 @@
     "sig": "story_video:b28e5e1065f19ee086a5096c1c2095ff"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6bd6bcfc20.jpg"
-    ],
-    "caption": "",
-    "time": 1798525318.6048365,
-    "vip": false,
-    "sig": "story_photo:6bd6bcfc205c4a0e334029a2f88d57b0"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_df8a2e13e2.jpg"
@@ -2082,15 +2082,5 @@
     "time": 1798527406.418664,
     "vip": false,
     "sig": "album:cb9db7a886dc68df732079c8198a50c9"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_a641188c06.jpg"
-    ],
-    "caption": "⭕️ تمام کارکنان ادارات فارس، فردا نهم دی؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nمعاون استاندار فارس از دورکاری تمام کارکنان دستگاه‌های اجرایی استان در روز چهارشنبه نهم دی ماه خبر داد .\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798525320.6896963,
-    "vip": false,
-    "sig": "photo:a641188c066609da002b33b26c94c9ad"
   }
 ]
