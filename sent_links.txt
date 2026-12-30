@@ -1,5 +1,3 @@
-id:1098254
-hamshahrionline.ir/news/1098261/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d8%ae%d8%a7%d9%84%da%a9%d9%88%d8%a8%db%8c-%d9%87%d8%a7%db%8c-%d9%81%d8%a7%d8%b1%d8%b3%db%8c-%d8%af%d8%b1-%d8%b2%d9%86%d8%af%d8%a7%d9%86-%d9%87%d8%a7%db%8c-%d8%ac%d9%86%d9%88%d8%a8-%d8%ba%d8%b1%d8%a8%db%8c-%d8%a2%d9%85%d8%b1%db%8c%da%a9%d8%a7-%d9%be%d8%b4%d8%aa
 irib-news.ir/fa/news/6004530/خانه-به-خانه-برای-پاسداری-از-انرژی
 id:6004530
 id:1098339
@@ -1198,3 +1196,5 @@ id:6006934
 iribnews.ir/fa/news/6006934/وضعیت-آب-و-هوای-کشور-1405-10-09
 isna.ir/news/1405100905496/%d8%a7%d8%b2-%d8%af%d8%b3%d8%aa%da%af%db%8c%d8%b1%db%8c-%d8%b3%d8%a7%d8%b1%d9%82-%d8%af%d8%b1%d9%88%d9%86-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d9%87%d8%a7%db%8c-%d8%b4%db%8c%d8%b1%d8%a7%d8%b2-%d8%aa%d8%a7-%d8%aa%d9%88%d9%82%d9%81-%da%a9%d8%a7%d8%b1-%d8%b3%d8%a7%d8%b1%d9%82-%d9%85%d8%b3%d9%84%d8%ad
 id:140510090549
+id:7057636
+mehrnews.com/news/7057636/%d9%81%da%a9%d8%aa-%da%86%da%a9-%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1%db%8c-%da%a9%d9%87-%db%b7-%d8%af%db%8c-%db%b1%db%b4%db%b0%db%b5-%d8%aa%da%a9%d8%b0%db%8c%d8%a8-%d8%b4%d8%af%d9%86%d8%af
