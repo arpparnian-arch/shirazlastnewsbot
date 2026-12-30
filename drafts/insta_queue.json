@@ -209,14 +209,14 @@
     "sig": "reel:efab82333d97669bbde6ae6901c14388"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_b3180437dd.mp4"
+      "drafts/ready_story_photo_35e8aca31e.jpg"
     ],
-    "caption": "⭕️ شعار انتخاباتی ترامپ این بود که جنگ‌ها؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nسارا متیوز، معاون مطبوعاتی سابق ترامپ در گفتگو با شبکه خبری MSNOW: 🔸ترامپ با وجود اینکه با وعده «جنگ‌های جدیدی نخواهد داشت» انتخاب شد، این قول را در مورد ایر.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798531461.7429552,
+    "caption": "",
+    "time": 1798661401.880058,
     "vip": false,
-    "sig": "reel:b3180437dd0529b1035b90f93fd24ac2"
+    "sig": "story_photo:35e8aca31ebdf485060d9202a788c22d"
   },
   {
     "type": "story_photo",
@@ -1519,96 +1519,6 @@
     "sig": "story_photo:0d06fc704268712aa53833afe530406b"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_437b34907a.jpg"
-    ],
-    "caption": "",
-    "time": 1798531757.9841619,
-    "vip": false,
-    "sig": "story_photo:437b34907aa931432b9fd4e4973f2877"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_b3180437dd.mp4"
-    ],
-    "caption": "",
-    "time": 1798531465.5224264,
-    "vip": false,
-    "sig": "story_video:b3180437dd0529b1035b90f93fd24ac2"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_69b5ae6adc.jpg"
-    ],
-    "caption": "",
-    "time": 1798531043.3166592,
-    "vip": false,
-    "sig": "story_photo:69b5ae6adc1d42091e93633b1f2474da"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_2b10a3faf6.jpg"
-    ],
-    "caption": "",
-    "time": 1798530639.7431953,
-    "vip": false,
-    "sig": "story_photo:2b10a3faf68503c3c63c1cd8f02858f2"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5a7994aa0c.jpg"
-    ],
-    "caption": "",
-    "time": 1798530268.4788256,
-    "vip": false,
-    "sig": "story_photo:5a7994aa0cb523570fa3080ea18ed124"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_244a87884a.jpg"
-    ],
-    "caption": "",
-    "time": 1798529893.773149,
-    "vip": false,
-    "sig": "story_photo:244a87884a8e06b2eea5357914bfc56a"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_36b4f2ed07.jpg"
-    ],
-    "caption": "",
-    "time": 1798529251.516791,
-    "vip": false,
-    "sig": "story_photo:36b4f2ed075585bddaa64b547426f3de"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_92c9120064.jpg"
-    ],
-    "caption": "",
-    "time": 1798528880.274878,
-    "vip": false,
-    "sig": "story_photo:92c9120064d1ebafbff364de95280973"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f47b911675.jpg"
-    ],
-    "caption": "",
-    "time": 1798528509.4377813,
-    "vip": false,
-    "sig": "story_photo:f47b911675ae0b202d34ab701e0a8638"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_67ceb28d61_0.jpg",
@@ -2041,26 +1951,5 @@
     "time": 1798533856.6901093,
     "vip": false,
     "sig": "album:99a182b2f73f043d3ce2414e0c7c8489"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_751523e1d3.jpg"
-    ],
-    "caption": "⭕️ آغاز روند تشکیل تشکل حرفه‌ای صنایع‌دستی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون صنایع‌دستی اداره‌کل میراث فرهنگی، صنایع دستی و گردشگری استان فارس از آغاز روند تشکیل تشکل حرفه‌ای صنایع‌دستی و هنرهای سنتی استان با مشارکت نزدیک به هزار نفر از صنعتگران، هنرمندان و فعالان این حوزه خبر داد و گفت: مقدمات برگزاری مجمع عمومی و انتخابات هیئت‌مدیره این تشکل در حال انجام است و پیش‌بینی می‌شود انتخابات تا پایان دی‌ماه برگزار شود.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #گردشگری",
-    "time": 1798531759.8542738,
-    "vip": false,
-    "sig": "photo:751523e1d373612448e9943fe1648d80"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_e7deb6412e_0.jpg",
-      "drafts/ready_album_e7deb6412e_1.jpg"
-    ],
-    "caption": "⭕️ مدیرکل ورزش و جوانان فارس: سرانه ورزشی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیرکل ورزش و جوانان فارس با بیان اینکه سرانه ورزشی شیراز نسبت به سایر شهرستان‌های استان پایین‌تر است، از آمادگی این اداره کل برای همکاری با مجموعه ورزشی مخابرات شیراز خبر داد و گفت: هر مجموعه‌ای که ورزش در آن جریان داشته باشد، در حوزه مسئولیت ما قرار دارد و برای حمایت و همکاری با آن ورود می‌کنیم.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #فوتبال #خبر_شیراز",
-    "time": 1798529253.6743839,
-    "vip": false,
-    "sig": "album:e7deb6412ed3a5aacb71595ad4362735"
   }
 ]
