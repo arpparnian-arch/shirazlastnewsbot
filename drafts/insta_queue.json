@@ -221,6 +221,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_cb7eb4a346.jpg"
+    ],
+    "caption": "",
+    "time": 1798657761.371757,
+    "vip": false,
+    "sig": "story_photo:cb7eb4a34609c6f04afe85b228dbd6c7"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_e48f8b923a.jpg"
     ],
     "caption": "",
@@ -1599,36 +1609,6 @@
     "sig": "story_photo:f47b911675ae0b202d34ab701e0a8638"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_d611c8ea2b.jpg"
-    ],
-    "caption": "",
-    "time": 1798528137.5680702,
-    "vip": false,
-    "sig": "story_photo:d611c8ea2be561443c475ce688b59644"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_6b164ad045.jpg"
-    ],
-    "caption": "",
-    "time": 1798527772.3326325,
-    "vip": false,
-    "sig": "story_photo:6b164ad0459a84c507ec51d983076317"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_491829cfed.jpg"
-    ],
-    "caption": "",
-    "time": 1798527404.316597,
-    "vip": false,
-    "sig": "story_photo:491829cfed3979501b7d1777de15e3af"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_67ceb28d61_0.jpg",
@@ -2082,16 +2062,5 @@
     "time": 1798529253.6743839,
     "vip": false,
     "sig": "album:e7deb6412ed3a5aacb71595ad4362735"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_cb9db7a886_0.jpg",
-      "drafts/ready_album_cb9db7a886_1.jpg"
-    ],
-    "caption": "⭕️ آینده شیراز روی کاغذ؛ باغات و روستاها؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز-طرح جامع شیراز پس از پنج سال مطالعه همچنان با چالش‌هایی درباره الحاق روستاها، حفظ باغات و تأمین منابع مالی مواجه است؛ چالش‌هایی که آینده توسعه کلان‌شهر را تحت تأثیر قرار می‌دهد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798527406.418664,
-    "vip": false,
-    "sig": "album:cb9db7a886dc68df732079c8198a50c9"
   }
 ]
