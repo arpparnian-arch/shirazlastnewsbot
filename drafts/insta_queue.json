@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_39b901803b.jpg"
+    ],
+    "caption": "",
+    "time": 1798613452.4198523,
+    "vip": false,
+    "sig": "story_photo:39b901803ba1e80349a31793211ae892"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_328cebef5a.jpg"
     ],
     "caption": "",
@@ -1139,26 +1149,6 @@
     "sig": "story_photo:6a3b06f1eb6f2664773847d307d9ac0e"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f859916844.jpg"
-    ],
-    "caption": "",
-    "time": 1798483848.8621368,
-    "vip": false,
-    "sig": "story_photo:f859916844b16ee85c2e6feb75757431"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_f036dc112c.jpg"
-    ],
-    "caption": "",
-    "time": 1798483476.189608,
-    "vip": false,
-    "sig": "story_photo:f036dc112caa0a9f65f3a7ecf3f67bb1"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_d0b1d8200e_0.jpg",
@@ -1474,16 +1464,5 @@
     "time": 1798487835.528251,
     "vip": false,
     "sig": "photo:ee046cd18beeb39ae55a5f14cc057d80"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_ced63ac6fb_0.jpg",
-      "drafts/ready_album_ced63ac6fb_1.jpg"
-    ],
-    "caption": "⭕️ شیراز باید میزبان جهانی شاعران قرآن‌سرای جهان شود؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- معاون قرآن و عترت وزیر فرهنگ و ارشاد اسلامی با تأکید بر ظرفیت‌های ادبی شیراز، گفت: جشنواره ملی شعر آیات در دوره‌های آینده با حضور شاعران کشورهای مختلف به‌صورت بین‌المللی برگزار شود.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1798483851.0380352,
-    "vip": false,
-    "sig": "album:ced63ac6fbb49a57ac51e68aec5b08bc"
   }
 ]
