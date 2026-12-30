@@ -1,7 +1,3 @@
-id:1512381
-id:1098386
-hamshahrionline.ir/news/1098386/%d8%ad%d8%b6%d9%88%d8%b1-%d8%b4%d8%a8%d8%a7%d9%86%d9%87-%db%b2%d8%ae%d8%b1%d8%b3-%d9%82%d9%87%d9%88%d9%87-%d8%a7%db%8c-%d8%af%d8%b1-%db%8c%da%a9%db%8c-%d8%a7%d8%b2-%d8%b1%d9%88%d8%b3%d8%aa%d8%a7%d9%87%d8%a7%db%8c-%d8%a7%d9%84%d8%a8%d8%b1%d8%b2-%d9%88%db%8c%d8%af%d8%a6%d9%88
-irib-news.ir/fa/news/6004953/بودجه-نقشه-راه-آینده-و-بهبود-معیشت-مردم
 id:6004953
 irib-news.ir/fa/news/6004951/دعوت-6-ورزشکار-از-فارس-به-اردوی-تیم-ملی-زورخانه-ای-جوانان
 id:6004951
@@ -1198,3 +1194,7 @@ hamshahrionline.ir/news/1098708/%d9%85%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d8%aa%d8%b
 id:1098708
 iribnews.ir/fa/news/6007635/رونق-صنعت-با-تولید-بدون-کارخانه
 id:6007635
+hamshahrionline.ir/news/1099365/%da%86%d8%b1%d8%a7-%d9%85%d8%b1%d8%ba-%d9%87%d8%a7%db%8c-%da%86%d8%a7%d9%82-%d8%a7%d8%b2-%d8%a8%d8%a7%d8%b2%d8%a7%d8%b1-%d8%a7%d8%ae%d8%b1%d8%a7%d8%ac-%d8%b4%d8%af%d9%86%d8%af
+hamshahrionline.ir/news/1099367/%d8%ad%d9%85%d9%84%d9%87-%d8%aa%d8%b1%d9%88%d8%b1%db%8c%d8%b3%d8%aa%db%8c-%d8%a8%d9%87-%d8%ae%d9%88%d8%af%d8%b1%d9%88-%d9%be%d9%84%db%8c%d8%b3-%db%b5-%d9%85%d8%a3%d9%85%d9%88%d8%b1-%da%a9%d8%b4%d8%aa%d9%87-%d8%b4%d8%af%d9%86%d8%af
+id:1099365
+id:1099367
