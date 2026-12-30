@@ -159,14 +159,14 @@
     "sig": "reel:18a93c5b134411dc98a632034f276064"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_8a86a6f7dd.mp4"
+      "drafts/ready_story_photo_328cebef5a.jpg"
     ],
-    "caption": "⭕️ ضربه به کوبا بهانه ترامپ برای پیروزی نمادین؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\n🔸کارشناس الجزیره معتقد است که تحرکات ترامپ در این زمینه در پی بازشکل‌دهی محیط سیاسی و استراتژیک منطقه است.🔸 او تأکید می‌کند که آمریکا نسبت به هرگونه توان نظا.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#سیاست #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798483154.6055577,
+    "caption": "",
+    "time": 1798613052.7541046,
     "vip": false,
-    "sig": "reel:8a86a6f7dd19728bb99d1fec46dd2ede"
+    "sig": "story_photo:328cebef5ad65b01b9791753b3c42cf4"
   },
   {
     "type": "story_video",
@@ -1157,16 +1157,6 @@
     "time": 1798483476.189608,
     "vip": false,
     "sig": "story_photo:f036dc112caa0a9f65f3a7ecf3f67bb1"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_8a86a6f7dd.mp4"
-    ],
-    "caption": "",
-    "time": 1798483158.8238149,
-    "vip": false,
-    "sig": "story_video:8a86a6f7dd19728bb99d1fec46dd2ede"
   },
   {
     "type": "photo",
