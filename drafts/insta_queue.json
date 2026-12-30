@@ -219,14 +219,14 @@
     "sig": "reel:b3180437dd0529b1035b90f93fd24ac2"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_b28e5e1065.mp4"
+      "drafts/ready_story_photo_e48f8b923a.jpg"
     ],
-    "caption": "⭕️ طرح توسعه انرژی خورشیدی در مدارس؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nبا هدف کاهش هزینه‌ها و مدیریت مصرف انرژی طرح توسعه انرژی خورشیدی در مدارس استان در حال اجراست. به طوریکه از مجموع ۴۰۰ پنل پیش‌بینی‌شده، تاکنون ۱۰۰ پنل نصب و راه‌اندازی شده است.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#تعطیلی_مدارس #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798526341.0400996,
+    "caption": "",
+    "time": 1798656647.5742128,
     "vip": false,
-    "sig": "reel:b28e5e1065f19ee086a5096c1c2095ff"
+    "sig": "story_photo:e48f8b923a7c8a6cd62e4e10e71b7964"
   },
   {
     "type": "story_video",
@@ -1627,26 +1627,6 @@
     "time": 1798527404.316597,
     "vip": false,
     "sig": "story_photo:491829cfed3979501b7d1777de15e3af"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_86474e627f.jpg"
-    ],
-    "caption": "",
-    "time": 1798527024.2447593,
-    "vip": false,
-    "sig": "story_photo:86474e627f03e0a08f243acde1cba380"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_b28e5e1065.mp4"
-    ],
-    "caption": "",
-    "time": 1798526344.851894,
-    "vip": false,
-    "sig": "story_video:b28e5e1065f19ee086a5096c1c2095ff"
   },
   {
     "type": "photo",
