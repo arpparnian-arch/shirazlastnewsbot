@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_c04c02c73c.jpg"
+    ],
+    "caption": "",
+    "time": 1798701705.9667106,
+    "vip": false,
+    "sig": "story_photo:c04c02c73ca201a2bed3010cdb820c3c"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_0278a18079.jpg"
     ],
     "caption": "",
@@ -1059,16 +1069,6 @@
     "sig": "story_photo:7434dbce5c6ae3fb08cc56a2cd8b46c1"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_613bcb85b6.jpg"
-    ],
-    "caption": "",
-    "time": 1798571736.5453558,
-    "vip": false,
-    "sig": "story_photo:613bcb85b62e393e3d1cc7a09b41cf34"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_5c8c587158_0.jpg",
@@ -1381,16 +1381,5 @@
     "time": 1798573892.2525105,
     "vip": false,
     "sig": "photo:8e459d4a3637ef6ab7d0647342ce52ca"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_b1d2af0e0f_0.jpg",
-      "drafts/ready_album_b1d2af0e0f_1.jpg"
-    ],
-    "caption": "⭕️ اجرای طرح «کاپ» در شیراز برای پایش؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس کمیسیون خدمات شهری شورای شهر شیراز از تدوین سازوکار طرح «کاپ» با بهره‌گیری از توان کارشناسان آتش‌نشانی برای نظارت دوره‌ای بر تأسیسات ایمنی ساختمان‌ها پس از صدور پایان‌کار خبر داد.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #هواشناسی #خبر_شیراز",
-    "time": 1798571738.440613,
-    "vip": false,
-    "sig": "album:b1d2af0e0f0fcb1b8e15ed9d57a7a0e1"
   }
 ]
