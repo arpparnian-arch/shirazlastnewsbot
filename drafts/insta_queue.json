@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_9f01d96fcb.jpg"
+    ],
+    "caption": "",
+    "time": 1798703781.5395284,
+    "vip": false,
+    "sig": "story_photo:9f01d96fcbed80238a3752086e8bf85b"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_e36c7f86a4.jpg"
     ],
     "caption": "",
@@ -1079,16 +1089,6 @@
     "sig": "story_photo:83fe6f626c60aadc45dfb10c1cd5374d"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7434dbce5c.jpg"
-    ],
-    "caption": "",
-    "time": 1798573890.0241714,
-    "vip": false,
-    "sig": "story_photo:7434dbce5c6ae3fb08cc56a2cd8b46c1"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_6c2dc02340_0.jpg",
@@ -1402,15 +1402,5 @@
     "time": 1798576172.3300421,
     "vip": false,
     "sig": "photo:69e4c1731a2f97e9b997d503b93a1d0c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_8e459d4a36.jpg"
-    ],
-    "caption": "⭕️ عشایر نگهبانان اصیل طبیعت و پشتوانه امنیت کشورند؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nفرمانده انتظامی استان فارس در دیدار با جمعی از مدیران و معتمدین ایلات و طوایف، عشایر را مردمی انقلابی و همیار پلیس در حفظ نظم و امنیت برشمرد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1798573892.2525105,
-    "vip": false,
-    "sig": "photo:8e459d4a3637ef6ab7d0647342ce52ca"
   }
 ]
