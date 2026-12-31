@@ -171,6 +171,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_4a14544f49.jpg"
+    ],
+    "caption": "",
+    "time": 1798706666.614586,
+    "vip": false,
+    "sig": "story_photo:4a14544f49211d032f27413e68050b3f"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_24a76d986b.jpg"
     ],
     "caption": "",
@@ -1109,16 +1119,6 @@
     "sig": "story_photo:226c49376717fd8b9b4a237b5352d2ae"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c06c8c13b4.jpg"
-    ],
-    "caption": "",
-    "time": 1798576169.8912947,
-    "vip": false,
-    "sig": "story_photo:c06c8c13b4c7fe33702b2017ddd2a621"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_e1408fdf99.jpg"
@@ -1442,15 +1442,5 @@
     "time": 1798605876.3715296,
     "vip": false,
     "sig": "album:c2f767b3c5015146337c08fdd80af8b0"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_69e4c1731a.jpg"
-    ],
-    "caption": "⭕️ دشمنان در محاسبات خود درباره ملت ایران؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیروان_ رئیس سازمان عقیدتی سیاسی فراجا با تأکید بر ایستادگی ملت ایران در برابر دشمنان گفت: تصور شکست ملت ایران از سوی استکبار جهانی، ناشی از نادیده گرفتن مقاومت و پایبندی مردم به انقلاب است.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1798576172.3300421,
-    "vip": false,
-    "sig": "photo:69e4c1731a2f97e9b997d503b93a1d0c"
   }
 ]
