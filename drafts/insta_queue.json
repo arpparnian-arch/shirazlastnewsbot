@@ -159,14 +159,14 @@
     "sig": "reel:fe890e22e2b980c69944ccc786bb85b9"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_95287a6854.mp4"
+      "drafts/ready_story_photo_9d7bb7d904.jpg"
     ],
-    "caption": "⭕️ ششمین جشنواره کارمند تراز مکتب شهید حاج؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nششمین جشنواره کارمند تراز مکتب حاج قاسم سلیمانی است که با هدف برجسته‌سازی و تبیین ویژگی‌های شخصیتی این سردار بزرگ مقاومت برگزار شد.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798558789.2643583,
+    "caption": "",
+    "time": 1798688679.9050632,
     "vip": false,
-    "sig": "reel:95287a6854f101369f1bcb5a995a20fb"
+    "sig": "story_photo:9d7bb7d9043ba75e5ec5632113409a6d"
   },
   {
     "type": "story_photo",
@@ -1027,16 +1027,6 @@
     "time": 1798559812.751304,
     "vip": false,
     "sig": "story_photo:ad65af2ae911c83cc96b8dca0497bd0b"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_95287a6854.mp4"
-    ],
-    "caption": "",
-    "time": 1798558793.710701,
-    "vip": false,
-    "sig": "story_video:95287a6854f101369f1bcb5a995a20fb"
   },
   {
     "type": "photo",
