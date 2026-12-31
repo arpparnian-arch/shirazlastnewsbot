@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_f80579a362.jpg"
+    ],
+    "caption": "",
+    "time": 1798700196.790602,
+    "vip": false,
+    "sig": "story_photo:f80579a362720fb8ee00e8f27c54c568"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_e3e0b8f5a4.jpg"
     ],
     "caption": "",
@@ -1059,16 +1069,6 @@
     "sig": "story_photo:14666ff8853b6ac7e8ca95dad1ccd96a"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_cedfd3fff3.jpg"
-    ],
-    "caption": "",
-    "time": 1798570243.0888112,
-    "vip": false,
-    "sig": "story_photo:cedfd3fff31e270678c45e04c21a76f6"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_5c8c587158_0.jpg",
@@ -1392,16 +1392,5 @@
     "time": 1798571738.440613,
     "vip": false,
     "sig": "album:b1d2af0e0f0fcb1b8e15ed9d57a7a0e1"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_ce8759873f_0.jpg",
-      "drafts/ready_album_ce8759873f_1.jpg"
-    ],
-    "caption": "⭕️ نظارت پنهان و آشکار بر بازار؛ تغییری که از همین حالا باعث شده... (جزئیات در کپشن 👇)\n\nمعاون هماهنگی امور اقتصادی استانداری فارس از اجرای برنامه سه‌ماهه نظارت‌های پنهان و آشکار بر بازار تا پایان سال خبر داد و گفت: افزایش هزینه‌های تولید و شرایط اقتصادی کشور، مجوزی برای گران‌فروشی نیست و با واحدهای صنفی و اقتصادی متخلف که حقوق مصرف‌کنندگان را تضییع کنند، برخورد قانونی می‌شود.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #اقتصاد #خبر_شیراز",
-    "time": 1798570246.6939633,
-    "vip": false,
-    "sig": "album:ce8759873f099bacee409976b6e5de03"
   }
 ]
