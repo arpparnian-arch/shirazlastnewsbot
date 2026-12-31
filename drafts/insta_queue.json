@@ -159,14 +159,14 @@
     "sig": "reel:240004fc13c388ba273a81fd84b64829"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_eabdffd256.mp4"
+      "drafts/ready_story_photo_9dade6595e.jpg"
     ],
-    "caption": "⭕️ از تاریخ فتنه تا سپیده دم بصیرت؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمراسم گرامیداشت یوم الله ۹ دی، روز بصیرت و میثاق امت با ولایت فردا در سراسر کشور برگزار می‌شود.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798569585.032701,
+    "caption": "",
+    "time": 1798699456.2591166,
     "vip": false,
-    "sig": "reel:eabdffd256f619d92eb09df79615b999"
+    "sig": "story_photo:9dade6595e652885d548be9612da873f"
   },
   {
     "type": "story_video",
@@ -1057,16 +1057,6 @@
     "time": 1798570243.0888112,
     "vip": false,
     "sig": "story_photo:cedfd3fff31e270678c45e04c21a76f6"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_eabdffd256.mp4"
-    ],
-    "caption": "",
-    "time": 1798569589.3122432,
-    "vip": false,
-    "sig": "story_video:eabdffd256f619d92eb09df79615b999"
   },
   {
     "type": "photo",
