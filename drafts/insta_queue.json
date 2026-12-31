@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_0aaeb831e2.jpg"
+    ],
+    "caption": "",
+    "time": 1798690201.0968246,
+    "vip": false,
+    "sig": "story_photo:0aaeb831e2039aa6e6ac67ede6951127"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_5ec17533f0.jpg"
     ],
     "caption": "",
@@ -1019,26 +1029,6 @@
     "sig": "story_photo:de643c11b43fd2f417b909d7a3f91e59"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_dd6e7f9596.jpg"
-    ],
-    "caption": "",
-    "time": 1798560551.5129478,
-    "vip": false,
-    "sig": "story_photo:dd6e7f9596cb2b31060cccc827fea764"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ad65af2ae9.jpg"
-    ],
-    "caption": "",
-    "time": 1798559812.751304,
-    "vip": false,
-    "sig": "story_photo:ad65af2ae911c83cc96b8dca0497bd0b"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_761fc6d85e.jpg"
@@ -1353,15 +1343,5 @@
     "time": 1798564254.4438252,
     "vip": false,
     "sig": "album:4570fdbee163bb5871c1942b4d5633e8"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_092ee70286.jpg"
-    ],
-    "caption": "⭕️ فارس می‌تواند به قطب ملی حفظ قرآن؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمعاون وزیر فرهنگ و ارشاد اسلامی در امور قرآن و عترت با اشاره به ظرفیت‌های قرآنی استان فارس، از بررسی سند پیشنهادی این استان برای تبدیل شدن به قطب ملی حفظ قرآن کریم در ستاد راهبری حفظ قرآن کشور خبر داد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #سیاست #خبر_شیراز",
-    "time": 1798559815.1949022,
-    "vip": false,
-    "sig": "photo:092ee702864372f8b53963076ff865e9"
   }
 ]
