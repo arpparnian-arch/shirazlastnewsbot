@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_651f26e634.jpg"
+    ],
+    "caption": "",
+    "time": 1798784176.877556,
+    "vip": false,
+    "sig": "story_photo:651f26e6349895c8536445845fddcf40"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_272cab6bd3.jpg"
     ],
     "caption": "",
@@ -979,16 +989,6 @@
     "sig": "story_photo:1109cfd77c19172c4d1a9f9f1ff145e3"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_fa473ad5c0.jpg"
-    ],
-    "caption": "",
-    "time": 1798654524.9199853,
-    "vip": false,
-    "sig": "story_photo:fa473ad5c098cfb292ed38ce931db3c3"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_c3dcd865c1.jpg"
@@ -1291,15 +1291,5 @@
     "time": 1798656649.6388586,
     "vip": false,
     "sig": "album:67ceb28d61993a6d721f2603ace6d998"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_df8a2e13e2.jpg"
-    ],
-    "caption": "⭕️ بزرگداشت حماسه ۹ دی در شیراز؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمراسم بزرگداشت حماسه ۹ دی، شامگاه چهارشنبه با حضور اقشار مختلف مردم در بلوار معالی‌آباد شیراز برگزار شد؛ اجتماعی که در آن بر ضرورت بصیرت، ولایت‌مداری، حفظ وحدت و انسجام ملی و ایستادگی در برابر توطئه‌های دشمنان تأکید شد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایسنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798654527.052644,
-    "vip": false,
-    "sig": "photo:df8a2e13e2037e2122ccc31f990a60fd"
   }
 ]
