@@ -209,14 +209,14 @@
     "sig": "reel:e25c2a0a2bc21edcefae7f470d6f8cf6"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_d7f37a2d88.mp4"
+      "drafts/ready_story_photo_5e4d3c65d4.jpg"
     ],
-    "caption": "⭕️ هشدار گالووی به ترامپ؛ جنگ با کوبا؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nجورج گالووی، مجری برنامه MOATS: 🔸جنگ با کوبا به سرعت به همان اندازه نامحبوب و از نظر انتخاباتی برای دونالد ترامپ و حزبش فاجعه بار خواهد شد که حمله غافلگیرانه.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری دانشجو\n#خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798693459.047704,
+    "caption": "",
+    "time": 1798823466.5943668,
     "vip": false,
-    "sig": "reel:d7f37a2d885f45736622bafc8978ad98"
+    "sig": "story_photo:5e4d3c65d48061d35745c51d6328cee4"
   },
   {
     "type": "story_photo",
@@ -1229,36 +1229,6 @@
     "sig": "story_photo:315c2285bd4c7e98033bb4535d1efead"
   },
   {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_d7f37a2d88.mp4"
-    ],
-    "caption": "",
-    "time": 1798693462.2914245,
-    "vip": false,
-    "sig": "story_video:d7f37a2d885f45736622bafc8978ad98"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_b38a61ae29.jpg"
-    ],
-    "caption": "",
-    "time": 1798691897.6605587,
-    "vip": false,
-    "sig": "story_photo:b38a61ae29eede4f283e6ec9b7a52604"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_0aaeb831e2.jpg"
-    ],
-    "caption": "",
-    "time": 1798690201.0968246,
-    "vip": false,
-    "sig": "story_photo:0aaeb831e2039aa6e6ac67ede6951127"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_3f5822d389.jpg"
@@ -1626,15 +1596,5 @@
     "time": 1798695503.6659458,
     "vip": false,
     "sig": "photo:6f8e991bc547d36adf2a39814b6e6e5c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_a2b76c2650.jpg"
-    ],
-    "caption": "⭕️ اعلام محدودیت‌های تردد برای مراسم 9 دی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nرئیس پلیس راهور فارس از انسداد بلوار دکتر شریعتی از ساعت 14 امروز خبر داد.\n\n💬 به نظر شما برای ریشه‌کن شدن این اتفاقات، برخوردهای شدیدتر قضایی مؤثرتره یا ریشه‌یابی اقتصادی؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #استان_فارس #اخبار_شیراز #پلیس #خبر_شیراز",
-    "time": 1798690203.1123445,
-    "vip": false,
-    "sig": "photo:a2b76c265023494500bd746b9ee524ee"
   }
 ]
