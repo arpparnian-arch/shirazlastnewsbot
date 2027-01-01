@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_61012149ee.jpg"
+    ],
+    "caption": "",
+    "time": 1798786613.8163934,
+    "vip": false,
+    "sig": "story_photo:61012149ee82d804f282929255225aa6"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_f938169e22.jpg"
     ],
     "caption": "",
@@ -989,16 +999,6 @@
     "sig": "story_photo:cb7eb4a34609c6f04afe85b228dbd6c7"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e48f8b923a.jpg"
-    ],
-    "caption": "",
-    "time": 1798656647.5742128,
-    "vip": false,
-    "sig": "story_photo:e48f8b923a7c8a6cd62e4e10e71b7964"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_abdaeed5a7_0.jpg",
@@ -1301,16 +1301,5 @@
     "time": 1798661404.4905884,
     "vip": false,
     "sig": "photo:7c6880434fb7c7d2c880c5cb8f9f0c4b"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_67ceb28d61_0.jpg",
-      "drafts/ready_album_67ceb28d61_1.jpg"
-    ],
-    "caption": "⭕️ کشت خاکشیر راهی به سوی آب کمتر؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nمدیر جهاد کشاورزی کازرون از کشت خاکشیر با نیاز آبی پایین و بهبود درآمد بهره‌برداران در این شهرستان خبر داد.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: تحریریه آخرین خبرهای شیراز\n#شیراز #کازرون #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798656649.6388586,
-    "vip": false,
-    "sig": "album:67ceb28d61993a6d721f2603ace6d998"
   }
 ]
