@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_0e1001a3bb.jpg"
+    ],
+    "caption": "",
+    "time": 1798829543.1057107,
+    "vip": false,
+    "sig": "story_photo:0e1001a3bbcdf254357db4176e09155f"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_819e4aee46.jpg"
     ],
     "caption": "",
@@ -1209,16 +1219,6 @@
     "sig": "story_photo:f80579a362720fb8ee00e8f27c54c568"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_e3e0b8f5a4.jpg"
-    ],
-    "caption": "",
-    "time": 1798699823.3929253,
-    "vip": false,
-    "sig": "story_photo:e3e0b8f5a4f486393e9a2c17adbe1450"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_97b7346080_0.jpg",
@@ -1597,16 +1597,5 @@
     "time": 1798701707.6501832,
     "vip": false,
     "sig": "album:6c2dc02340c0cf0c3c21b5a9317e83e9"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_5c8c587158_0.jpg",
-      "drafts/ready_album_5c8c587158_1.jpg"
-    ],
-    "caption": "⭕️ جبهه علمی و نظامی دو میدان متفاوت؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nشیراز- عضو شورای عالی انقلاب فرهنگی گفت: جبهه علمی و نظامی ابزارهای متفاوتی دارند، اما هر دو برای صیانت از هویت، استقلال و اقتدار تمدنی انقلاب اسلامی ضروری هستند.\n\n💬 به نظرتون ستاره یا مقصر اصلی این ماجرا چه کسیه؟ نتیجه رو چطور پیش‌بینی می‌کنید؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #استان_فارس #اخبار_شیراز #استقلال #خبر_شیراز",
-    "time": 1798699825.174242,
-    "vip": false,
-    "sig": "album:5c8c5871588c0c503b65c5cc9540e35c"
   }
 ]
