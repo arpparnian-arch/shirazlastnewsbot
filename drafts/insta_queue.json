@@ -161,6 +161,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_bc1e88be42.jpg"
+    ],
+    "caption": "",
+    "time": 1798778308.3534942,
+    "vip": false,
+    "sig": "story_photo:bc1e88be42d567db8b0f2954ae7a22df"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_f807082c7e.jpg"
     ],
     "caption": "",
@@ -959,16 +969,6 @@
     "sig": "story_photo:970cf58bf68ef20b4a40ad28d773c973"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_7a9df18d5c.jpg"
-    ],
-    "caption": "",
-    "time": 1798647753.6075046,
-    "vip": false,
-    "sig": "story_photo:7a9df18d5c22d3f2cbd8fb01db5dd61d"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_310ace1891.jpg"
@@ -1282,15 +1282,5 @@
     "time": 1798649121.0064409,
     "vip": false,
     "sig": "album:ec186771b2e89e3f0388ba95907d5dbd"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_f7df291e47.jpg"
-    ],
-    "caption": "⭕️ عطر تند ماهی‌دودی | تصاویری دیدنی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nپیش از ظهور یخچال‌ها و صنعت انجماد، آتش و دود نگهبانان صید صیادان در کرانه‌های خزر بودند؛ تدبیری دیرینه که نه‌تنها ماهی‌ها را از فساد حفظ می‌کرد، بلکه هویت و طعمی ماندگار به فرهنگ غذایی شمال ایران بخشید.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#شیراز #فسا #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798647756.205601,
-    "vip": false,
-    "sig": "photo:f7df291e47c017de3b6398b52b09288a"
   }
 ]
