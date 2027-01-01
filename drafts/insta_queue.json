@@ -211,6 +211,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_e89a26a36e.jpg"
+    ],
+    "caption": "",
+    "time": 1798825169.7456965,
+    "vip": false,
+    "sig": "story_photo:e89a26a36ee1785da606a8cd2b1cb2f0"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_675e867e27.jpg"
     ],
     "caption": "",
@@ -1229,16 +1239,6 @@
     "sig": "story_photo:69994c2f813d4b533cc1f54039710e2c"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_315c2285bd.jpg"
-    ],
-    "caption": "",
-    "time": 1798695501.2067833,
-    "vip": false,
-    "sig": "story_photo:315c2285bd4c7e98033bb4535d1efead"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_c3f7d81afc_0.jpg",
@@ -1607,15 +1607,5 @@
     "time": 1798697754.163809,
     "vip": false,
     "sig": "photo:4452465c185d212d947fb97304e6470c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_6f8e991bc5.jpg"
-    ],
-    "caption": "⭕️ نورآباد و رستم رکورددار بارش‌های اخیر فارس شدند؛ تصمیمی که همه را غافلگیر کرد و قرار است... (جزئیات در کپشن 👇)\n\nشیراز-با فعالیت سامانه بارشی اخیر در فارس، نورآباد ممسنی با ۱۳.۶ میلی‌متر و رستم با ۱۳ میلی‌متر بیشترین بارش را ثبت کردند و میانگین بارندگی سامانه در استان به ۲.۸ میلی‌متر رسید.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری مهر\n#شیراز #ممسنی #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798695503.6659458,
-    "vip": false,
-    "sig": "photo:6f8e991bc547d36adf2a39814b6e6e5c"
   }
 ]
