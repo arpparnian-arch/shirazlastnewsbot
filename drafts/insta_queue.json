@@ -209,14 +209,14 @@
     "sig": "reel:a43dc133f39807f7e5e5ae3e135c920d"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_e25c2a0a2b.mp4"
+      "drafts/ready_story_photo_770b355223.jpg"
     ],
-    "caption": "⭕️ گامی بلند در درمان بیماری‌های قلبی؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nنوسازی تجهیزات اسکن قلب در بیمارستان شهید رجایی، بهره برداری از سه دستگاه تصویربرداری هسته‌ای جدید درمانی با فناوری بالا که به کمک درمان و آموزش در این بیمارستان آمده است.\n\n💬 واکنش شما به این خبر چیه؟ به نظرتون مقصر کیه و نتیجه این ماجرا چی می‌شه؟\n\n🔥 فوری‌ترین ویدیوهای خبری ایران در ریلزها + پوشش لحظه‌ای شیراز در استوری‌ها؛ همین الان فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#تعطیلی_مدارس #سلامت #خبر_فوری #اخبار_ایران #ایران #اخبار_روز",
-    "time": 1798699137.027082,
+    "caption": "",
+    "time": 1798828759.7181497,
     "vip": false,
-    "sig": "reel:e25c2a0a2bc21edcefae7f470d6f8cf6"
+    "sig": "story_photo:770b355223b7fc9a49f1687de781daf1"
   },
   {
     "type": "story_photo",
@@ -1219,46 +1219,6 @@
     "sig": "story_photo:9dade6595e652885d548be9612da873f"
   },
   {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_e25c2a0a2b.mp4"
-    ],
-    "caption": "",
-    "time": 1798699140.7231772,
-    "vip": false,
-    "sig": "story_video:e25c2a0a2bc21edcefae7f470d6f8cf6"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_5eaec0b889.jpg"
-    ],
-    "caption": "",
-    "time": 1798698132.2240288,
-    "vip": false,
-    "sig": "story_photo:5eaec0b88909d9b9739400c801999603"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_ce5f033ded.jpg"
-    ],
-    "caption": "",
-    "time": 1798697752.2994263,
-    "vip": false,
-    "sig": "story_photo:ce5f033ded2db9d73ec6303e8eef654d"
-  },
-  {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c16fac6eba.jpg"
-    ],
-    "caption": "",
-    "time": 1798697005.4743257,
-    "vip": false,
-    "sig": "story_photo:c16fac6ebab2fd076a20831d56e36bf8"
-  },
-  {
     "type": "photo",
     "files": [
       "drafts/ready_photo_f398ccf546.jpg"
@@ -1637,15 +1597,5 @@
     "time": 1798699825.174242,
     "vip": false,
     "sig": "album:5c8c5871588c0c503b65c5cc9540e35c"
-  },
-  {
-    "type": "photo",
-    "files": [
-      "drafts/ready_photo_4452465c18.jpg"
-    ],
-    "caption": "⭕️ توسعه نیروگاه‌های خورشیدی از اولویت‌های راهبردی فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاستاندار فارس با بیان اینکه پایداری شبکه برق نیازمند گسترش منابع تجدیدپذیر است، گفت: شتاب‌بخشی به توسعه نیروگاه‌های خورشیدی از اولویت‌های راهبردی این استان به شمار می‌رود.\n\n💬 شما با این نحوه مدیریت و تصمیم‌گیری موافقید یا مخالف؟ وضعیت در محله و منطقه شما الان چطوره؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری ایرنا\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798697754.163809,
-    "vip": false,
-    "sig": "photo:4452465c185d212d947fb97304e6470c"
   }
 ]
