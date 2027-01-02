@@ -159,14 +159,14 @@
     "sig": "reel:92ad61ed45924c57dde96ce583a047c4"
   },
   {
-    "type": "reel",
+    "type": "story_photo",
     "files": [
-      "drafts/ready_reel_58ac19a653.mp4"
+      "drafts/ready_story_photo_3282ae3b8c.jpg"
     ],
-    "caption": "⭕️ امروز منتشر شد؛ تصاویر افراد مسلح حین؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nتصاویری از تیراندازی تروریست‌های مسلح به سمت مردم و حافظان امنیت در حوادث دی‌ماه ۱۴۰۴ در استان فارس منتشر شد.\n\n💬 نظر شما همشهریان عزیز درباره این اتفاق چیه؟ شما موافق این روند هستید یا منتقد؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: همشهری آنلاین\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798735559.3516119,
+    "caption": "",
+    "time": 1798865446.726361,
     "vip": false,
-    "sig": "reel:58ac19a653fab7c712d058162a5428c2"
+    "sig": "story_photo:3282ae3b8ce49dece4619e7ce5337fd5"
   },
   {
     "type": "story_photo",
@@ -747,16 +747,6 @@
     "time": 1798736235.182059,
     "vip": false,
     "sig": "story_photo:60492b60bbaef48bc761549239f2b441"
-  },
-  {
-    "type": "story_video",
-    "files": [
-      "drafts/ready_story_video_58ac19a653.mp4"
-    ],
-    "caption": "",
-    "time": 1798735564.0330026,
-    "vip": false,
-    "sig": "story_video:58ac19a653fab7c712d058162a5428c2"
   },
   {
     "type": "photo",
