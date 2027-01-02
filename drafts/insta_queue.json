@@ -159,6 +159,16 @@
     "sig": "reel:2ebd07655ed5dd481514c052cc53ce19"
   },
   {
+    "type": "story_video",
+    "files": [
+      "drafts/ready_story_video_7e47aab152.mp4"
+    ],
+    "caption": "",
+    "time": 1798872053.12082,
+    "vip": false,
+    "sig": "story_video:7e47aab1526d39994e4f962e58a0b8f0"
+  },
+  {
     "type": "story_photo",
     "files": [
       "drafts/ready_story_photo_c80d970ddd.jpg"
