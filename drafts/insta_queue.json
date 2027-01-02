@@ -191,6 +191,16 @@
   {
     "type": "story_photo",
     "files": [
+      "drafts/ready_story_photo_8b02498109.jpg"
+    ],
+    "caption": "",
+    "time": 1798910971.5467656,
+    "vip": false,
+    "sig": "story_photo:8b0249810970beb6555ef7ec844a0c23"
+  },
+  {
+    "type": "story_photo",
+    "files": [
       "drafts/ready_story_photo_9a73f23403.jpg"
     ],
     "caption": "",
@@ -1089,16 +1099,6 @@
     "sig": "story_video:2ebd07655ed5dd481514c052cc53ce19"
   },
   {
-    "type": "story_photo",
-    "files": [
-      "drafts/ready_story_photo_c3e081bd2c.jpg"
-    ],
-    "caption": "",
-    "time": 1798780950.5028105,
-    "vip": false,
-    "sig": "story_photo:c3e081bd2c18eb06adf9be0a3c494977"
-  },
-  {
     "type": "album",
     "files": [
       "drafts/ready_album_e98e51e735_0.jpg",
@@ -1443,16 +1443,5 @@
     "time": 1798783040.3230095,
     "vip": false,
     "sig": "photo:c3dcd865c1b355059c42f691a641d2cc"
-  },
-  {
-    "type": "album",
-    "files": [
-      "drafts/ready_album_2b031232e9_0.jpg",
-      "drafts/ready_album_2b031232e9_1.jpg"
-    ],
-    "caption": "⭕️ سرمای زمستان هم از ایستادگی مردم فارس؛ اما واقعیت ماجرا از جایی شروع شد که... (جزئیات در کپشن 👇)\n\nاز شب‌ نهم اسفند تا امروز، مردم شیراز و شهرستان‌های فارس در میدان‌های همدلی، پیام وحدت و حمایت از نیرو‌های مسلح را به گوش جهانیان رساندند.\n\n💬 به عنوان یک شهروند شیرازی، فکر می‌کنید اولویت اصلی شهرمون الان این موضوعه یا مشکلات ترافیک و معیشت؟\n\n🔔 اگر ساکن شیراز و فارس هستید، برای دریافت فوری خبرهای شهرمان همین الان پیج را فالو کنید:\n👉 @shirazlastnews\n👉 @shirazlastnews\n\n📌 منبع: خبرگزاری صدا و سیما\n#شیراز #استان_فارس #اخبار_شیراز #خبر_شیراز",
-    "time": 1798780952.8214848,
-    "vip": false,
-    "sig": "album:2b031232e9a68b783b5cfc97101a35a4"
   }
 ]
